@@ -1,0 +1,11 @@
+,Bcells_CD19p,CD14nCD16n_DendriticCells,CD45p_Ki67p_MononuclearCells,CD4Tnaive,CD4_Tcells,CD8_Tcells,Granulocytes,HLADRpCD16pn_myeloidcells,MononuclearCells,TCRgd_Tcells
+Bcells_CD19p,49,38,0,0,0,0,0,1,2,0
+CD14nCD16n_DendriticCells,11,463,0,0,0,0,0,8,32,0
+CD45p_Ki67p_MononuclearCells,0,0,39,0,0,0,0,0,35,0
+CD4Tnaive,0,0,0,0,54,0,0,0,0,0
+CD4_Tcells,0,2,0,0,1881,1,1,1,6,0
+CD8_Tcells,0,0,0,0,0,912,1,0,12,3
+Granulocytes,0,1,0,0,2,0,6,0,2,0
+HLADRpCD16pn_myeloidcells,0,26,0,0,0,0,0,48,9,0
+MononuclearCells,3,36,8,0,40,35,1,5,904,5
+TCRgd_Tcells,0,0,0,0,0,1,0,0,3,54

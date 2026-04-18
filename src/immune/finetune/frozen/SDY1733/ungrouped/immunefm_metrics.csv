@@ -1,0 +1,2 @@
+fold,test_balanced_accuracy,test_auc_class_0,test_auc_class_1,test_auc_class_2,test_auc_class_3
+1,0.6569444444444444,0.9525462962962963,0.9586956521739132,0.9869565217391305,0.7262931034482758

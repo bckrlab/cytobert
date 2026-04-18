@@ -1,0 +1,631 @@
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS1.Compensation Controls_APC-Cy7 Stained Control.624410.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS1.Compensation Controls_Qdot 605 Stained Control.624415.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS1.Compensation Controls_Qdot 655 Stained Control.624416.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/Donor 103_Bone Marrow.624418.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D146 gen A2 NLV_Bld.624424.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS2.Compensation Controls_PerCP-Cy5-5 Stained Control.624434.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D146 gen A2 NLV_BM.624440.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS3.Compensation Controls_APC-Cy7 Stained Control.624447.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS3.Compensation Controls_Qdot 605 UV Stained Control.624458.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS4.Compensation Controls_Qdot 655 Stained Control.624479.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D147 CMV A2 A24 Act_Col.624487.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D150 CMV A24 B35 Act_Col.624497.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/Donor 156_BM CMV+EBV+.624514.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS7.Compensation Controls_PE Alexa Fluor 610 Stained Control.624528.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS6.Compensation Controls_Qdot 655 Stained Control.624548.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D172 B7 TPR RPH_Bld.624559.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS9.Compensation Controls screen 08252015_APC Stained Control.624572.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS9.Compensation Controls screen 08252015_APC-Cy7 Stained Control.624573.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS8.Compensation Controls_CCR7 Alexa Fluor 488 Stained Control.624581.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS8.Compensation Controls_CD127 QDot 705 Stained Control.624582.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS8.Compensation Controls_CD28 PE Stained Control.624584.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS8.Compensation Controls_CD3 BV570 Stained Control.624585.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS8.Compensation Controls_PD-1 PE-Cy7 Stained Control.624593.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D174 BB B7 RPH B7 TPR_Spl.624596.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 BB B7 TPR A24 QYD_Tons.624606.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D196 BB2 A2 NLV A2 VLA A2 VLE_MLN.624617.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D196_Tet neg LLN.624621.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D187 A1_ILN.624626.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 Ex Tet mix A2 A3_Lung.624645.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D207 BB A2 mix_LLN.624661.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/BB D208 A3 KLG B7 RPH B7 TPR_MLN.624669.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/BB D216 A2 mix_Lung.624682.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D217 B7 TPR RPH_BM.624686.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D226 BB A1 YSE A1 VTE_Bld.624705.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D226 BB A1 YSE A1 VTE_BM.624707.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 BB A3 KLG_SG.624724.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D147.Compensation Cytokine 08252015_Alexa Fluor 488 Stained Control.625332.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D147.Compensation Cytokine 08252015_BV421 Stained Control.625335.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D147.Compensation Cytokine 08252015_PE-Cy7 Stained Control.625338.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D174.Compensation PMA 07242015_BV421 Stained Control.625352.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D217.Compensation Cytokine 08042015_Alexa Fluor 488 Stained Control.625376.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D217.Compensation Cytokine 08042015_PerCP-Cy5-5 Stained Control.625383.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D217.Compensation Cytokine 08042015_Qdot 605 UV Stained Control.625385.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D217.Compensation Cytokine 08042015_Unstained Control.625387.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 B7 TPR A24 QYD_Lung.625392.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 B7 TPR A24 QYD_Unstim tons.625393.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D196.Compensation Cytokine 08202015_BV570 Stained Control.625400.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D196.Compensation Cytokine 08202015_PerCP-Cy5-5 Stained Control.625403.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D197 PMA A1 mix_Lung.625416.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 20150216 DAPI Stained Control.625425.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 20150216 Qdot 605 UV Stained Control.625430.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 20150216 Unstained Control.625433.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 tet mix PMAINO_Lung.625438.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D201.Compensation Cytokine 08122015_PerCP-Cy5-5 Stained Control.625449.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D207 PMAINO A2 Mix_Bld.625463.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D208.Compensation PMA 07182015_APC Stained Control.625472.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D217 PMA B7 RPH TPR_BM.625492.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D217 PMA B7 RPH TPR_LLN.625494.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D217 PMA B7 RPH TPR_Unstim.625498.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 PMAINO A2 NLV A24 QYD_Spl.625502.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D220.Compensation Cytokine 08252015_Alexa Fluor 700 Stained Control.625512.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D220.Compensation Cytokine 08252015_Unstained Control.625522.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 PMA A2 NLV A24 QYD_LLN.625524.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D226 PMA A1 YSE A1 VTE_ILN.625532.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 PMA A3_BM.625550.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 PMA A3_Spl.625551.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 PMA A3_MLN.625554.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08172015_BV421 Stained Control.625564.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08172015_PerCP-Cy5-5 Stained Control.625567.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07302015_QDot 705 Stained Control.625589.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07302015_Qdot 605 Stained Control.625586.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07302015_Qdot 655 Stained Control.625588.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07242015_Alexa Fluor 488 Stained Control.625597.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07242015_BV421 Stained Control.625606.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07242015_PE Stained Control.625603.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D174 TF B7 RPH B7 TPR_Spl.625610.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08272015_PE Stained Control.625622.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08272015_APC Stained Control.625619.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08272015_Alexa Fluor 488 Stained Control.625617.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 TF A24 QYD B7 TPR_Tons.625632.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 TF A24 QYD B7 TPR_ILN.625635.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D196 TF A2 NLV VLA VLE_BM.625639.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D196 TF A2 NLV VLA VLE_ILN.625642.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D196 TF A2 NLV VLA VLE_Lung.625643.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/TF D208 A3 KLG B7 RPH B7 TPR_LLN.625677.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D217 B7 TPR RPH_Spl.625684.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D217 B7 TPR RPH_MLN.625686.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 TF A2 NLV A24 QYD_Spl.625689.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 TF A3_BM.625694.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 TF A3_MLN.625697.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS1.Compensation Controls_Alexa Fluor 700 Stained Control.624408.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS1.Compensation Controls_PE-Cy7 Stained Control.624414.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS2.Compensation Controls_Alexa Fluor 488 Stained Control.624426.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS2.Compensation Controls_PE Stained Control.624432.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D146 gen A2 NLV_LLN.624441.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS3.Compensation Controls_PE-Cy7 Stained Control.624455.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS3.Compensation Controls_Unstained Control.624460.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D147 CMV A2 A24 Act_Bld.624466.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS4.Compensation Controls_Unstained Control.624480.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D147 CMV A2 A24 Act_MLN.624484.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D147 CMV A2 A24 Act_Tet neg LLN.624488.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D150 CMV A24 B35 Act_Tet neg LLN.624498.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS5.Compensation Controls_BV570 Stained Control.624505.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS7.Compensation Controls_Alexa Fluor 700 Stained Control.624523.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS6.Compensation Controls_APC Stained Control.624539.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS6.Compensation Controls_PE Alexa Fluor 610 Stained Control.624543.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D169 BB2 A3 KLG A24 VYA A24 QYD_ILN.624552.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D172 B7 TPR RPH_MLN.624565.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D172 CMVI+ panel 1_SG A24 B7.624566.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS8.Compensation Controls_Unstained Control.624594.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D174 BB B7 RPH B7 TPR_ILN.624599.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 BB B7 TPR A24 QYD_MLN.624608.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D196 BB2 A2 NLV A2 VLA A2 VLE_Col.624620.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D187 A1_Bld.624622.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D201 B7 TPR B7 RPH_Spl.624650.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/TF D201 both B7_BM tet neg.624655.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D207 gen A2 mix_Tet neg BM.624662.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/BB D208 A3 KLG B7 RPH B7 TPR_LLN.624668.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D216_Tet neg BM.624683.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D226 BB A1 YSE A1 VTE_Spl.624708.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 BB A3 KLG_Spl.624719.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D147.Compensation Cytokine 08252015_PerCP-Cy5-5 Stained Control.625339.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D174.Compensation PMA 07242015_APC Stained Control.625351.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D174.Compensation PMA 07242015_PE Stained Control.625354.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D174.Compensation PMA 07242015_PerCP-Cy5-5 Stained Control.625356.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D174.Compensation PMA 07242015_Qdot 605 UV Stained Control.625358.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D150 PMA A24 QYD_ILN.625363.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/PMA D174 B7 RPH B7 TPR_ILN.625371.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D217.Compensation Cytokine 08042015_APC Stained Control.625378.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D217.Compensation Cytokine 08042015_Alexa Fluor 700 Stained Control.625377.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 B7 TPR A24 QYD_Spl.625388.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D196 PMA A2_Bld.625394.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D196.Compensation Cytokine 08202015_PE Stained Control.625401.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D196.Compensation Cytokine 08202015_Qdot 605 UV Stained Control.625405.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D196.Compensation Cytokine 08202015_Unstained Control.625407.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D196 PMA A2_LLN.625409.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D196 PMA A2_ILN.625411.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 20150216 QDot 705 Stained Control.625432.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 tet mix PMAINO_ILN.625437.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D207 PMAINO A2 Mix_MLN.625460.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 PMAINO A2 NLV A24 QYD_BM.625501.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 PMAINO A2 NLV A24 QYD_ILN.625506.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D220.Compensation Cytokine 08252015_PE-Cy7 Stained Control.625517.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D220.Compensation Cytokine 08252015_Qdot 605 Stained Control.625519.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 PMA A2 NLV A24 QYD_Unstim LLN.625526.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D226 PMA A1 YSE A1 VTE_MLN.625531.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D227.Compensation Cytokine 08182015_BV570 Stained Control.625542.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D227.Compensation Cytokine 08182015_PE Stained Control.625543.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D227.Compensation Cytokine 08182015_Qdot 605 Stained Control.625546.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08172015_QDot 705 Stained Control.625572.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07302015_Unstained Control.625590.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D150 TF A24 QYD_LLN.625591.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07242015_PE-Texas Red Stained Control.625598.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D174 TF B7 RPH B7 TPR_MLN.625612.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 TF A24 QYD B7 TPR_Bld.625615.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08272015_Alexa Fluor 700 Stained Control.625618.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08272015_BV421 Stained Control.625620.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 TF A24 QYD B7 TPR_Lung.625636.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 TF A2 NLV VLE_Lung.625652.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07182015_Qdot 605 Stained Control.625670.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07182015_Unstained Control.625674.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D217 B7 TPR RPH_Bld.625681.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D217 B7 TPR RPH_BM.625683.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/Donor 103_Blood.624405.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS1.Compensation Controls_Alexa Fluor 488 Stained Control.624407.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS2.Compensation Controls_APC Stained Control.624428.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS2.Compensation Controls_BV570 Stained Control.624430.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS2.Compensation Controls_QDot 705 Stained Control.624438.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS2.Compensation Controls_Qdot 655 Stained Control.624437.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS3.Compensation Controls_DAPI Stained Control.624452.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D146 Ex A2 NLV_BM.624461.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS4.Compensation Controls_Alexa Fluor 700 Stained Control.624469.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS4.Compensation Controls_PE Stained Control.624475.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D147 CMV A2 A24 Act_BM.624481.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D147 CMV A2 A24 Act_Spl.624482.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS5.Compensation Controls_PE Stained Control.624508.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS5.Compensation Controls_Qdot 605 Stained Control.624511.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/Donor 156_LLN CMV+EBV+.624515.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D169_Bld MHCI CMV.624520.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS7.Compensation Controls_APC Stained Control.624524.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS7.Compensation Controls_Alexa Fluor 488 Stained Control.624522.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS7.Compensation Controls_Qdot 655 Stained Control.624533.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS6.Compensation Controls_BV421 Stained Control.624540.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS6.Compensation Controls_BV570 Stained Control.624541.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D169 BB2 A3 KLG A24 VYA A24 QYD_Lung.624554.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D169 BB2 A3 KLG A24 VYA A24 QYD_Col.624555.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D172 B7 TPR RPH_Tons.624563.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS9.Compensation Controls screen 08252015_Alexa Fluor 488 Stained Control.624571.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS9.Compensation Controls screen 08252015_Qdot 605 UV Stained Control.624577.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS8.Compensation Controls_CD19 DAPI Stained Control.624583.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS8.Compensation Controls_CMV APC Stained Control.624592.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D174 BB B7 RPH B7 TPR_MLN.624598.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 BB B7 TPR A24 QYD_BM.624604.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D187 A1_MLN.624625.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 gen tet mix A2 A3_Bld.624630.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 gen tet mix A2 A3_MLN.624634.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 Ex Tet mix A2 A3_LLN.624642.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 Ex Tet mix A2 A3_ILN.624644.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/BB D208 A3 KLG B7 RPH B7 TPR_BM.624666.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/BB D208 A3 KLG B7 RPH B7 TPR_Col.624672.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D217 B7 TPR RPH_LLN.624688.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D217 B7 TPR RPH_MLN.624689.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 BB A2 NLV A24 QYD_Col.624702.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D226 BB A1 YSE A1 VTE_SG.624712.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D226_Spl Tet neg.624715.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 BB A3 KLG_ILN.624723.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D147.Compensation Cytokine 08252015_Alexa Fluor 700 Stained Control.625333.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D147.Compensation Cytokine 08252015_Qdot 655 Stained Control.625342.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D174.Compensation PMA 07242015_BV570 Stained Control.625353.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D174.Compensation PMA 07242015_PE-Cy7 Stained Control.625355.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D174.Compensation PMA 07242015_Qdot 605 Stained Control.625357.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D150 PMA A24 QYD_LLN Unstim.625365.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/PMA D174 B7 RPH B7 TPR_BM.625366.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/PMA D174 B7 RPH B7 TPR_Lung.625372.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 20150216 BV421 Stained Control.625423.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 20150216 Qdot 655 Stained Control.625431.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 tet mix PMAINO_LLN.625435.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D201.Compensation Cytokine 08122015_Alexa Fluor 700 Stained Control.625443.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D201.Compensation Cytokine 08122015_BV570 Stained Control.625446.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D201.Compensation Cytokine 08122015_PE-Cy7 Stained Control.625448.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D201.Compensation Cytokine 08122015_Qdot 605 UV Stained Control.625451.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D201.Compensation Cytokine 08122015_Qdot 655 Stained Control.625452.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D201 PMA B7 RPH TPR_Unstim Spl.625457.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D207 PMAINO A2 Mix_Spl.625467.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D208.Compensation PMA 07182015_Alexa Fluor 488 Stained Control.625470.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D208.Compensation PMA 07182015_Qdot 605 UV Stained Control.625479.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D208.Compensation PMA 07182015_Unstained Control.625481.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/PMA D208 A3 QYD B7 RPH B7 TPR_Bld.625468.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D217 PMA B7 RPH TPR_Lung.625496.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 PMAINO A2 NLV A24 QYD_Bld.625499.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D220.Compensation Cytokine 08252015_PE Stained Control.625516.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D220.Compensation Cytokine 08252015_Qdot 605 UV Stained Control.625520.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 PMA A3_ILN.625555.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08172015_Alexa Fluor 488 Stained Control.625561.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08172015_Qdot 655 Stained Control.625571.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D147 TF A2 NLV A24 QYD_ILN.625575.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07302015_PE-Texas Red Stained Control.625585.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08272015_PE-Texas Red Stained Control.625624.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08272015_PerCP-Cy5-5 Stained Control.625623.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08272015_QDot 705 Stained Control.625628.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 TF A24 QYD B7 TPR_Spl.625631.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D196 TF A2 NLV VLA VLE_Bld.625637.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D197 TF A1 mix_Lung.625647.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07182015_BV421 Stained Control.625665.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07182015_QDot 705 Stained Control.625673.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07182015_Qdot 655 Stained Control.625672.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/TF D208 A3 KLG B7 RPH B7 TPR_Lung.625680.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/Donor 103_LLN.624420.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/Donor 103_Bone Marrow Negative.624423.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS2.Compensation Controls_DAPI Stained Control.624431.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS3.Compensation Controls_Alexa Fluor 700 Stained Control.624446.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D146 Ex A2 NLV_ILN.624463.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS4.Compensation Controls_APC Stained Control.624470.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D150 CMV A24 B35 Act_BM.624491.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D150 CMV A24 B35 Act_LLN.624493.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D150 CMV A24 B35 Act_ILN.624495.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/Donor 156_Bld CMV+EBV+.624499.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS5.Compensation Controls_BV421 Stained Control.624504.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS5.Compensation Controls_Qdot 655 Stained Control.624512.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS7.Compensation Controls_BV421 Stained Control.624525.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS7.Compensation Controls_DAPI Stained Control.624527.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS7.Compensation Controls_PE-Cy7 Stained Control.624530.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS7.Compensation Controls_PerCP-Cy5-5 Stained Control.624531.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS6.Compensation Controls_Alexa Fluor 700 Stained Control.624538.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS6.Compensation Controls_PE-Cy7 Stained Control.624545.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D169 BB2 A3 KLG A24 VYA A24 QYD_LLN.624550.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS9.Compensation Controls screen 08252015_BV570 Stained Control.624574.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS9.Compensation Controls screen 08252015_Unstained Control.624578.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D174 BB B7 RPH B7 TPR_Bld.624579.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS8.Compensation Controls_CD4 APC-Cy7 Stained Control.624586.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS8.Compensation Controls_CD57 PE-Texas Red Stained Control.624588.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D174 BB B7 RPH B7 TPR_BM.624595.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 BB B7 TPR A24 QYD_Bld.624602.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 BB B7 TPR A24 QYD_Spl.624605.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D196 BB2 A2 NLV A2 VLA A2 VLE_BM.624615.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D187 A1_Lung.624627.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/TF D197_ILN tet neg.624628.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 Ex Tet mix A2 A3_Bld.624639.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D207 BB A2 mix_Bld.624657.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/TF D208 both B7 A3_BM tet neg.624673.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/BB D216 A2 mix_Bld.624675.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D216 Gen A2 Mix_Spl.624678.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 BB A2 NLV A24 QYD_MLN.624698.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 BB A2 NLV A24 QYD_ILN.624699.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 BB A2 NLV A24 QYD_Lung.624701.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D226 BB A1 YSE A1 VTE_LLN.624709.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 BB A3 KLG_MLN.624722.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 BB A3 KLG_Lung.624725.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D147.Compensation Cytokine 08252015_BV570 Stained Control.625336.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D147.Compensation Cytokine 08252015_PE Stained Control.625337.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D147 PMA A2 NLV A24 QYD_Spl.625344.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D147 PMA A2 NLV A24 QYD_ILN.625345.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D174.Compensation PMA 07242015_Alexa Fluor 700 Stained Control.625350.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D174.Compensation PMA 07242015_Unstained Control.625360.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D217.Compensation Cytokine 08042015_BV421 Stained Control.625379.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D217.Compensation Cytokine 08042015_PE-Cy7 Stained Control.625382.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 B7 TPR A24 QYD_LLN.625390.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D196.Compensation Cytokine 08202015_Alexa Fluor 488 Stained Control.625396.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D196.Compensation Cytokine 08202015_Qdot 605 Stained Control.625404.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 20150216 APC Stained Control.625422.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 20150216 PE-Cy7 Stained Control.625427.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 tet mix PMAINO_MLN.625436.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D201.Compensation Cytokine 08122015_Alexa Fluor 488 Stained Control.625442.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D201 PMA B7 RPH TPR_Lung.625455.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D207 PMAINO A2 Mix_ILN.625461.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D207 PMAINO A2 Mix_Tet pos US.625462.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D208.Compensation PMA 07182015_PE-Cy7 Stained Control.625476.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D208.Compensation PMA 07182015_PerCP-Cy5-5 Stained Control.625477.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/PMA D208 A3 QYD B7 RPH B7 TPR_BM.625482.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/PMA D208 A3 QYD B7 RPH B7 TPR_ILN.625486.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/PMA D208 A3 QYD B7 RPH B7 TPR_Lung.625487.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/PMA D208 A3 QYD B7 RPH B7 TPR_Unstim Bld.625489.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D217 PMA B7 RPH TPR_Bld.625490.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D217 PMA B7 RPH TPR_Spl.625493.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D220.Compensation Cytokine 08252015_PerCP-Cy5-5 Stained Control.625518.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D220.Compensation Cytokine 08252015_Qdot 655 Stained Control.625521.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D226 PMA A1 YSE A1 VTE_BM.625527.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D226 PMA A1 YSE A1 VTE_LLN.625530.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D226 PMA A1 YSE A1 VTE_Lung.625533.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D227.Compensation Cytokine 08182015_APC Stained Control.625540.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D227.Compensation Cytokine 08182015_Alexa Fluor 700 Stained Control.625539.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08172015_PE-Texas Red Stained Control.625568.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08172015_Qdot 605 UV Stained Control.625570.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07302015_Alexa Fluor 488 Stained Control.625578.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07302015_Alexa Fluor 700 Stained Control.625579.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07302015_BV570 Stained Control.625582.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07242015_PerCP-Cy5-5 Stained Control.625600.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07242015_Qdot 605 Stained Control.625607.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07242015_APC Stained Control.625604.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D174 TF B7 RPH B7 TPR_LLN.625611.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08272015_Qdot 605 Stained Control.625625.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08272015_Unstained Control.625629.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 TF A24 QYD B7 TPR_BM.625630.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 TF A24 QYD B7 TPR_MLN.625634.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D201 TF B7 RPH B7 TPR_MLN.625658.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/TF D208 A3 KLG B7 RPH B7 TPR_Bld.625660.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07182015_Alexa Fluor 700 Stained Control.625663.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/TF D208 A3 KLG B7 RPH B7 TPR_BM.625675.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 TF A2 NLV A24 QYD_Bld.625687.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS1.Compensation Controls_APC Stained Control.624409.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/Donor 103_MLN.624421.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS2.Compensation Controls_BV421 Stained Control.624429.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS2.Compensation Controls_PE-Cy7 Stained Control.624433.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D146 gen A2 NLV_Lung.624442.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D146 gen A2 NLV_Tet neg LLN.624443.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS3.Compensation Controls_APC Stained Control.624449.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS3.Compensation Controls_BV421 Stained Control.624450.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS4.Compensation Controls_BV421 Stained Control.624471.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS4.Compensation Controls_BV570 Stained Control.624472.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS4.Compensation Controls_DAPI Stained Control.624473.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS4.Compensation Controls_PE Alexa Fluor 610 Stained Control.624474.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS4.Compensation Controls_PE-Cy7 Stained Control.624476.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D150 CMV A24 B35 Act_Bld.624489.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS5.Compensation Controls_Alexa Fluor 488 Stained Control.624501.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS5.Compensation Controls_PE-Cy7 Stained Control.624509.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D172 CMVI+ panel 1_tons B7.624562.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D172_Spl Tet neg.624569.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS9.Compensation Controls screen 08252015_Qdot 605 Stained Control.624576.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS8.Compensation Controls_CD45RA Qdot 605 Stained Control.624587.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS8.Compensation Controls_CD69 PerCP-Cy5-5 Stained Control.624589.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D196 BB2 A2 NLV A2 VLA A2 VLE_ILN.624618.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D196 BB2 A2 NLV A2 VLA A2 VLE_Lung.624619.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 gen tet mix A2 A3_Spl.624632.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D201 B7 TPR B7 RPH_BM.624649.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D207 BB A2 mix_BM.624659.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D216 Gen A2 Mix_MLN.624681.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D217 B7 TPR RPH_Spl.624687.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 BB A2 NLV A24 QYD_SG.624700.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 BB A3 KLG_Bld.624716.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 BB A3 KLG_Tons.624720.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D147 PMA A2 NLV A24 QYD_BM.625330.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D147.Compensation Cytokine 08252015_Qdot 605 UV Stained Control.625341.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D174.Compensation PMA 07242015_Alexa Fluor 488 Stained Control.625349.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D150 PMA A24 QYD_Bld.625347.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D150 PMA A24 QYD_Lung.625364.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/PMA D174 B7 RPH B7 TPR_LLN.625369.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D196 PMA A2_MLN.625410.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D197 PMA A1 mix_ILN.625413.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 20150216 Alexa Fluor 488 Stained Control.625420.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 20150216 PE Stained Control.625426.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D201 PMA B7 RPH TPR_BM.625440.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D201.Compensation Cytokine 08122015_APC Stained Control.625444.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D201.Compensation Cytokine 08122015_Unstained Control.625453.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D201 PMA B7 RPH TPR_LLN.625454.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D207 PMAINO A2 Mix_Col.625465.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D208.Compensation PMA 07182015_Qdot 655 Stained Control.625480.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/PMA D208 A3 QYD B7 RPH B7 TPR_MLN.625485.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D217 PMA B7 RPH TPR_Col.625497.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 PMAINO A2 NLV A24 QYD_Tons.625503.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 PMAINO A2 NLV A24 QYD_MLN.625505.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 PMA A2 NLV A24 QYD_Lung.625525.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 PMA A3_Bld.625536.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D227.Compensation Cytokine 08182015_PerCP-Cy5-5 Stained Control.625545.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 PMA A3_Unstim Spl unstained.625557.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D147 TF A2 NLV A24 QYD_BM.625559.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08172015_PE Stained Control.625566.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08172015_Qdot 605 Stained Control.625569.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07302015_APC Stained Control.625580.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07302015_Qdot 605 UV Stained Control.625587.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D150 TF A24 QYD_MLN.625592.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D174 TF B7 RPH B7 TPR_BM.625595.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07242015_QDot 705 Stained Control.625608.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D174 TF B7 RPH B7 TPR_Lung.625614.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08272015_Qdot 655 Stained Control.625627.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D196 TF A2 NLV VLA VLE_MLN.625641.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D197 TF A1 mix_ILN.625646.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D201 TF B7 RPH B7 TPR_BM.625655.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07182015_PE-Texas Red Stained Control.625668.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS1.Compensation Controls_Unstained Control.624417.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS2.Compensation Controls_Qdot 605 UV Stained Control.624436.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS2.Compensation Controls_Unstained Control.624439.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D146 Ex A2 NLV_Bld.624444.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS3.Compensation Controls_Alexa Fluor 488 Stained Control.624448.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS3.Compensation Controls_BV570 Stained Control.624451.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D146 Ex A2 NLV_LLN.624462.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D146 Ex A2 NLV_Col.624465.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS4.Compensation Controls_Alexa Fluor 488 Stained Control.624468.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS4.Compensation Controls_PerCP-Cy5-5 Stained Control.624477.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS4.Compensation Controls_Qdot 605 Stained Control.624478.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D150 CMV A24 B35 Act_MLN.624494.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS5.Compensation Controls_APC Stained Control.624503.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS5.Compensation Controls_Alexa Fluor 700 Stained Control.624502.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS5.Compensation Controls_DAPI Stained Control.624506.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS5.Compensation Controls_PerCP-Cy5-5 Stained Control.624510.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D169 BB2 A3 KLG A24 VYA A24 QYD_Tons.624535.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS6.Compensation Controls_PE Stained Control.624544.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS6.Compensation Controls_DAPI Stained Control.624542.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS6.Compensation Controls_Unstained Control.624549.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D169 BB2 A3 KLG A24 VYA A24 QYD_MLN.624551.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D169_neg tons MHCI CMV.624556.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D172 CMVI+ panel 1_Bld A24 B7.624557.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS9.Compensation Controls screen 08252015_PE-Cy7 Stained Control.624575.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS8.Compensation Controls_CD95 BV421 Stained Control.624591.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 BB B7 TPR A24 QYD_LLN.624607.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 BB B7 TPR A24 QYD_ILN.624609.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194_Tet neg BM.624612.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D187 A1_LLN.624624.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 gen tet mix A2 A3_LLN.624633.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 gen tet mix A2 A3_ILN.624635.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 gen tet mix A2 A3_Tet neg Spl.624638.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 Ex Tet mix A2 A3_Spl.624641.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 Ex Tet mix A2 A3_MLN.624643.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 Ex Tet mix A2 A3_Col.624646.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D201 BB B7TPR B7 RPH_MLN.624652.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D207 BB A2 mix_Spl.624660.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/BB D208 A3 KLG B7 RPH B7 TPR_Bld.624664.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/BB D208 A3 KLG B7 RPH B7 TPR_ILN.624670.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/BB D216 A2 mix_BM.624677.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/BB D216 A2 mix_LLN.624680.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D217 B7 TPR RPH_Bld.624684.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 BB A2 NLV A24 QYD_Spl.624695.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/TF D220_LLN tet neg.624703.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D226 BB A1 YSE A1 VTE_Col.624714.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 BB A3 KLG_LLN.624721.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 BB A3 KLG_Col.624726.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D150 PMA A24 QYD_LLN.625361.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/PMA D174 B7 RPH B7 TPR_Unstim Spl.625373.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 B7 TPR A24 QYD_BM.625374.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D217.Compensation Cytokine 08042015_Qdot 655 Stained Control.625386.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 B7 TPR A24 QYD_ILN.625391.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D196.Compensation Cytokine 08202015_APC Stained Control.625398.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D196.Compensation Cytokine 08202015_PE-Cy7 Stained Control.625402.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D196 PMA A2_Unstim BM.625412.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 tet mix PMAINO_US tet mix Spl.625439.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D201.Compensation Cytokine 08122015_PE Stained Control.625447.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D207 PMAINO A2 Mix_BM.625464.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 PMAINO A2 NLV A24 QYD_Lung.625507.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 PMA A2 NLV A24 QYD_Bld.625509.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D220.Compensation Cytokine 08252015_Alexa Fluor 488 Stained Control.625511.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D220.Compensation Cytokine 08252015_BV421 Stained Control.625514.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D226 PMA A1 YSE A1 VTE_Spl Unstim.625535.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D227.Compensation Cytokine 08182015_Qdot 605 UV Stained Control.625547.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D227.Compensation Cytokine 08182015_Qdot 655 Stained Control.625548.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 PMA A3_LLN.625553.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 PMA A3_Lung.625556.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08172015_APC Stained Control.625563.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08172015_Alexa Fluor 700 Stained Control.625562.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08172015_Unstained Control.625573.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07302015_BV421 Stained Control.625581.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07302015_PerCP-Cy5-5 Stained Control.625584.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D150 TF A24 QYD_ILN.625593.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07242015_Alexa Fluor 700 Stained Control.625609.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D174 TF B7 RPH B7 TPR_ILN.625613.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08272015_Qdot 605 UV Stained Control.625626.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08272015_BV570 Stained Control.625621.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D197 TF A1 mix_MLN.625644.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D201 TF B7 RPH B7 TPR_Lung.625659.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07182015_PerCP-Cy5-5 Stained Control.625669.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/TF D208 A3 KLG B7 RPH B7 TPR_MLN.625678.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/TF D208 A3 KLG B7 RPH B7 TPR_ILN.625679.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D217 B7 TPR RPH_LLN.625685.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 TF A3_LLN.625696.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/Donor 103_Lung.624422.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS2.Compensation Controls_Qdot 605 Stained Control.624435.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS3.Compensation Controls_PE Stained Control.624454.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS3.Compensation Controls_PerCP-Cy5-5 Stained Control.624456.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS3.Compensation Controls_QDot 705 Stained Control.624459.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS3.Compensation Controls_Qdot 605 Stained Control.624457.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D147 CMV A2 A24 Act_ILN enrich.624485.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D150 CMV A24 B35 Act_Spl.624492.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/Donor 156_MLN CMV+EBV+.624516.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS7.Compensation Controls_BV570 Stained Control.624526.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS7.Compensation Controls_Unstained Control.624534.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS6.Compensation Controls_Qdot 605 Stained Control.624547.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D172 B7 TPR RPH_LLN.624564.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D172 B7 TPR RPH_Lung.624567.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D174 BB B7 RPH B7 TPR_LLN.624597.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 BB B7 TPR A24 QYD_Lung.624611.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D196 BB2 A2 NLV A2 VLA A2 VLE_Bld.624613.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D196 BB2 A2 NLV A2 VLA A2 VLE_LLN.624616.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 gen tet mix A2 A3_Lung.624636.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 gen tet mix A2 A3_Col.624637.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D201 B7 TPR B7 RPH_LLN.624651.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/BB D208 A3 KLG B7 RPH B7 TPR_Spl.624667.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/BB D208 A3 KLG B7 RPH B7 TPR_Lung.624671.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 BB A2 NLV A24 QYD_LLN.624697.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D226 BB A1 YSE A1 VTE_MLN.624710.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D226 BB A1 YSE A1 VTE_ILN.624711.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D226 BB A1 YSE A1 VTE_Lung.624713.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D147.Compensation Cytokine 08252015_APC Stained Control.625334.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D147.Compensation Cytokine 08252015_Qdot 605 Stained Control.625340.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/PMA D174 B7 RPH B7 TPR_Spl.625368.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D217.Compensation Cytokine 08042015_BV570 Stained Control.625380.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 B7 TPR A24 QYD_Tons.625389.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D196.Compensation Cytokine 08202015_Qdot 655 Stained Control.625406.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 tet mix PMAINO_Bld.625418.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 20150216 BV570 Stained Control.625424.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 20150216 PerCP-Cy5-5 Stained Control.625428.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D201.Compensation Cytokine 08122015_BV421 Stained Control.625445.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D201.Compensation Cytokine 08122015_Qdot 605 Stained Control.625450.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D201 PMA B7 RPH TPR_Spl.625456.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D207 PMAINO A2 Mix_Lung.625466.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D208.Compensation PMA 07182015_BV421 Stained Control.625473.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D208.Compensation PMA 07182015_BV570 Stained Control.625474.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D208.Compensation PMA 07182015_Qdot 605 Stained Control.625478.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/PMA D208 A3 QYD B7 RPH B7 TPR_Spl.625483.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/PMA D208 A3 QYD B7 RPH B7 TPR_Col.625488.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D217 PMA B7 RPH TPR_MLN.625495.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D220.Compensation Cytokine 08252015_BV570 Stained Control.625515.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 PMA A2 NLV A24 QYD_Spl.625523.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D226 PMA A1 YSE A1 VTE_Spl.625529.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D227.Compensation Cytokine 08182015_Alexa Fluor 488 Stained Control.625538.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D227.Compensation Cytokine 08182015_PE-Cy7 Stained Control.625544.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D227.Compensation Cytokine 08182015_Unstained Control.625549.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 PMA A3_Tons.625552.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 08172015_BV570 Stained Control.625565.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D150 TF A24 QYD_Bld.625576.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07242015_Unstained Control.625602.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07242015_BV570 Stained Control.625601.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 TF A24 QYD B7 TPR_LLN.625633.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 TF A2 NLV VLE_Bld.625648.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 TF A2 NLV VLE_Spl.625650.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 TF A2 NLV VLE_LLN.625651.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D201 TF B7 RPH B7 TPR_Bld.625653.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D201 TF B7 RPH B7 TPR_LLN.625657.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07182015_Alexa Fluor 488 Stained Control.625662.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 TF A2 NLV A24 QYD_LLN.625690.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 TF A3_Bld.625692.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS1.Compensation Controls_BV421 Stained Control.624411.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS1.Compensation Controls_PE Alexa Fluor 610 Stained Control.624412.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS1.Compensation Controls_PE Stained Control.624413.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/Donor 103_Spleen.624419.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS2.Compensation Controls_Alexa Fluor 700 Stained Control.624427.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS3.Compensation Controls_PE Alexa Fluor 610 Stained Control.624453.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D146 Ex A2 NLV_Lung.624464.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D147 CMV A2 A24 Act_LLN.624483.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D147 CMV A2 A24 Act_Lung enrich.624486.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D150 CMV A24 B35 Act_Lung.624496.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS5.Compensation Controls_PE Alexa Fluor 610 Stained Control.624507.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS5.Compensation Controls_Unstained Control.624513.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/Donor 156_ILN CMV+EBV+.624517.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/Donor 156_Colon CMV+EBV+.624518.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/Donor 156_Bld tet-.624519.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS7.Compensation Controls_PE Stained Control.624529.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS7.Compensation Controls_Qdot 605 Stained Control.624532.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS6.Compensation Controls_Alexa Fluor 488 Stained Control.624537.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS6.Compensation Controls_PerCP-Cy5-5 Stained Control.624546.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D169_SG MHCI CMV.624553.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D172 B7 TPR RPH_Spl.624561.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D172 B7 TPR RPH_Col.624568.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/CMVCD8TCS8.Compensation Controls_CD8 Qdot 605 UV Stained Control.624590.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D174 BB B7 RPH B7 TPR_Lung.624600.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D174_Tet neg Spl.624601.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D194 BB B7 TPR A24 QYD_SG.624610.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D201 B7 TPR B7 RPH_Bld.624647.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D201 B7 TPR B7 RPH_Lung.624654.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/TF D217 both B7_LLN tet neg.624690.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 BB A2 NLV A24 QYD_Bld.624692.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 BB A2 NLV A24 QYD_BM.624694.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 BB A2 NLV A24 QYD_Tons.624696.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 BB A3 KLG_BM.624718.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227_Tet neg BM.624727.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D147.Compensation Cytokine 08252015_Unstained Control.625343.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D147 PMA A2 NLV A24 QYD_Unstim ILN.625346.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D174.Compensation PMA 07242015_Qdot 655 Stained Control.625359.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D150 PMA A24 QYD_MLN.625362.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/PMA D174 B7 RPH B7 TPR_MLN.625370.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D217.Compensation Cytokine 08042015_PE Stained Control.625381.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D217.Compensation Cytokine 08042015_Qdot 605 Stained Control.625384.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D196.Compensation Cytokine 08202015_Alexa Fluor 700 Stained Control.625397.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D196.Compensation Cytokine 08202015_BV421 Stained Control.625399.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D196 PMA A2_BM.625408.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D197 PMA A1 mix_MLN.625415.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D197 PMA A1 mix_Unstim.625417.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 20150216 Alexa Fluor 700 Stained Control.625421.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls 20150216 Qdot 605 Stained Control.625429.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D199 tet mix PMAINO_Spl.625434.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D207 PMAINO A2 Mix_LLN.625458.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D208.Compensation PMA 07182015_Alexa Fluor 700 Stained Control.625471.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D208.Compensation PMA 07182015_PE Stained Control.625475.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/PMA D208 A3 QYD B7 RPH B7 TPR_LLN.625484.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 PMAINO A2 NLV A24 QYD_LLN.625504.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 PMAINO A2 NLV A24 QYD_Unstim LLN.625508.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D220.Compensation Cytokine 08252015_APC Stained Control.625513.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D226 PMA A1 YSE A1 VTE_Col.625534.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/D227.Compensation Cytokine 08182015_BV421 Stained Control.625541.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D147 TF A2 NLV A24 QYD_Spl.625574.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07302015_PE Stained Control.625583.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D150 TF A24 QYD_Lung.625594.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07242015_Qdot 605 UV Stained Control.625605.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07242015_Qdot 655 Stained Control.625599.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D196 TF A2 NLV VLA VLE_LLN.625640.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D201 TF B7 RPH B7 TPR_Spl.625656.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07182015_APC Stained Control.625664.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07182015_BV570 Stained Control.625666.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07182015_PE Stained Control.625667.fcs
+SDY1041/ResultFiles/Flow_cytometry_compensation_or_control/Compensation TF 07182015_Qdot 605 UV Stained Control.625671.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/TF D208 A3 KLG B7 RPH B7 TPR_Spl.625676.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D220 TF A2 NLV A24 QYD_Lung.625691.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 TF A3_Spl.625695.fcs
+SDY1041/ResultFiles/Flow_cytometry_result/D227 TF A3_ILN.625698.fcs

@@ -1,0 +1,4 @@
+metric,value
+accuracy,0.8
+roc_auc_control,0.9108333333333333
+roc_auc_lupus nephritis,0.9108333333333334

@@ -1,0 +1,11 @@
+,CD11bhi_Monocyte_cells,Erythroblast_cells,Mature_CD38lo_B_cells,Mature_CD4+_T_cells,Mature_CD8+_T_cells,Megakaryocyte_cells,NK_cells,Naive_CD4+_T_cells,Naive_CD8+_T_cells,unassigned
+CD11bhi_Monocyte_cells,347,0,0,0,0,0,0,0,0,60
+Erythroblast_cells,0,674,0,0,0,10,0,0,0,38
+Mature_CD38lo_B_cells,0,1,446,0,0,0,0,0,0,21
+Mature_CD4+_T_cells,0,0,0,797,0,0,0,0,0,41
+Mature_CD8+_T_cells,0,0,0,0,428,0,0,0,0,41
+Megakaryocyte_cells,0,0,0,0,0,194,0,0,0,27
+NK_cells,0,0,3,0,0,0,215,0,0,14
+Naive_CD4+_T_cells,0,0,0,0,0,0,0,410,0,9
+Naive_CD8+_T_cells,0,0,0,0,0,0,0,0,559,15
+unassigned,119,59,31,135,46,38,46,56,72,4515

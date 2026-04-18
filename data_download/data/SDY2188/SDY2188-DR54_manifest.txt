@@ -1,0 +1,1679 @@
+FileInfoId	Detail	Name	FilesizeBytes
+950789 	 MBAA result 	 SDY2188_cytokinedata.950789.xlsx 	 142792
+952220 	 Flow cytometry result 	 D536_LNG_bcp.952220.fcs 	 546850024
+952221 	 Flow cytometry compensation or control 	 BV605 (Beads)_bcp_con.952221.fcs 	 626752
+952222 	 Flow cytometry compensation or control 	 APC-Fire 810 (Beads)_bcp_con.952222.fcs 	 1246772
+952223 	 Flow cytometry compensation or control 	 BV480 (Cells)_bcp_con.952223.fcs 	 1246756
+952224 	 Flow cytometry compensation or control 	 PE (Cells)_bcp_con.952224.fcs 	 1246752
+952225 	 Flow cytometry compensation or control 	 Alexa Fluor 647 (Beads)_bcp_con.952225.fcs 	 1246776
+952226 	 Flow cytometry compensation or control 	 BV605 (Cells)_bcp_con.952226.fcs 	 626752
+952227 	 Flow cytometry compensation or control 	 LIVE DEAD Blue (Cells)_bcp_con.952227.fcs 	 1246776
+952228 	 Flow cytometry compensation or control 	 BUV395 (Beads)_bcp_con.952228.fcs 	 1246760
+952229 	 Flow cytometry compensation or control 	 APC-Cy7 (Beads)_bcp_con.952229.fcs 	 1246760
+952230 	 Flow cytometry compensation or control 	 BV711 (Cells)_bcp_con.952230.fcs 	 1246756
+952231 	 Flow cytometry compensation or control 	 Alexa Fluor 647 (Cells)_bcp_con.952231.fcs 	 1246776
+952232 	 Flow cytometry compensation or control 	 BV510 (Cells)_bcp_con.952232.fcs 	 1246756
+952233 	 Flow cytometry compensation or control 	 Alexa Fluor 700 (Beads)_bcp_con.952233.fcs 	 1246776
+952234 	 Flow cytometry compensation or control 	 PerCP (Beads)_bcp_con.952234.fcs 	 1246756
+952235 	 Flow cytometry compensation or control 	 BV650 (Beads)_bcp_con.952235.fcs 	 1246756
+952236 	 Flow cytometry compensation or control 	 VioBright FITC (Cells)_bcp_con.952236.fcs 	 1246776
+952237 	 Flow cytometry compensation or control 	 VioBright FITC (Beads)_bcp_con.952237.fcs 	 1246776
+952238 	 Flow cytometry compensation or control 	 BUV661 (Cells)_bcp_con.952238.fcs 	 1246760
+952239 	 Flow cytometry compensation or control 	 Pacific Blue (Beads)_bcp_con.952239.fcs 	 1246772
+952240 	 Flow cytometry compensation or control 	 APC-Fire 810 (Cells)_bcp_con.952240.fcs 	 1246772
+952241 	 Flow cytometry compensation or control 	 BUV563 (Beads)_bcp_con.952241.fcs 	 606564
+952242 	 Flow cytometry compensation or control 	 BV421 (Beads)_bcp_con.952242.fcs 	 1246756
+952243 	 Flow cytometry compensation or control 	 BUV737 (Cells)_bcp_con.952243.fcs 	 1246760
+952244 	 Flow cytometry compensation or control 	 Alexa Fluor 700 (Cells)_bcp_con.952244.fcs 	 1246776
+952245 	 Flow cytometry compensation or control 	 PerCP (Cells)_bcp_con.952245.fcs 	 1246756
+952246 	 Flow cytometry compensation or control 	 BV480 (Beads)_bcp_con.952246.fcs 	 1246756
+952247 	 Flow cytometry compensation or control 	 PE-Cy5 (Cells)_bcp_con.952247.fcs 	 1246760
+952248 	 Flow cytometry compensation or control 	 Pacific Blue (Cells)_bcp_con.952248.fcs 	 1246772
+952249 	 Flow cytometry compensation or control 	 BV750 (Cells)_bcp_con.952249.fcs 	 1246756
+952250 	 Flow cytometry compensation or control 	 APC-Cy7 (Cells)_bcp_con.952250.fcs 	 1246760
+952251 	 Flow cytometry compensation or control 	 BUV661 (Beads)_bcp_con.952251.fcs 	 1246760
+952252 	 Flow cytometry compensation or control 	 BV510 (Beads)_bcp_con.952252.fcs 	 1246756
+952253 	 Flow cytometry compensation or control 	 PE-Cy7 (Cells)_bcp_con.952253.fcs 	 1246760
+952254 	 Flow cytometry compensation or control 	 BV785 (Beads)_bcp_con.952254.fcs 	 1246756
+952255 	 Flow cytometry compensation or control 	 PE-Cy7 (Beads)_bcp_con.952255.fcs 	 1246760
+952256 	 Flow cytometry compensation or control 	 BV785 (Cells)_bcp_con.952256.fcs 	 1246756
+952257 	 Flow cytometry compensation or control 	 BV570 (Cells)_bcp_con.952257.fcs 	 1246756
+952258 	 Flow cytometry compensation or control 	 BV750 (Beads)_bcp_con.952258.fcs 	 1246756
+952259 	 Flow cytometry compensation or control 	 PE-Cy5 (Beads)_bcp_con.952259.fcs 	 1246760
+952260 	 Flow cytometry compensation or control 	 BUV737 (Beads)_bcp_con.952260.fcs 	 1246760
+952261 	 Flow cytometry compensation or control 	 Unstained (Cells)_bcp_con.952261.fcs 	 1246764
+952262 	 Flow cytometry compensation or control 	 BV421 (Cells)_bcp_con.952262.fcs 	 1246756
+952263 	 Flow cytometry compensation or control 	 BV711 (Beads)_bcp_con.952263.fcs 	 1246756
+952264 	 Flow cytometry compensation or control 	 BUV395 (Cells)_bcp_con.952264.fcs 	 1246760
+952265 	 Flow cytometry compensation or control 	 BV650 (Cells)_bcp_con.952265.fcs 	 1246756
+952266 	 Flow cytometry compensation or control 	 BV570 (Beads)_bcp_con.952266.fcs 	 1246756
+952267 	 Flow cytometry compensation or control 	 PE (Beads)_bcp_con.952267.fcs 	 1246752
+952268 	 Flow cytometry result 	 D548_BLD_bcp.952268.fcs 	 1255928644
+952269 	 Flow cytometry result 	 D544_BM_bcp.952269.fcs 	 233373064
+952270 	 Flow cytometry result 	 D565_LNG_bcp.952270.fcs 	 1394736244
+952271 	 Flow cytometry result 	 D568_LLN_bcp.952271.fcs 	 744391956
+952272 	 Flow cytometry result 	 D530_SPL_bcp.952272.fcs 	 349767408
+952273 	 Flow cytometry result 	 D528_LNG_bcp.952273.fcs 	 134752392
+952274 	 Flow cytometry result 	 D561_SPL_bcp.952274.fcs 	 821085440
+952275 	 Flow cytometry result 	 D511_SPL_bcp.952275.fcs 	 384172932
+952276 	 Flow cytometry result 	 D525_SPL_bcp.952276.fcs 	 460040104
+952277 	 Flow cytometry result 	 D540_LLN_bcp.952277.fcs 	 5652528
+952278 	 Flow cytometry result 	 D536_SPL_bcp.952278.fcs 	 799622536
+952279 	 Flow cytometry result 	 D554_MLN_bcp.952279.fcs 	 310616140
+952280 	 Flow cytometry result 	 D537_LNG_bcp.952280.fcs 	 351664104
+952281 	 Flow cytometry result 	 D534_LNG_bcp.952281.fcs 	 487843880
+952282 	 Flow cytometry result 	 D553_LNG_bcp.952282.fcs 	 1431368812
+952283 	 Flow cytometry result 	 D367_BM_bcp.952283.fcs 	 484564336
+952284 	 Flow cytometry result 	 D481_ILN_bcp.952284.fcs 	 379500624
+952285 	 Flow cytometry result 	 D541_LNG_bcp.952285.fcs 	 441501616
+952286 	 Flow cytometry result 	 D570_SPL_bcp.952286.fcs 	 642023508
+952287 	 Flow cytometry result 	 D565_LLN_bcp.952287.fcs 	 287587860
+952288 	 Flow cytometry result 	 D540_LNG_bcp.952288.fcs 	 145916368
+952289 	 Flow cytometry result 	 D575_BLD_bcp.952289.fcs 	 766126676
+952290 	 Flow cytometry result 	 D559_SPL_bcp.952290.fcs 	 450053644
+952291 	 Flow cytometry result 	 D573_LNG_bcp.952291.fcs 	 752879500
+952292 	 Flow cytometry result 	 D558_SPL_bcp.952292.fcs 	 685162612
+952293 	 Flow cytometry result 	 D469_BLD_bcp.952293.fcs 	 875468878
+952294 	 Flow cytometry result 	 D544_SPL_bcp.952294.fcs 	 414491436
+952295 	 Flow cytometry result 	 D558_BLD_bcp.952295.fcs 	 730623988
+952296 	 Flow cytometry result 	 D563_BLD_bcp.952296.fcs 	 215772020
+952297 	 Flow cytometry result 	 D549_LLN_bcp.952297.fcs 	 461492384
+952298 	 Flow cytometry result 	 D561_LLN_bcp.952298.fcs 	 253701120
+952299 	 Flow cytometry result 	 D558_LLN_bcp.952299.fcs 	 483445364
+952300 	 Flow cytometry result 	 D531_BLD_bcp.952300.fcs 	 926782062
+952301 	 Flow cytometry result 	 D552_MLN_bcp.952301.fcs 	 505020356
+952302 	 Flow cytometry result 	 D511_LNG_bcp.952302.fcs 	 1486510116
+952303 	 Flow cytometry result 	 D575_BM_bcp.952303.fcs 	 611275472
+952304 	 Flow cytometry result 	 D449_ILN_bcp.952304.fcs 	 854844208
+952305 	 Flow cytometry result 	 D511_LLN_bcp.952305.fcs 	 268854916
+952306 	 Flow cytometry result 	 D572_SPL_bcp.952306.fcs 	 355660876
+952307 	 Flow cytometry result 	 D525_MLN_bcp.952307.fcs 	 551422160
+952308 	 Flow cytometry result 	 D541_MLN_bcp.952308.fcs 	 218089328
+952309 	 Flow cytometry result 	 D531_LNG_bcp.952309.fcs 	 496194536
+952310 	 Flow cytometry result 	 D548_LNG_bcp.952310.fcs 	 841317284
+952311 	 Flow cytometry result 	 D574_MLN_bcp.952311.fcs 	 336178004
+952312 	 Flow cytometry result 	 D568_ILN_bcp.952312.fcs 	 197596596
+952313 	 Flow cytometry result 	 D541_SPL_bcp.952313.fcs 	 242959760
+952314 	 Flow cytometry result 	 D548_MLN_bcp.952314.fcs 	 77202500
+952315 	 Flow cytometry result 	 D537_SPL_bcp.952315.fcs 	 655401608
+952316 	 Flow cytometry result 	 D533_LNG_bcp.952316.fcs 	 530819304
+952317 	 Flow cytometry result 	 D568_MLN_bcp.952317.fcs 	 291794932
+952318 	 Flow cytometry result 	 D464_BLD_bcp.952318.fcs 	 1111188908
+952319 	 Flow cytometry result 	 D544_LNG_bcp.952319.fcs 	 709775116
+952320 	 Flow cytometry result 	 D542_LNG_bcp.952320.fcs 	 844827980
+952321 	 Flow cytometry result 	 D448_SPL_bcp.952321.fcs 	 673128648
+952322 	 Flow cytometry result 	 D531_SPL_bcp.952322.fcs 	 1276903496
+952323 	 Flow cytometry result 	 D544_LLN_bcp.952323.fcs 	 334210860
+952324 	 Flow cytometry result 	 D533_SPL_bcp.952324.fcs 	 923918152
+952325 	 Flow cytometry result 	 D476_ILN_bcp.952325.fcs 	 439447184
+952326 	 Flow cytometry result 	 D533_LLN_bcp.952326.fcs 	 641271560
+952327 	 Flow cytometry result 	 D311_LNG_bcp.952327.fcs 	 511657844
+952328 	 Flow cytometry result 	 D536_MLN_bcp.952328.fcs 	 66711120
+952329 	 Flow cytometry result 	 D563_MLN_bcp.952329.fcs 	 310411796
+952330 	 Flow cytometry result 	 D549_LNG_bcp.952330.fcs 	 1163007008
+952331 	 Flow cytometry result 	 D554_SPL_bcp.952331.fcs 	 557945548
+952332 	 Flow cytometry result 	 D367_SPL_bcp.952332.fcs 	 504783284
+952333 	 Flow cytometry result 	 D573_ILN_bcp.952333.fcs 	 484872844
+952334 	 Flow cytometry result 	 D563_SPL_bcp.952334.fcs 	 574159796
+952335 	 Flow cytometry result 	 D171_LNG_bcp.952335.fcs 	 545375912
+952336 	 Flow cytometry result 	 D530_LLN_bcp.952336.fcs 	 500102032
+952337 	 Flow cytometry result 	 D367_MLN_bcp.952337.fcs 	 584460716
+952338 	 Flow cytometry result 	 D548_SPL_bcp.952338.fcs 	 601503268
+952339 	 Flow cytometry result 	 D568_LNG_bcp.952339.fcs 	 1327365556
+952340 	 Flow cytometry result 	 D541_BM_bcp.952340.fcs 	 43676878
+952341 	 Flow cytometry result 	 D570_BM_bcp.952341.fcs 	 1093918196
+952342 	 Flow cytometry result 	 D570_LLN_bcp.952342.fcs 	 584496436
+952343 	 Flow cytometry result 	 D573_BM_bcp.952343.fcs 	 605678611
+952344 	 Flow cytometry result 	 D574_ILN_bcp.952344.fcs 	 289734548
+952345 	 Flow cytometry result 	 D558_LNG_bcp.952345.fcs 	 1199246772
+952346 	 Flow cytometry result 	 D573_SPL_bcp.952346.fcs 	 803320723
+952347 	 Flow cytometry result 	 D561_LNG_bcp.952347.fcs 	 778554432
+952348 	 Flow cytometry result 	 D487_ILN_bcp.952348.fcs 	 577078256
+952349 	 Flow cytometry result 	 D549_MLN_bcp.952349.fcs 	 369030048
+952350 	 Flow cytometry result 	 D559_ILN_bcp.952350.fcs 	 533865740
+952351 	 Flow cytometry result 	 D543_LNG_bcp.952351.fcs 	 1662712140
+952352 	 Flow cytometry result 	 D574_LLN_bcp.952352.fcs 	 459896276
+952353 	 Flow cytometry result 	 D534_LLN_bcp.952353.fcs 	 563518600
+952354 	 Flow cytometry result 	 D553_BLD_bcp.952354.fcs 	 141468236
+952355 	 Flow cytometry result 	 D565_ILN_bcp.952355.fcs 	 164532244
+952356 	 Flow cytometry result 	 D469_SPL_bcp.952356.fcs 	 645858568
+952357 	 Flow cytometry result 	 D552_BM_bcp.952357.fcs 	 620938532
+952358 	 Flow cytometry result 	 D572_LLN_bcp.952358.fcs 	 590757932
+952359 	 Flow cytometry result 	 D552_BLD_bcp.952359.fcs 	 791806564
+952360 	 Flow cytometry result 	 D531_MLN_bcp.952360.fcs 	 456378640
+952361 	 Flow cytometry result 	 D544_BLD_bcp.952361.fcs 	 369248300
+952362 	 Flow cytometry result 	 D559_LLN_bcp.952362.fcs 	 448198601
+952363 	 Flow cytometry result 	 D575_SPL_bcp.952363.fcs 	 487742708
+952364 	 Flow cytometry result 	 D562_LLN_bcp.952364.fcs 	 401259136
+952365 	 Flow cytometry result 	 D525_BLD_bcp.952365.fcs 	 1110486572
+952366 	 Flow cytometry result 	 D553_BM_bcp.952366.fcs 	 517960008
+952367 	 Flow cytometry result 	 D525_LLN_bcp.952367.fcs 	 391869864
+952368 	 Flow cytometry result 	 D541_LLN_bcp.952368.fcs 	 260764176
+952369 	 Flow cytometry result 	 D573_LLN_bcp.952369.fcs 	 461412044
+952370 	 Flow cytometry result 	 D540_SPL_bcp.952370.fcs 	 593615888
+952371 	 Flow cytometry result 	 D553_SPL_bcp.952371.fcs 	 604640972
+952372 	 Flow cytometry result 	 D572_BM_bcp.952372.fcs 	 305963660
+952373 	 Flow cytometry result 	 D564_BLD_bcp.952373.fcs 	 28268132
+952374 	 Flow cytometry result 	 D570_BLD_bcp.952374.fcs 	 483389812
+952375 	 Flow cytometry result 	 D552_SPL_bcp.952375.fcs 	 810171460
+952376 	 Flow cytometry result 	 D543_LLN_bcp.952376.fcs 	 237199212
+952377 	 Flow cytometry result 	 D537_LLN_bcp.952377.fcs 	 387527880
+952378 	 Flow cytometry result 	 D530_LNG_bcp.952378.fcs 	 783449968
+952379 	 Flow cytometry result 	 D528_SPL_bcp.952379.fcs 	 931148840
+952380 	 Flow cytometry result 	 D536_LLN_bcp.952380.fcs 	 465576456
+952381 	 Flow cytometry result 	 D570_ILN_bcp.952381.fcs 	 148624532
+952382 	 Flow cytometry result 	 D528_LLN_bcp.952382.fcs 	 336241480
+952383 	 Flow cytometry result 	 D575_ILN_bcp.952383.fcs 	 447253236
+952384 	 Flow cytometry result 	 D553_LLN_bcp.952384.fcs 	 361791436
+952385 	 Flow cytometry result 	 D534_SPL_bcp.952385.fcs 	 528509928
+952386 	 Flow cytometry result 	 D345_MLN_bcp.952386.fcs 	 607235052
+952387 	 Flow cytometry result 	 D554_BLD_bcp.952387.fcs 	 960580492
+952388 	 Flow cytometry result 	 D367_BLD_bcp.952388.fcs 	 579612820
+952389 	 Flow cytometry result 	 D528_ILN_bcp.952389.fcs 	 541980304
+952390 	 Flow cytometry result 	 D574_LNG_bcp.952390.fcs 	 1324394516
+952391 	 Flow cytometry result 	 D533_BLD_bcp.952391.fcs 	 734467980
+952392 	 Flow cytometry result 	 D537_BM_bcp.952392.fcs 	 991576520
+952393 	 Flow cytometry result 	 D574_SPL_bcp.952393.fcs 	 525542868
+952394 	 Flow cytometry result 	 D511_BLD_bcp.952394.fcs 	 510768996
+952395 	 Flow cytometry result 	 D534_MLN_bcp.952395.fcs 	 423765648
+952396 	 Flow cytometry result 	 D561_BM_bcp.952396.fcs 	 849798880
+952397 	 Flow cytometry result 	 D573_MLN_bcp.952397.fcs 	 313255852
+952398 	 Flow cytometry result 	 D543_BLD_bcp.952398.fcs 	 1063878444
+952399 	 Flow cytometry result 	 D549_ILN_bcp.952399.fcs 	 199468480
+952400 	 Flow cytometry result 	 D542_SPL_bcp.952400.fcs 	 920787400
+952401 	 Flow cytometry result 	 D525_BM_bcp.952401.fcs 	 656066248
+952402 	 Flow cytometry result 	 D564_BM_bcp.952402.fcs 	 29587488
+952403 	 Flow cytometry result 	 D552_LLN_bcp.952403.fcs 	 420021828
+952404 	 Flow cytometry result 	 D534_BM_bcp.952404.fcs 	 913645992
+952405 	 Flow cytometry result 	 D530_BLD_bcp.952405.fcs 	 432764080
+952406 	 Flow cytometry result 	 D550_SPL_bcp.952406.fcs 	 361057348
+952407 	 Flow cytometry result 	 D319_MLN_bcp.952407.fcs 	 837980204
+952408 	 Flow cytometry result 	 D574_BLD_bcp.952408.fcs 	 854811476
+952409 	 Flow cytometry result 	 D562_SPL_bcp.952409.fcs 	 408492800
+952410 	 Flow cytometry result 	 D572_LNG_bcp.952410.fcs 	 1077034348
+952411 	 Flow cytometry result 	 D451_BM_bcp.952411.fcs 	 183377256
+952412 	 Flow cytometry result 	 D550_LNG_bcp.952412.fcs 	 549131620
+952413 	 Flow cytometry result 	 D568_BM_bcp.952413.fcs 	 1769637840
+952414 	 Flow cytometry result 	 D565_BLD_bcp.952414.fcs 	 661514324
+952415 	 Flow cytometry result 	 D568_BLD_bcp.952415.fcs 	 1037293844
+952416 	 Flow cytometry result 	 D334_MLN_bcp.952416.fcs 	 271815060
+952417 	 Flow cytometry result 	 D533_BM_bcp.952417.fcs 	 611605800
+952418 	 Flow cytometry result 	 D564_ILN_bcp.952418.fcs 	 194847748
+952419 	 Flow cytometry result 	 D469_LLN_bcp.952419.fcs 	 950431336
+952420 	 Flow cytometry result 	 D531_LLN_bcp.952420.fcs 	 528090312
+952421 	 Flow cytometry result 	 D418_ILN_bcp.952421.fcs 	 1066361424
+952422 	 Flow cytometry result 	 D548_LLN_bcp.952422.fcs 	 472126628
+952423 	 Flow cytometry result 	 D573_BLD_bcp.952423.fcs 	 280245075
+952424 	 Flow cytometry result 	 D383_ILN_bcp.952424.fcs 	 1170140496
+952425 	 Flow cytometry result 	 D564_LLN_bcp.952425.fcs 	 162361732
+952426 	 Flow cytometry result 	 D315_LNG_bcp.952426.fcs 	 462729428
+952427 	 Flow cytometry result 	 D565_SPL_bcp.952427.fcs 	 1060819124
+952428 	 Flow cytometry result 	 D320_LLN_bcp.952428.fcs 	 368761236
+952429 	 Flow cytometry result 	 D466_SPL_bcp.952429.fcs 	 575640840
+952430 	 Flow cytometry result 	 D550_BLD_bcp.952430.fcs 	 1136058340
+952431 	 Flow cytometry result 	 D568_SPL_bcp.952431.fcs 	 1252306868
+952432 	 Flow cytometry result 	 D552_ILN_bcp.952432.fcs 	 230757156
+952433 	 Flow cytometry result 	 D575_MLN_bcp.952433.fcs 	 355800756
+952434 	 Flow cytometry result 	 D540_BM_bcp.952434.fcs 	 792177584
+952435 	 Flow cytometry result 	 D554_BM_bcp.952435.fcs 	 620228264
+952436 	 Flow cytometry result 	 D528_BLD_bcp.952436.fcs 	 1231561164
+952437 	 Flow cytometry result 	 D559_MLN_bcp.952437.fcs 	 330160524
+952438 	 Flow cytometry result 	 D542_LLN_bcp.952438.fcs 	 83952076
+952439 	 Flow cytometry result 	 D561_BLD_bcp.952439.fcs 	 674680128
+952440 	 Flow cytometry result 	 D574_BM_bcp.952440.fcs 	 773824592
+952441 	 Flow cytometry result 	 D572_BLD_bcp.952441.fcs 	 1295617580
+952442 	 Flow cytometry result 	 D562_BLD_bcp.952442.fcs 	 274526176
+952443 	 Flow cytometry result 	 D564_LNG_bcp.952443.fcs 	 117172164
+952444 	 Flow cytometry result 	 D534_BLD_bcp.952444.fcs 	 811896556
+952445 	 Flow cytometry result 	 D563_ILN_bcp.952445.fcs 	 414809876
+952446 	 Flow cytometry result 	 D448_BM_bcp.952446.fcs 	 346474952
+952447 	 Flow cytometry result 	 D536_BLD_bcp.952447.fcs 	 912079628
+952448 	 Flow cytometry result 	 D541_BLD_bcp.952448.fcs 	 126172591
+952449 	 Flow cytometry result 	 D564_SPL_bcp.952449.fcs 	 47257988
+952450 	 Flow cytometry result 	 D451_SPL_bcp.952450.fcs 	 1224783816
+952451 	 Flow cytometry result 	 D550_LLN_bcp.952451.fcs 	 477051908
+952452 	 Flow cytometry result 	 D559_BLD_bcp.952452.fcs 	 964181452
+952453 	 Flow cytometry result 	 D466_LLN_bcp.952453.fcs 	 1350081352
+952454 	 Flow cytometry result 	 D549_SPL_bcp.952454.fcs 	 643418240
+952455 	 Flow cytometry result 	 D449_BLD_bcp.952455.fcs 	 521699852
+952456 	 Flow cytometry result 	 D537_BLD_bcp.952456.fcs 	 1152619788
+952457 	 Flow cytometry result 	 D572_MLN_bcp.952457.fcs 	 660535212
+952458 	 Flow cytometry result 	 D550_BM_bcp.952458.fcs 	 571413924
+952459 	 Flow cytometry result 	 D562_LNG_bcp.952459.fcs 	 498639808
+952460 	 Flow cytometry result 	 D550_BLD_328_tcp1.952460.fcs 	 63329573
+952461 	 Flow cytometry compensation or control 	 BV605 (Beads)_tcp1_con.952461.fcs 	 1045884
+952462 	 Flow cytometry compensation or control 	 Alexa Fluor 488 (Beads)_tcp1_con.952462.fcs 	 1045904
+952463 	 Flow cytometry compensation or control 	 PE (Cells)_tcp1_con.952463.fcs 	 1045880
+952464 	 Flow cytometry compensation or control 	 BV605 (Cells)_tcp1_con.952464.fcs 	 1045884
+952465 	 Flow cytometry compensation or control 	 PerCP-eFluor 710 (Beads)_tcp1_con.952465.fcs 	 1045908
+952466 	 Flow cytometry compensation or control 	 BUV395 (Beads)_tcp1_con.952466.fcs 	 1045888
+952467 	 Flow cytometry compensation or control 	 BV711 (Cells)_tcp1_con.952467.fcs 	 1045884
+952468 	 Flow cytometry compensation or control 	 BV510 (Cells)_tcp1_con.952468.fcs 	 1045884
+952469 	 Flow cytometry compensation or control 	 Alexa Fluor 700 (Beads)_tcp1_con.952469.fcs 	 1045904
+952470 	 Flow cytometry compensation or control 	 BV650 (Beads)_tcp1_con.952470.fcs 	 1045884
+952471 	 Flow cytometry compensation or control 	 Alexa Fluor 488 (Cells)_tcp1_con.952471.fcs 	 1045904
+952472 	 Flow cytometry compensation or control 	 BUV496 (Cells)_tcp1_con.952472.fcs 	 1045888
+952473 	 Flow cytometry compensation or control 	 BUV661 (Cells)_tcp1_con.952473.fcs 	 1045888
+952474 	 Flow cytometry compensation or control 	 APC (Cells)_tcp1_con.952474.fcs 	 1045880
+952475 	 Flow cytometry compensation or control 	 BV421 (Beads)_tcp1_con.952475.fcs 	 1045884
+952476 	 Flow cytometry compensation or control 	 PerCP-eFluor 710 (Cells)_tcp1_con.952476.fcs 	 1045908
+952477 	 Flow cytometry compensation or control 	 Alexa Fluor 700 (Cells)_tcp1_con.952477.fcs 	 1045904
+952478 	 Flow cytometry compensation or control 	 PerCP-Cy5.5 (Cells)_tcp1_con.952478.fcs 	 1045896
+952479 	 Flow cytometry compensation or control 	 BV750 (Cells)_tcp1_con.952479.fcs 	 1045884
+952480 	 Flow cytometry compensation or control 	 APC-Cy7 (Cells)_tcp1_con.952480.fcs 	 1045888
+952481 	 Flow cytometry compensation or control 	 BUV661 (Beads)_tcp1_con.952481.fcs 	 1045888
+952482 	 Flow cytometry compensation or control 	 BV510 (Beads)_tcp1_con.952482.fcs 	 1045884
+952483 	 Flow cytometry compensation or control 	 PE-Cy7 (Cells)_tcp1_con.952483.fcs 	 1045888
+952484 	 Flow cytometry compensation or control 	 PE-Cy7 (Beads)_tcp1_con.952484.fcs 	 1045888
+952485 	 Flow cytometry compensation or control 	 BV570 (Cells)_tcp1_con.952485.fcs 	 1045884
+952486 	 Flow cytometry compensation or control 	 PerCP-Cy5.5 (Beads)_tcp1_con.952486.fcs 	 1045896
+952487 	 Flow cytometry compensation or control 	 APC (Beads)_tcp1_con.952487.fcs 	 1045880
+952488 	 Flow cytometry compensation or control 	 BV750 (Beads)_tcp1_con.952488.fcs 	 1045884
+952489 	 Flow cytometry compensation or control 	 Unstained (Cells)_tcp1_con.952489.fcs 	 1045892
+952490 	 Flow cytometry compensation or control 	 BV421 (Cells)_tcp1_con.952490.fcs 	 1045884
+952491 	 Flow cytometry compensation or control 	 BV711 (Beads)_tcp1_con.952491.fcs 	 1045884
+952492 	 Flow cytometry compensation or control 	 BUV395 (Cells)_tcp1_con.952492.fcs 	 1045888
+952493 	 Flow cytometry compensation or control 	 BV650 (Cells)_tcp1_con.952493.fcs 	 1045884
+952494 	 Flow cytometry compensation or control 	 BV570 (Beads)_tcp1_con.952494.fcs 	 1045884
+952495 	 Flow cytometry compensation or control 	 PE (Beads)_tcp1_con.952495.fcs 	 1045880
+952496 	 Flow cytometry compensation or control 	 BUV496 (Beads)_tcp1_con.952496.fcs 	 1045888
+952497 	 Flow cytometry result 	 D387_BLD_328_tcp1.952497.fcs 	 59587237
+952498 	 Flow cytometry result 	 D536_SPL_328_tcp1.952498.fcs 	 53202469
+952499 	 Flow cytometry result 	 D534_BLD_CD328_tcp1.952499.fcs 	 19733623
+952500 	 Flow cytometry result 	 D469_BLD_DMSO_tcp1.952500.fcs 	 104006071
+952501 	 Flow cytometry result 	 D534_LLN_328_tcp1.952501.fcs 	 35176361
+952502 	 Flow cytometry result 	 D349_BLD_S_tcp1.952502.fcs 	 140032481
+952503 	 Flow cytometry result 	 D448_LLN_328_tcp1.952503.fcs 	 62074089
+952504 	 Flow cytometry result 	 D542_SPL_328_tcp1.952504.fcs 	 59429993
+952505 	 Flow cytometry result 	 D550_SPL_328_tcp1.952505.fcs 	 17860773
+952506 	 Flow cytometry result 	 D448_SPL_328_tcp1.952506.fcs 	 29089449
+952507 	 Flow cytometry result 	 D451_BM_DMSO_tcp1.952507.fcs 	 34752873
+952508 	 Flow cytometry result 	 D533_BM_328_tcp1.952508.fcs 	 17696873
+952509 	 Flow cytometry result 	 D531_SPL_DMSO_tcp1.952509.fcs 	 92729961
+952510 	 Flow cytometry result 	 D534_BM_DMSO_tcp1.952510.fcs 	 29015401
+952511 	 Flow cytometry result 	 D448_LLN_DMSO_tcp1.952511.fcs 	 48455913
+952512 	 Flow cytometry result 	 D536_BLD_S_tcp1.952512.fcs 	 28265767
+952513 	 Flow cytometry result 	 D531_SPL_S_tcp1.952513.fcs 	 85157921
+952514 	 Flow cytometry result 	 D469_BLD_S_tcp1.952514.fcs 	 104006063
+952515 	 Flow cytometry result 	 D448_BM_328_tcp1.952515.fcs 	 26691625
+952516 	 Flow cytometry result 	 D537_LLN_DMSO_tcp1.952516.fcs 	 17766762
+952517 	 Flow cytometry result 	 D550_BLD_S_tcp1.952517.fcs 	 81575329
+952518 	 Flow cytometry result 	 D536_LLN_DMSO_tcp1.952518.fcs 	 21086441
+952519 	 Flow cytometry result 	 D537_SPL_DMSO_tcp1.952519.fcs 	 23810409
+952520 	 Flow cytometry result 	 D448_SPL_S_tcp1.952520.fcs 	 29862370
+952521 	 Flow cytometry result 	 D534_BM_S_tcp1.952521.fcs 	 35372709
+952522 	 Flow cytometry result 	 D531_BLD_DMSO_tcp1.952522.fcs 	 62302063
+952523 	 Flow cytometry result 	 D469_LLN_328_tcp1.952523.fcs 	 34975013
+952524 	 Flow cytometry result 	 D533_BM_DMSO_tcp1.952524.fcs 	 14724137
+952525 	 Flow cytometry result 	 D528_SPL_DMSO_tcp1.952525.fcs 	 38785577
+952526 	 Flow cytometry result 	 D542_BM_DMSO_tcp1.952526.fcs 	 17872425
+952527 	 Flow cytometry result 	 D550_LLN_328_tcp1.952527.fcs 	 31014693
+952528 	 Flow cytometry result 	 D451_SPL_S_tcp1.952528.fcs 	 57216869
+952529 	 Flow cytometry result 	 D528_BLD_328_tcp1.952529.fcs 	 81087787
+952530 	 Flow cytometry result 	 D542_SPL_S_tcp1.952530.fcs 	 59241125
+952531 	 Flow cytometry result 	 D531_BLD_328_tcp1.952531.fcs 	 80001195
+952532 	 Flow cytometry result 	 D537_BM_DMSO_tcp1.952532.fcs 	 38640809
+952533 	 Flow cytometry result 	 D533_SPL_DMSO_tcp1.952533.fcs 	 44405450
+952534 	 Flow cytometry result 	 D537_LLN_S_tcp1.952534.fcs 	 23771301
+952535 	 Flow cytometry result 	 D531_BLD_S_tcp1.952535.fcs 	 87594023
+952536 	 Flow cytometry result 	 D528_BLD_DMSO_tcp1.952536.fcs 	 84337583
+952537 	 Flow cytometry result 	 D550_SPL_DMSO_tcp1.952537.fcs 	 19285157
+952538 	 Flow cytometry result 	 D466_LLN_DMSO_tcp1.952538.fcs 	 208006057
+952539 	 Flow cytometry result 	 D349_BLD_DMSO_tcp1.952539.fcs 	 125241192
+952540 	 Flow cytometry result 	 D534_LLN_S_tcp1.952540.fcs 	 35556581
+952541 	 Flow cytometry result 	 D525_BM_DMSO_tcp1.952541.fcs 	 43348265
+952542 	 Flow cytometry result 	 D534_BLD_DMSO_tcp1.952542.fcs 	 26654199
+952543 	 Flow cytometry result 	 D533_BM_S_tcp1.952543.fcs 	 13491109
+952544 	 Flow cytometry result 	 D528_LLN_DMSO_tcp1.952544.fcs 	 19068841
+952545 	 Flow cytometry result 	 D387_BLD_S_tcp1.952545.fcs 	 68652705
+952546 	 Flow cytometry result 	 D542_SPL_DMSO_tcp1.952546.fcs 	 67375593
+952547 	 Flow cytometry result 	 D451_SPL_328_tcp1.952547.fcs 	 85895081
+952548 	 Flow cytometry result 	 D466_SPL_328_tcp1.952548.fcs 	 64644137
+952549 	 Flow cytometry result 	 D536_BLD_DMSO_tcp1.952549.fcs 	 34796975
+952550 	 Flow cytometry result 	 D550_LLN_S_tcp1.952550.fcs 	 28819041
+952551 	 Flow cytometry result 	 D451_SPL_DMSO_tcp1.952551.fcs 	 104006057
+952552 	 Flow cytometry result 	 D466_LLN_S_tcp1.952552.fcs 	 208006053
+952553 	 Flow cytometry result 	 D525_SPL_328_tcp1.952553.fcs 	 66165865
+952554 	 Flow cytometry result 	 D525_LLN_S_tcp1.952554.fcs 	 24322913
+952555 	 Flow cytometry result 	 D451_BM_S_tcp1.952555.fcs 	 52020197
+952556 	 Flow cytometry result 	 D550_BM_DMSO_tcp1.952556.fcs 	 28697573
+952557 	 Flow cytometry result 	 D469_LLN_S_tcp1.952557.fcs 	 37268833
+952558 	 Flow cytometry result 	 D550_SPL_S_tcp1.952558.fcs 	 22955937
+952559 	 Flow cytometry result 	 D534_SPL_DMSO_tcp1.952559.fcs 	 31966505
+952560 	 Flow cytometry result 	 D534_BLD_S_tcp1.952560.fcs 	 28136815
+952561 	 Flow cytometry result 	 D550_LLN_DMSO_tcp1.952561.fcs 	 32298469
+952562 	 Flow cytometry result 	 D466_LLN_328_tcp1.952562.fcs 	 104006057
+952563 	 Flow cytometry result 	 D528_SPL_328_tcp1.952563.fcs 	 78247333
+952564 	 Flow cytometry result 	 D550_LNG_S_tcp1.952564.fcs 	 42264161
+952565 	 Flow cytometry result 	 D534_SPL_328_tcp1.952565.fcs 	 34772009
+952566 	 Flow cytometry result 	 D550_BLD_DMSO_tcp1.952566.fcs 	 72474085
+952567 	 Flow cytometry result 	 D469_BLD_328_tcp1.952567.fcs 	 104006067
+952568 	 Flow cytometry result 	 D528_LLN_S_tcp1.952568.fcs 	 23834529
+952569 	 Flow cytometry result 	 D469_SPL_S_tcp1.952569.fcs 	 42630241
+952570 	 Flow cytometry result 	 D466_SPL_S_tcp1.952570.fcs 	 65724901
+952571 	 Flow cytometry result 	 D533_LLN_S_tcp1.952571.fcs 	 27653413
+952572 	 Flow cytometry result 	 D534_LLN_DMSO_tcp1.952572.fcs 	 35346921
+952573 	 Flow cytometry result 	 D537_LLN_328_tcp1.952573.fcs 	 905449
+952574 	 Flow cytometry result 	 D536_LLN_328_tcp1.952574.fcs 	 17951461
+952575 	 Flow cytometry result 	 D448_SPL_DMSO_tcp1.952575.fcs 	 28869801
+952576 	 Flow cytometry result 	 D528_SPL_S_tcp1.952576.fcs 	 76995169
+952577 	 Flow cytometry result 	 D537_SPL_328_tcp1.952577.fcs 	 35836969
+952578 	 Flow cytometry result 	 D533_LLN_328_tcp1.952578.fcs 	 8787817
+952579 	 Flow cytometry result 	 D531_LLN_S_tcp1.952579.fcs 	 16922273
+952580 	 Flow cytometry result 	 D550_BM_328_tcp1.952580.fcs 	 32060513
+952581 	 Flow cytometry result 	 D533_SPL_328_tcp1.952581.fcs 	 56939813
+952582 	 Flow cytometry result 	 D525_SPL_DMSO_tcp1.952582.fcs 	 67502057
+952583 	 Flow cytometry result 	 D466_SPL_DMSO_tcp1.952583.fcs 	 72251945
+952584 	 Flow cytometry result 	 D533_LLN_DMSO_tcp1.952584.fcs 	 44794281
+952585 	 Flow cytometry result 	 D448_LLN_S_tcp1.952585.fcs 	 68220901
+952586 	 Flow cytometry result 	 D537_BM_S_tcp1.952586.fcs 	 35717157
+952587 	 Flow cytometry result 	 D448_BM_DMSO_tcp1.952587.fcs 	 28800745
+952588 	 Flow cytometry result 	 D542_BM_S_tcp1.952588.fcs 	 18919909
+952589 	 Flow cytometry result 	 D525_BM_328_tcp1.952589.fcs 	 40984553
+952590 	 Flow cytometry result 	 D469_LLN_DMSO_tcp1.952590.fcs 	 34522409
+952591 	 Flow cytometry result 	 D525_SPL_S_tcp1.952591.fcs 	 67878113
+952592 	 Flow cytometry result 	 D550_BM_S_tcp1.952592.fcs 	 32508125
+952593 	 Flow cytometry result 	 D534_SPL_S_tcp1.952593.fcs 	 38761445
+952594 	 Flow cytometry result 	 D536_BLD_328_tcp1.952594.fcs 	 22564907
+952595 	 Flow cytometry result 	 D525_BM_S_tcp1.952595.fcs 	 39358821
+952596 	 Flow cytometry result 	 D387_BLD_DMSO_tcp1.952596.fcs 	 208006053
+952597 	 Flow cytometry result 	 D550_LNG_DMSO_tcp1.952597.fcs 	 39362981
+952598 	 Flow cytometry result 	 D349_BLD_328_tcp1.952598.fcs 	 104006053
+952599 	 Flow cytometry result 	 D537_BM_328_tcp1.952599.fcs 	 31395753
+952600 	 Flow cytometry result 	 D451_BM_328_tcp1.952600.fcs 	 45567209
+952601 	 Flow cytometry result 	 D542_BM_328_tcp1.952601.fcs 	 18671145
+952602 	 Flow cytometry result 	 D536_LLN_S_tcp1.952602.fcs 	 21970849
+952603 	 Flow cytometry result 	 D550_LNG_328_tcp1.952603.fcs 	 39348837
+952604 	 Flow cytometry result 	 D537_SPL_S_tcp1.952604.fcs 	 38701541
+952605 	 Flow cytometry result 	 D536_SPL_DMSO_tcp1.952605.fcs 	 68487977
+952606 	 Flow cytometry result 	 D531_SPL_328_tcp1.952606.fcs 	 96229349
+952607 	 Flow cytometry result 	 D534_BM_328_tcp1.952607.fcs 	 28586921
+952608 	 Flow cytometry result 	 D528_BLD_S_tcp1.952608.fcs 	 84696999
+952609 	 Flow cytometry result 	 D531_LLN_328_tcp1.952609.fcs 	 15941349
+952610 	 Flow cytometry result 	 D536_SPL_S_tcp1.952610.fcs 	 64691553
+952611 	 Flow cytometry result 	 D525_LLN_DMSO_tcp1.952611.fcs 	 23034153
+952612 	 Flow cytometry result 	 D448_BM_S_tcp1.952612.fcs 	 30127781
+952613 	 Flow cytometry result 	 D533_SPL_S_tcp1.952613.fcs 	 45508961
+952614 	 Flow cytometry result 	 D525_LLN_328_tcp1.952614.fcs 	 24563365
+952615 	 Flow cytometry result 	 D469_SPL_328_tcp1.952615.fcs 	 68475493
+952616 	 Flow cytometry result 	 D528_LLN_328_tcp1.952616.fcs 	 23829541
+952617 	 Flow cytometry result 	 D531_LLN_DMSO_tcp1.952617.fcs 	 12689897
+952618 	 Flow cytometry result 	 D453_SPL_S_1_tcp5.952618.fcs 	 22915372
+952619 	 Flow cytometry compensation or control 	 BV605 (Beads)_tcp5_con.952619.fcs 	 566224
+952620 	 Flow cytometry compensation or control 	 Alexa Fluor 488 (Beads)_tcp5_con.952620.fcs 	 566244
+952621 	 Flow cytometry compensation or control 	 Lung unstained (Cells)_tcp5_con.952621.fcs 	 566244
+952622 	 Flow cytometry compensation or control 	 PE (Cells)_tcp5_con.952622.fcs 	 566220
+952623 	 Flow cytometry compensation or control 	 BV605 (Cells)_tcp5_con.952623.fcs 	 566224
+952624 	 Flow cytometry compensation or control 	 PerCP-eFluor 710 (Beads)_tcp5_con.952624.fcs 	 566240
+952625 	 Flow cytometry compensation or control 	 BUV395 (Beads)_tcp5_con.952625.fcs 	 566228
+952626 	 Flow cytometry compensation or control 	 BV711 (Cells)_tcp5_con.952626.fcs 	 566224
+952627 	 Flow cytometry compensation or control 	 Blood unstained (Cells)_tcp5_con.952627.fcs 	 566244
+952628 	 Flow cytometry compensation or control 	 BV510 (Cells)_tcp5_con.952628.fcs 	 566224
+952629 	 Flow cytometry compensation or control 	 Alexa Fluor 700 (Beads)_tcp5_con.952629.fcs 	 566244
+952630 	 Flow cytometry compensation or control 	 BV650 (Beads)_tcp5_con.952630.fcs 	 566220
+952631 	 Flow cytometry compensation or control 	 Alexa Fluor 488 (Cells)_tcp5_con.952631.fcs 	 566244
+952632 	 Flow cytometry compensation or control 	 BUV496 (Cells)_tcp5_con.952632.fcs 	 566228
+952633 	 Flow cytometry compensation or control 	 BUV661 (Cells)_tcp5_con.952633.fcs 	 566228
+952634 	 Flow cytometry compensation or control 	 APC (Cells)_tcp5_con.952634.fcs 	 566220
+952635 	 Flow cytometry compensation or control 	 PE-Dazzle594 (Cells)_tcp5_con.952635.fcs 	 566232
+952636 	 Flow cytometry compensation or control 	 BV421 (Beads)_tcp5_con.952636.fcs 	 566224
+952637 	 Flow cytometry compensation or control 	 MLN unstained (Cells)_tcp5_con.952637.fcs 	 566240
+952638 	 Flow cytometry compensation or control 	 PerCP-eFluor 710 (Cells)_tcp5_con.952638.fcs 	 566240
+952639 	 Flow cytometry compensation or control 	 BUV737 (Cells)_tcp5_con.952639.fcs 	 546516
+952640 	 Flow cytometry compensation or control 	 Alexa Fluor 700 (Cells)_tcp5_con.952640.fcs 	 566244
+952641 	 Flow cytometry compensation or control 	 PerCP-Cy5.5 (Cells)_tcp5_con.952641.fcs 	 566236
+952642 	 Flow cytometry compensation or control 	 BV750 (Cells)_tcp5_con.952642.fcs 	 566224
+952643 	 Flow cytometry compensation or control 	 APC-Cy7 (Cells)_tcp5_con.952643.fcs 	 1126232
+952644 	 Flow cytometry compensation or control 	 BUV661 (Beads)_tcp5_con.952644.fcs 	 566228
+952645 	 Flow cytometry compensation or control 	 BV510 (Beads)_tcp5_con.952645.fcs 	 566224
+952646 	 Flow cytometry compensation or control 	 PE-Cy7 (Cells)_tcp5_con.952646.fcs 	 566228
+952647 	 Flow cytometry compensation or control 	 PE-Cy7 (Beads)_tcp5_con.952647.fcs 	 566228
+952648 	 Flow cytometry compensation or control 	 BV570 (Cells)_tcp5_con.952648.fcs 	 566224
+952649 	 Flow cytometry compensation or control 	 PerCP-Cy5.5 (Beads)_tcp5_con.952649.fcs 	 566236
+952650 	 Flow cytometry compensation or control 	 APC (Beads)_tcp5_con.952650.fcs 	 566220
+952651 	 Flow cytometry compensation or control 	 BV750 (Beads)_tcp5_con.952651.fcs 	 566224
+952652 	 Flow cytometry compensation or control 	 BUV737 (Beads)_tcp5_con.952652.fcs 	 566228
+952653 	 Flow cytometry compensation or control 	 LLN unstained (Cells)_tcp5_con.952653.fcs 	 566240
+952654 	 Flow cytometry compensation or control 	 Unstained (Cells)_tcp5_con.952654.fcs 	 566232
+952655 	 Flow cytometry compensation or control 	 BV421 (Cells)_tcp5_con.952655.fcs 	 566224
+952656 	 Flow cytometry compensation or control 	 Spleen unstained (Cells)_tcp5_con.952656.fcs 	 566248
+952657 	 Flow cytometry compensation or control 	 BV711 (Beads)_tcp5_con.952657.fcs 	 566224
+952658 	 Flow cytometry compensation or control 	 BUV395 (Cells)_tcp5_con.952658.fcs 	 1686228
+952659 	 Flow cytometry compensation or control 	 BV650 (Cells)_tcp5_con.952659.fcs 	 566220
+952660 	 Flow cytometry compensation or control 	 BV570 (Beads)_tcp5_con.952660.fcs 	 566224
+952661 	 Flow cytometry compensation or control 	 PE (Beads)_tcp5_con.952661.fcs 	 566220
+952662 	 Flow cytometry compensation or control 	 PE-Dazzle594 (Beads)_tcp5_con.952662.fcs 	 566232
+952663 	 Flow cytometry compensation or control 	 BUV496 (Beads)_tcp5_con.952663.fcs 	 566228
+952664 	 Flow cytometry result 	 D321_BLD_328_tcp5.952664.fcs 	 22384938
+952665 	 Flow cytometry result 	 D341_SPL_S_tcp5.952665.fcs 	 22623268
+952666 	 Flow cytometry result 	 D303_LLN_328_tcp5.952666.fcs 	 84728613
+952667 	 Flow cytometry result 	 D309_LNG_DMSO_tcp5.952667.fcs 	 112006437
+952668 	 Flow cytometry result 	 D342_LLN_DMSO_tcp5.952668.fcs 	 22699428
+952669 	 Flow cytometry result 	 D430_LNG_DMSO_tcp5.952669.fcs 	 82011045
+952670 	 Flow cytometry result 	 D341_MLN_328_tcp5.952670.fcs 	 22539049
+952671 	 Flow cytometry result 	 D321_BM_S_tcp5.952671.fcs 	 34051743
+952672 	 Flow cytometry result 	 D453_BM_DMSO_tcp5.952672.fcs 	 34357284
+952673 	 Flow cytometry result 	 D210_BM_DMSO_tcp5.952673.fcs 	 45735588
+952674 	 Flow cytometry result 	 D430_LNG_S_tcp5.952674.fcs 	 34282016
+952675 	 Flow cytometry result 	 D303_LNG_DMSO_tcp5.952675.fcs 	 63634085
+952676 	 Flow cytometry result 	 D342_LLN_S_tcp5.952676.fcs 	 22598175
+952677 	 Flow cytometry result 	 D210_SPL_DMSO_tcp5.952677.fcs 	 112006441
+952678 	 Flow cytometry result 	 D309_LNG_S_tcp5.952678.fcs 	 112006432
+952679 	 Flow cytometry result 	 D453_SPL_DMSO_tcp5.952679.fcs 	 22908201
+952680 	 Flow cytometry result 	 D210_MLN_DMSO_tcp5.952680.fcs 	 28139048
+952681 	 Flow cytometry result 	 D303_BM_DMSO_tcp5.952681.fcs 	 22668068
+952682 	 Flow cytometry result 	 D210_MLN_328_tcp5.952682.fcs 	 30953385
+952683 	 Flow cytometry result 	 D303_LNG_328_tcp5.952683.fcs 	 112006438
+952684 	 Flow cytometry result 	 D430_LNG_328_tcp5.952684.fcs 	 56823590
+952685 	 Flow cytometry result 	 D464_BLD_DMSO_tcp5.952685.fcs 	 23261225
+952686 	 Flow cytometry result 	 D453_SPL_328_tcp5.952686.fcs 	 23128618
+952687 	 Flow cytometry result 	 D210_SPL_S_tcp5.952687.fcs 	 112006436
+952688 	 Flow cytometry result 	 D303_BM_328_tcp5.952688.fcs 	 22629541
+952689 	 Flow cytometry result 	 D430_LLN_S_tcp5.952689.fcs 	 22641183
+952690 	 Flow cytometry result 	 D321_MLN_DMSO_tcp5.952690.fcs 	 16972200
+952691 	 Flow cytometry result 	 D342_MLN_DMSO_tcp5.952691.fcs 	 22611620
+952692 	 Flow cytometry result 	 D341_MLN_DMSO_tcp5.952692.fcs 	 22589224
+952693 	 Flow cytometry result 	 D303_LNG_S_tcp5.952693.fcs 	 52116000
+952694 	 Flow cytometry result 	 D303_LLN_DMSO_tcp5.952694.fcs 	 78799780
+952695 	 Flow cytometry result 	 D453_BM_328_tcp5.952695.fcs 	 33730981
+952696 	 Flow cytometry result 	 D321_BLD_S_tcp5.952696.fcs 	 22545316
+952697 	 Flow cytometry result 	 D321_MLN_S_tcp5.952697.fcs 	 16933667
+952698 	 Flow cytometry result 	 D342_MLN_S_tcp5.952698.fcs 	 22489759
+952699 	 Flow cytometry result 	 D451_BLD_S_tcp5.952699.fcs 	 57101348
+952700 	 Flow cytometry result 	 D341_MLN_S_tcp5.952700.fcs 	 22500515
+952701 	 Flow cytometry result 	 D453_BM_S_tcp5.952701.fcs 	 33787423
+952702 	 Flow cytometry result 	 D210_MLN_S_tcp5.952702.fcs 	 28047651
+952703 	 Flow cytometry result 	 D321_BLD_DMSO_tcp5.952703.fcs 	 22558761
+952704 	 Flow cytometry result 	 D303_BM_S_tcp5.952704.fcs 	 22632223
+952705 	 Flow cytometry result 	 D451_BLD_328_tcp5.952705.fcs 	 57395242
+952706 	 Flow cytometry result 	 D210_SPL_328_tcp5.952706.fcs 	 112006442
+952707 	 Flow cytometry result 	 D453_LLN_DMSO_tcp5.952707.fcs 	 25312168
+952708 	 Flow cytometry result 	 D430_LLN_DMSO_tcp5.952708.fcs 	 22509476
+952709 	 Flow cytometry result 	 D321_BM_328_tcp5.952709.fcs 	 33867173
+952710 	 Flow cytometry result 	 D321_BM_DMSO_tcp5.952710.fcs 	 33730980
+952711 	 Flow cytometry result 	 D430_LLN_328_tcp5.952711.fcs 	 22522917
+952712 	 Flow cytometry result 	 D451_BLD_DMSO_tcp5.952712.fcs 	 56501929
+952713 	 Flow cytometry result 	 D341_SPL_DMSO_tcp5.952713.fcs 	 22546217
+952714 	 Flow cytometry result 	 D464_BLD_328_tcp5.952714.fcs 	 22939562
+952715 	 Flow cytometry result 	 D210_BM_S_tcp5.952715.fcs 	 45337759
+952716 	 Flow cytometry result 	 D341_SPL_328_tcp5.952716.fcs 	 22774698
+952717 	 Flow cytometry result 	 D210_BM_328_tcp5.952717.fcs 	 34540965
+952718 	 Flow cytometry result 	 D453_LLN_S_tcp5.952718.fcs 	 33963043
+952719 	 Flow cytometry result 	 D342_LLN_328_tcp5.952719.fcs 	 22695845
+952720 	 Flow cytometry result 	 D464_BLD_S_tcp5.952720.fcs 	 23125924
+952721 	 Flow cytometry result 	 D303_LLN_S_tcp5.952721.fcs 	 84709791
+952722 	 Flow cytometry result 	 D321_MLN_328_tcp5.952722.fcs 	 11342633
+952723 	 Flow cytometry result 	 D342_MLN_328_tcp5.952723.fcs 	 17716773
+952724 	 Flow cytometry result 	 D453_LLN_328_tcp5.952724.fcs 	 22876841
+952725 	 Flow cytometry result 	 D309_LNG_328_tcp5.952725.fcs 	 112006438
+952726 	 Flow cytometry result 	 D553_LLN_DMSO_tcp4.952726.fcs 	 15415829
+952727 	 Flow cytometry compensation or control 	 BV605 (Beads)_tcp4_con.952727.fcs 	 566208
+952728 	 Flow cytometry compensation or control 	 Alexa Fluor 488 (Beads)_tcp4_con.952728.fcs 	 566228
+952729 	 Flow cytometry compensation or control 	 PerCP-eFluor 710 (Beads)_tcp4_con.952729.fcs 	 566232
+952730 	 Flow cytometry compensation or control 	 BUV395 (Beads)_tcp4_con.952730.fcs 	 566212
+952731 	 Flow cytometry compensation or control 	 Alexa Fluor 700 (Beads)_tcp4_con.952731.fcs 	 566228
+952732 	 Flow cytometry compensation or control 	 BV650 (Beads)_tcp4_con.952732.fcs 	 566208
+952733 	 Flow cytometry compensation or control 	 BV421 (Beads)_tcp4_con.952733.fcs 	 566208
+952734 	 Flow cytometry compensation or control 	 BUV615 (Beads)_tcp4_con.952734.fcs 	 566212
+952735 	 Flow cytometry compensation or control 	 BV480 (Beads)_tcp4_con.952735.fcs 	 566208
+952736 	 Flow cytometry compensation or control 	 BUV805 (Beads)_tcp4_con.952736.fcs 	 566212
+952737 	 Flow cytometry compensation or control 	 APC-Cy7 (Cells)_tcp4_con.952737.fcs 	 566212
+952738 	 Flow cytometry compensation or control 	 BUV661 (Beads)_tcp4_con.952738.fcs 	 566212
+952739 	 Flow cytometry compensation or control 	 PE-Cy7 (Beads)_tcp4_con.952739.fcs 	 566212
+952740 	 Flow cytometry compensation or control 	 PerCP-Cy5.5 (Beads)_tcp4_con.952740.fcs 	 566220
+952741 	 Flow cytometry compensation or control 	 APC (Beads)_tcp4_con.952741.fcs 	 566204
+952742 	 Flow cytometry compensation or control 	 BV750 (Beads)_tcp4_con.952742.fcs 	 566208
+952743 	 Flow cytometry compensation or control 	 Unstained (Cells)_tcp4_con.952743.fcs 	 566220
+952744 	 Flow cytometry compensation or control 	 BV711 (Beads)_tcp4_con.952744.fcs 	 566208
+952745 	 Flow cytometry compensation or control 	 BV570 (Beads)_tcp4_con.952745.fcs 	 566208
+952746 	 Flow cytometry compensation or control 	 PE (Beads)_tcp4_con.952746.fcs 	 566204
+952747 	 Flow cytometry compensation or control 	 BUV496 (Beads)_tcp4_con.952747.fcs 	 566212
+952748 	 Flow cytometry result 	 D572_LNG_328_tcp4.952748.fcs 	 88834957
+952749 	 Flow cytometry result 	 D563_MLN_S_tcp4.952749.fcs 	 28830509
+952750 	 Flow cytometry result 	 D574_MLN_328_tcp4.952750.fcs 	 36004117
+952751 	 Flow cytometry result 	 D573_MLN_328_tcp4.952751.fcs 	 37852561
+952752 	 Flow cytometry result 	 D565_BLD_328_tcp4.952752.fcs 	 70513561
+952753 	 Flow cytometry result 	 D530_LNG_DMSO_tcp4.952753.fcs 	 114661273
+952754 	 Flow cytometry result 	 D574_SPL_S_tcp4.952754.fcs 	 59199761
+952755 	 Flow cytometry result 	 D570_BLD_DMSO_tcp4.952755.fcs 	 75666461
+952756 	 Flow cytometry result 	 D554_BLD_S_tcp4.952756.fcs 	 42531473
+952757 	 Flow cytometry result 	 D565_SPL_DMSO_tcp4.952757.fcs 	 61969309
+952758 	 Flow cytometry result 	 D568_SPL_S_tcp4.952758.fcs 	 91504813
+952759 	 Flow cytometry result 	 D563_ILN_328_tcp4.952759.fcs 	 33377713
+952760 	 Flow cytometry result 	 D558_BLD_328_tcp4.952760.fcs 	 68075537
+952761 	 Flow cytometry result 	 D572_LNG_S_tcp4.952761.fcs 	 67034377
+952762 	 Flow cytometry result 	 D554_BM_DMSO_tcp4.952762.fcs 	 40103321
+952763 	 Flow cytometry result 	 D553_LLN_S_tcp4.952763.fcs 	 18358289
+952764 	 Flow cytometry result 	 D573_LNG_328_tcp4.952764.fcs 	 99020689
+952765 	 Flow cytometry result 	 D541_SPL_S_tcp4.952765.fcs 	 23121425
+952766 	 Flow cytometry result 	 D574_BM_328_tcp4.952766.fcs 	 62592913
+952767 	 Flow cytometry result 	 D554_MLN_DMSO_tcp4.952767.fcs 	 28066457
+952768 	 Flow cytometry result 	 D568_LNG_S_tcp4.952768.fcs 	 104488749
+952769 	 Flow cytometry result 	 D530_LLN_328_tcp4.952769.fcs 	 24730645
+952770 	 Flow cytometry result 	 D558_SPL_DMSO_tcp4.952770.fcs 	 38733329
+952771 	 Flow cytometry result 	 D559_LLN_S_tcp4.952771.fcs 	 21368849
+952772 	 Flow cytometry result 	 D563_SPL_328_tcp4.952772.fcs 	 44516785
+952773 	 Flow cytometry result 	 D572_LLN_DMSO_tcp4.952773.fcs 	 44417553
+952774 	 Flow cytometry result 	 D574_SPL_DMSO_tcp4.952774.fcs 	 47245333
+952775 	 Flow cytometry result 	 D530_LLN_DMSO_tcp4.952775.fcs 	 42552089
+952776 	 Flow cytometry result 	 D574_BLD_328_tcp4.952776.fcs 	 121313173
+952777 	 Flow cytometry result 	 D568_LLN_S_tcp4.952777.fcs 	 45738029
+952778 	 Flow cytometry result 	 D568_BLD_S_tcp4.952778.fcs 	 104359725
+952779 	 Flow cytometry result 	 D568_BM_DMSO_tcp4.952779.fcs 	 96978481
+952780 	 Flow cytometry result 	 D575_SPL_S_tcp4.952780.fcs 	 26141837
+952781 	 Flow cytometry result 	 D568_BLD_DMSO_tcp4.952781.fcs 	 112006193
+952782 	 Flow cytometry result 	 D568_ILN_S_tcp4.952782.fcs 	 44818733
+952783 	 Flow cytometry result 	 D568_BLD_328_tcp4.952783.fcs 	 112006193
+952784 	 Flow cytometry result 	 D559_LLN_DMSO_tcp4.952784.fcs 	 20436121
+952785 	 Flow cytometry result 	 D572_LLN_328_tcp4.952785.fcs 	 45736461
+952786 	 Flow cytometry result 	 D573_BM_DMSO_tcp4.952786.fcs 	 69932945
+952787 	 Flow cytometry result 	 D540_LLN_328_tcp4.952787.fcs 	 31103893
+952788 	 Flow cytometry result 	 D559_ILN_328_tcp4.952788.fcs 	 18434457
+952789 	 Flow cytometry result 	 D575_BLD_DMSO_tcp4.952789.fcs 	 48627861
+952790 	 Flow cytometry result 	 D565_LLN_S_tcp4.952790.fcs 	 35536405
+952791 	 Flow cytometry result 	 D572_BM_S_tcp4.952791.fcs 	 12838921
+952792 	 Flow cytometry result 	 D563_BLD_328_tcp4.952792.fcs 	 51108657
+952793 	 Flow cytometry result 	 D570_ILN_328_tcp4.952793.fcs 	 25774489
+952794 	 Flow cytometry result 	 D574_LNG_DMSO_tcp4.952794.fcs 	 138294165
+952795 	 Flow cytometry result 	 D568_MLN_S_tcp4.952795.fcs 	 41870893
+952796 	 Flow cytometry result 	 D570_BLD_328_tcp4.952796.fcs 	 81268249
+952797 	 Flow cytometry result 	 D559_MLN_DMSO_tcp4.952797.fcs 	 15198109
+952798 	 Flow cytometry result 	 D575_ILN_DMSO_tcp4.952798.fcs 	 23801493
+952799 	 Flow cytometry result 	 D553_LNG_328_tcp4.952799.fcs 	 121701137
+952800 	 Flow cytometry result 	 D572_SPL_328_tcp4.952800.fcs 	 7581197
+952801 	 Flow cytometry result 	 D530_BLD_S_tcp4.952801.fcs 	 59370897
+952802 	 Flow cytometry result 	 D570_BM_328_tcp4.952802.fcs 	 75849241
+952803 	 Flow cytometry result 	 D558_LNG_S_tcp4.952803.fcs 	 85819917
+952804 	 Flow cytometry result 	 D315_LNG_S_tcp4.952804.fcs 	 112006421
+952805 	 Flow cytometry result 	 D540_SPL_S_tcp4.952805.fcs 	 43826193
+952806 	 Flow cytometry result 	 D572_BLD_S_tcp4.952806.fcs 	 93045257
+952807 	 Flow cytometry result 	 D559_BLD_328_tcp4.952807.fcs 	 23266581
+952808 	 Flow cytometry result 	 D568_SPL_328_tcp4.952808.fcs 	 81245617
+952809 	 Flow cytometry result 	 D554_SPL_DMSO_tcp4.952809.fcs 	 32732821
+952810 	 Flow cytometry result 	 D540_BM_DMSO_tcp4.952810.fcs 	 54834453
+952811 	 Flow cytometry result 	 D540_BM_328_tcp4.952811.fcs 	 52656277
+952812 	 Flow cytometry result 	 D572_MLN_DMSO_tcp4.952812.fcs 	 40876561
+952813 	 Flow cytometry result 	 D558_BLD_S_tcp4.952813.fcs 	 70669453
+952814 	 Flow cytometry result 	 D575_BM_328_tcp4.952814.fcs 	 38454673
+952815 	 Flow cytometry result 	 D541_BLD_328_tcp4.952815.fcs 	 63444117
+952816 	 Flow cytometry result 	 D559_LNG_S_tcp4.952816.fcs 	 128874517
+952817 	 Flow cytometry result 	 D568_LNG_328_tcp4.952817.fcs 	 98059057
+952818 	 Flow cytometry result 	 D541_BLD_DMSO_tcp4.952818.fcs 	 52927769
+952819 	 Flow cytometry result 	 D574_LNG_S_tcp4.952819.fcs 	 137576465
+952820 	 Flow cytometry result 	 D558_SPL_328_tcp4.952820.fcs 	 43885329
+952821 	 Flow cytometry result 	 D574_SPL_328_tcp4.952821.fcs 	 52006677
+952822 	 Flow cytometry result 	 D568_ILN_328_tcp4.952822.fcs 	 47708337
+952823 	 Flow cytometry result 	 D559_MLN_S_tcp4.952823.fcs 	 17172885
+952824 	 Flow cytometry result 	 D553_BLD_DMSO_tcp4.952824.fcs 	 42998293
+952825 	 Flow cytometry result 	 D575_SPL_328_tcp4.952825.fcs 	 25589905
+952826 	 Flow cytometry result 	 D570_LLN_DMSO_tcp4.952826.fcs 	 34127005
+952827 	 Flow cytometry result 	 D570_LLN_328_tcp4.952827.fcs 	 39709977
+952828 	 Flow cytometry result 	 D573_MLN_S_tcp4.952828.fcs 	 37659917
+952829 	 Flow cytometry result 	 D573_SPL_328_tcp4.952829.fcs 	 40298641
+952830 	 Flow cytometry result 	 D568_BM_328_tcp4.952830.fcs 	 96068141
+952831 	 Flow cytometry result 	 D530_BLD_DMSO_tcp4.952831.fcs 	 3485593
+952832 	 Flow cytometry result 	 D573_MLN_DMSO_tcp4.952832.fcs 	 41122961
+952833 	 Flow cytometry result 	 D554_BM_S_tcp4.952833.fcs 	 37245973
+952834 	 Flow cytometry result 	 D541_MLN_DMSO_tcp4.952834.fcs 	 11764633
+952835 	 Flow cytometry result 	 D540_ILN_DMSO_tcp4.952835.fcs 	 28252825
+952836 	 Flow cytometry result 	 D554_BM_328_tcp4.952836.fcs 	 40976921
+952837 	 Flow cytometry result 	 D541_MLN_S_tcp4.952837.fcs 	 14189201
+952838 	 Flow cytometry result 	 D541_LNG_S_tcp4.952838.fcs 	 63684241
+952839 	 Flow cytometry result 	 D559_SPL_S_tcp4.952839.fcs 	 36782741
+952840 	 Flow cytometry result 	 D554_SPL_S_tcp4.952840.fcs 	 39235981
+952841 	 Flow cytometry result 	 D573_LNG_S_tcp4.952841.fcs 	 86003597
+952842 	 Flow cytometry result 	 D558_BLD_DMSO_tcp4.952842.fcs 	 61940625
+952843 	 Flow cytometry result 	 D530_LNG_328_tcp4.952843.fcs 	 90217493
+952844 	 Flow cytometry result 	 D530_LNG_S_tcp4.952844.fcs 	 88161169
+952845 	 Flow cytometry result 	 D568_SPL_DMSO_tcp4.952845.fcs 	 79915953
+952846 	 Flow cytometry result 	 D572_BM_DMSO_tcp4.952846.fcs 	 23918861
+952847 	 Flow cytometry result 	 D570_ILN_S_tcp4.952847.fcs 	 32294677
+952848 	 Flow cytometry result 	 D530_LLN_S_tcp4.952848.fcs 	 23455633
+952849 	 Flow cytometry result 	 D530_SPL_328_tcp4.952849.fcs 	 49020309
+952850 	 Flow cytometry result 	 D565_BLD_DMSO_tcp4.952850.fcs 	 93600797
+952851 	 Flow cytometry result 	 D573_BLD_S_tcp4.952851.fcs 	 48813325
+952852 	 Flow cytometry result 	 D572_LNG_DMSO_tcp4.952852.fcs 	 94807697
+952853 	 Flow cytometry result 	 D541_SPL_328_tcp4.952853.fcs 	 18903061
+952854 	 Flow cytometry result 	 D570_BM_DMSO_tcp4.952854.fcs 	 63635865
+952855 	 Flow cytometry result 	 D540_SPL_328_tcp4.952855.fcs 	 49548949
+952856 	 Flow cytometry result 	 D572_SPL_S_tcp4.952856.fcs 	 7783689
+952857 	 Flow cytometry result 	 D559_SPL_328_tcp4.952857.fcs 	 34671769
+952858 	 Flow cytometry result 	 D554_MLN_328_tcp4.952858.fcs 	 38051481
+952859 	 Flow cytometry result 	 D573_BLD_DMSO_tcp4.952859.fcs 	 30012561
+952860 	 Flow cytometry result 	 D565_ILN_DMSO_tcp4.952860.fcs 	 31180957
+952861 	 Flow cytometry result 	 D572_BLD_DMSO_tcp4.952861.fcs 	 85456145
+952862 	 Flow cytometry result 	 D572_SPL_DMSO_tcp4.952862.fcs 	 16807313
+952863 	 Flow cytometry result 	 D558_SPL_S_tcp4.952863.fcs 	 48762253
+952864 	 Flow cytometry result 	 D574_LLN_S_tcp4.952864.fcs 	 35022993
+952865 	 Flow cytometry result 	 D553_SPL_DMSO_tcp4.952865.fcs 	 30487445
+952866 	 Flow cytometry result 	 D573_BM_328_tcp4.952866.fcs 	 72975757
+952867 	 Flow cytometry result 	 D559_LNG_328_tcp4.952867.fcs 	 147564185
+952868 	 Flow cytometry result 	 D541_LNG_DMSO_tcp4.952868.fcs 	 48368025
+952869 	 Flow cytometry result 	 D554_MLN_S_tcp4.952869.fcs 	 41704469
+952870 	 Flow cytometry result 	 D540_SPL_DMSO_tcp4.952870.fcs 	 45651353
+952871 	 Flow cytometry result 	 D574_MLN_DMSO_tcp4.952871.fcs 	 33922709
+952872 	 Flow cytometry result 	 D570_BM_S_tcp4.952872.fcs 	 69004693
+952873 	 Flow cytometry result 	 D573_SPL_DMSO_tcp4.952873.fcs 	 35725457
+952874 	 Flow cytometry result 	 D575_SPL_DMSO_tcp4.952874.fcs 	 25507477
+952875 	 Flow cytometry result 	 D563_MLN_328_tcp4.952875.fcs 	 21698353
+952876 	 Flow cytometry result 	 D540_LLN_S_tcp4.952876.fcs 	 196369
+952877 	 Flow cytometry result 	 D553_SPL_328_tcp4.952877.fcs 	 30102161
+952878 	 Flow cytometry result 	 D565_LNG_S_tcp4.952878.fcs 	 93365141
+952879 	 Flow cytometry result 	 D573_BLD_328_tcp4.952879.fcs 	 28630929
+952880 	 Flow cytometry result 	 D565_LNG_328_tcp4.952880.fcs 	 112006425
+952881 	 Flow cytometry result 	 D575_MLN_328_tcp4.952881.fcs 	 19141393
+952882 	 Flow cytometry result 	 D575_BM_DMSO_tcp4.952882.fcs 	 36653713
+952883 	 Flow cytometry result 	 D572_BLD_328_tcp4.952883.fcs 	 94343565
+952884 	 Flow cytometry result 	 D563_ILN_DMSO_tcp4.952884.fcs 	 28161201
+952885 	 Flow cytometry result 	 D565_BLD_S_tcp4.952885.fcs 	 90420885
+952886 	 Flow cytometry result 	 D563_ILN_S_tcp4.952886.fcs 	 32712877
+952887 	 Flow cytometry result 	 D563_SPL_S_tcp4.952887.fcs 	 41746349
+952888 	 Flow cytometry result 	 D540_ILN_328_tcp4.952888.fcs 	 30550165
+952889 	 Flow cytometry result 	 D573_LLN_328_tcp4.952889.fcs 	 50787217
+952890 	 Flow cytometry result 	 D559_ILN_DMSO_tcp4.952890.fcs 	 19738141
+952891 	 Flow cytometry result 	 D574_LLN_DMSO_tcp4.952891.fcs 	 33664661
+952892 	 Flow cytometry result 	 D541_MLN_328_tcp4.952892.fcs 	 12615829
+952893 	 Flow cytometry result 	 D575_BM_S_tcp4.952893.fcs 	 42305677
+952894 	 Flow cytometry result 	 D568_MLN_328_tcp4.952894.fcs 	 36500273
+952895 	 Flow cytometry result 	 D541_BLD_S_tcp4.952895.fcs 	 46767761
+952896 	 Flow cytometry result 	 D572_BM_328_tcp4.952896.fcs 	 18115469
+952897 	 Flow cytometry result 	 D568_MLN_DMSO_tcp4.952897.fcs 	 38113073
+952898 	 Flow cytometry result 	 D541_LLN_DMSO_tcp4.952898.fcs 	 12173209
+952899 	 Flow cytometry result 	 D563_BLD_S_tcp4.952899.fcs 	 54296621
+952900 	 Flow cytometry result 	 D554_BLD_328_tcp4.952900.fcs 	 45581461
+952901 	 Flow cytometry result 	 D559_MLN_328_tcp4.952901.fcs 	 14194585
+952902 	 Flow cytometry result 	 D565_LLN_328_tcp4.952902.fcs 	 29511705
+952903 	 Flow cytometry result 	 D559_BLD_DMSO_tcp4.952903.fcs 	 33473780
+952904 	 Flow cytometry result 	 D558_LLN_DMSO_tcp4.952904.fcs 	 67838097
+952905 	 Flow cytometry result 	 D563_SPL_DMSO_tcp4.952905.fcs 	 41358385
+952906 	 Flow cytometry result 	 D565_ILN_S_tcp4.952906.fcs 	 31403157
+952907 	 Flow cytometry result 	 D541_BM_DMSO_tcp4.952907.fcs 	 12365845
+952908 	 Flow cytometry result 	 D540_BM_S_tcp4.952908.fcs 	 50823953
+952909 	 Flow cytometry result 	 D553_SPL_S_tcp4.952909.fcs 	 38573837
+952910 	 Flow cytometry result 	 D553_LNG_S_tcp4.952910.fcs 	 99104013
+952911 	 Flow cytometry result 	 D573_BM_S_tcp4.952911.fcs 	 82758281
+952912 	 Flow cytometry result 	 D558_LNG_DMSO_tcp4.952912.fcs 	 124688401
+952913 	 Flow cytometry result 	 D568_ILN_DMSO_tcp4.952913.fcs 	 34679601
+952914 	 Flow cytometry result 	 D573_LLN_DMSO_tcp4.952914.fcs 	 49410961
+952915 	 Flow cytometry result 	 D573_SPL_S_tcp4.952915.fcs 	 47357325
+952916 	 Flow cytometry result 	 D570_SPL_328_tcp4.952916.fcs 	 57539481
+952917 	 Flow cytometry result 	 D565_SPL_S_tcp4.952917.fcs 	 68326421
+952918 	 Flow cytometry result 	 D570_SPL_DMSO_tcp4.952918.fcs 	 53553181
+952919 	 Flow cytometry result 	 D570_LLN_S_tcp4.952919.fcs 	 32742677
+952920 	 Flow cytometry result 	 D553_BLD_328_tcp4.952920.fcs 	 38842641
+952921 	 Flow cytometry result 	 D568_LLN_328_tcp4.952921.fcs 	 44400305
+952922 	 Flow cytometry result 	 D574_BM_DMSO_tcp4.952922.fcs 	 59137045
+952923 	 Flow cytometry result 	 D553_LLN_328_tcp4.952923.fcs 	 11828245
+952924 	 Flow cytometry result 	 D572_LLN_S_tcp4.952924.fcs 	 43000073
+952925 	 Flow cytometry result 	 D574_BM_S_tcp4.952925.fcs 	 66437645
+952926 	 Flow cytometry result 	 D568_BM_S_tcp4.952926.fcs 	 106956329
+952927 	 Flow cytometry result 	 D540_LLN_DMSO_tcp4.952927.fcs 	 27889945
+952928 	 Flow cytometry result 	 D558_LLN_S_tcp4.952928.fcs 	 62073229
+952929 	 Flow cytometry result 	 D559_ILN_S_tcp4.952929.fcs 	 21275669
+952930 	 Flow cytometry result 	 D573_LNG_DMSO_tcp4.952930.fcs 	 99816337
+952931 	 Flow cytometry result 	 D559_LLN_328_tcp4.952931.fcs 	 22100885
+952932 	 Flow cytometry result 	 D570_BLD_S_tcp4.952932.fcs 	 87413013
+952933 	 Flow cytometry result 	 D530_BLD_328_tcp4.952933.fcs 	 63554325
+952934 	 Flow cytometry result 	 D540_ILN_S_real_tcp4.952934.fcs 	 31847581
+952935 	 Flow cytometry result 	 D573_LLN_S_tcp4.952935.fcs 	 45909389
+952936 	 Flow cytometry result 	 D558_LLN_328_tcp4.952936.fcs 	 59557265
+952937 	 Flow cytometry result 	 D575_MLN_DMSO_tcp4.952937.fcs 	 26027157
+952938 	 Flow cytometry result 	 D575_BLD_328_tcp4.952938.fcs 	 54579089
+952939 	 Flow cytometry result 	 D575_BLD_S_tcp4.952939.fcs 	 62740749
+952940 	 Flow cytometry result 	 D565_ILN_328_tcp4.952940.fcs 	 25083673
+952941 	 Flow cytometry result 	 D315_LNG_DMSO_tcp4.952941.fcs 	 98023453
+952942 	 Flow cytometry result 	 D575_MLN_S_tcp4.952942.fcs 	 27964301
+952943 	 Flow cytometry result 	 D563_BLD_DMSO_tcp4.952943.fcs 	 48978869
+952944 	 Flow cytometry result 	 D570_SPL_S_tcp4.952944.fcs 	 54077333
+952945 	 Flow cytometry result 	 D568_LLN_DMSO_tcp4.952945.fcs 	 42878001
+952946 	 Flow cytometry result 	 D574_ILN_DMSO_tcp4.952946.fcs 	 30497301
+952947 	 Flow cytometry result 	 D574_BLD_S_tcp4.952947.fcs 	 132350993
+952948 	 Flow cytometry result 	 D563_MLN_DMSO_tcp4.952948.fcs 	 19866929
+952949 	 Flow cytometry result 	 D541_LLN_328_tcp4.952949.fcs 	 12377493
+952950 	 Flow cytometry result 	 D574_MLN_S_tcp4.952950.fcs 	 36935953
+952951 	 Flow cytometry result 	 D574_LNG_328_tcp4.952951.fcs 	 134651029
+952952 	 Flow cytometry result 	 D553_BLD_S_tcp4.952952.fcs 	 45287565
+952953 	 Flow cytometry result 	 D541_SPL_DMSO_tcp4.952953.fcs 	 17035801
+952954 	 Flow cytometry result 	 D553_LNG_DMSO_tcp4.952954.fcs 	 128733845
+952955 	 Flow cytometry result 	 D541_BM_S_tcp4.952955.fcs 	 20471953
+952956 	 Flow cytometry result 	 D559_LNG_DMSO_tcp4.952956.fcs 	 170917533
+952957 	 Flow cytometry result 	 D315_LNG_328_tcp4.952957.fcs 	 112006425
+952958 	 Flow cytometry result 	 D572_MLN_S_tcp4.952958.fcs 	 35445897
+952959 	 Flow cytometry result 	 D541_LLN_S_tcp4.952959.fcs 	 15877265
+952960 	 Flow cytometry result 	 D554_BLD_DMSO_tcp4.952960.fcs 	 38469013
+952961 	 Flow cytometry result 	 D572_MLN_328_tcp4.952961.fcs 	 40650765
+952962 	 Flow cytometry result 	 D574_ILN_S_tcp4.952962.fcs 	 31994513
+952963 	 Flow cytometry result 	 D574_LLN_328_tcp4.952963.fcs 	 35247893
+952964 	 Flow cytometry result 	 D541_LNG_328_tcp4.952964.fcs 	 48011413
+952965 	 Flow cytometry result 	 D575_ILN_S_tcp4.952965.fcs 	 27988493
+952966 	 Flow cytometry result 	 D559_SPL_DMSO_tcp4.952966.fcs 	 30557341
+952967 	 Flow cytometry result 	 D574_ILN_328_tcp4.952967.fcs 	 32596629
+952968 	 Flow cytometry result 	 D541_BM_328_tcp4.952968.fcs 	 17706901
+952969 	 Flow cytometry result 	 D575_ILN_328_tcp4.952969.fcs 	 24195729
+952970 	 Flow cytometry result 	 D559_BLD_S_tcp4.952970.fcs 	 37229845
+952971 	 Flow cytometry result 	 D570_ILN_DMSO_tcp4.952971.fcs 	 29722269
+952972 	 Flow cytometry result 	 D568_LNG_DMSO_tcp4.952972.fcs 	 93133745
+952973 	 Flow cytometry result 	 D565_LLN_DMSO_tcp4.952973.fcs 	 33576861
+952974 	 Flow cytometry result 	 D574_BLD_DMSO_tcp4.952974.fcs 	 107584661
+952975 	 Flow cytometry result 	 D530_SPL_DMSO_tcp4.952975.fcs 	 40217113
+952976 	 Flow cytometry result 	 D554_SPL_328_tcp4.952976.fcs 	 26716177
+952977 	 Flow cytometry result 	 D565_LNG_DMSO_tcp4.952977.fcs 	 91350045
+952978 	 Flow cytometry result 	 D530_SPL_S_tcp4.952978.fcs 	 39057681
+952979 	 Flow cytometry result 	 D544_BM_S_tcp4.952979.fcs 	 107710989
+952980 	 Flow cytometry result 	 D548_LLN_S_tcp4.952980.fcs 	 42483981
+952981 	 Flow cytometry result 	 D562_LLN_S_tcp4.952981.fcs 	 54214413
+952982 	 Flow cytometry result 	 D534_BLD_S_tcp4.952982.fcs 	 73531281
+952983 	 Flow cytometry result 	 D550_BLD_S_tcp4.952983.fcs 	 94297873
+952984 	 Flow cytometry result 	 D528_BLD_S_tcp4.952984.fcs 	 147893009
+952985 	 Flow cytometry result 	 D528_LNG_S_tcp4.952985.fcs 	 114379921
+952986 	 Flow cytometry result 	 D531_LNG_S_tcp4.952986.fcs 	 205221773
+952987 	 Flow cytometry result 	 D548_SPL_S_tcp4.952987.fcs 	 92645645
+952988 	 Flow cytometry result 	 D537_LLN_S_tcp4.952988.fcs 	 45837713
+952989 	 Flow cytometry result 	 D564_LLN_S_tcp4.952989.fcs 	 57872781
+952990 	 Flow cytometry result 	 D564_LNG_S_tcp4.952990.fcs 	 129744525
+952991 	 Flow cytometry result 	 D533_BM_S_tcp4.952991.fcs 	 67519117
+952992 	 Flow cytometry result 	 D561_LNG_S_tcp4.952992.fcs 	 100995473
+952993 	 Flow cytometry result 	 D536_BLD_S_tcp4.952993.fcs 	 132169105
+952994 	 Flow cytometry result 	 D544_BLD_S_tcp4.952994.fcs 	 125881873
+952995 	 Flow cytometry result 	 D536_LNG_S_tcp4.952995.fcs 	 128087825
+952996 	 Flow cytometry result 	 D550_SPL_S_tcp4.952996.fcs 	 57879953
+952997 	 Flow cytometry result 	 D550_LNG_S_tcp4.952997.fcs 	 216299025
+952998 	 Flow cytometry result 	 D537_BM_S_tcp4.952998.fcs 	 96738573
+952999 	 Flow cytometry result 	 D525_SPL_S_tcp4.952999.fcs 	 88334097
+953000 	 Flow cytometry result 	 D534_SPL_S_tcp4.953000.fcs 	 55913233
+953001 	 Flow cytometry result 	 D525_BM_S_tcp4.953001.fcs 	 119014029
+953002 	 Flow cytometry result 	 D536_LLN_S_tcp4.953002.fcs 	 34786449
+953003 	 Flow cytometry result 	 D534_LNG_S_tcp4.953003.fcs 	 128443537
+953004 	 Flow cytometry result 	 D537_SPL_S_tcp4.953004.fcs 	 55706257
+953005 	 Flow cytometry result 	 D548_LNG_S_tcp4.953005.fcs 	 85614733
+953006 	 Flow cytometry result 	 D552_BM_S_tcp4.953006.fcs 	 120640269
+953007 	 Flow cytometry result 	 D564_SPL_S_tcp4.953007.fcs 	 88303629
+953008 	 Flow cytometry result 	 D536_SPL_S_tcp4.953008.fcs 	 103113617
+953009 	 Flow cytometry result 	 D562_SPL_S_tcp4.953009.fcs 	 66712717
+953010 	 Flow cytometry result 	 D565_SPL_328_tcp4.953010.fcs 	 60652185
+953011 	 Flow cytometry result 	 D558_LNG_328_tcp4.953011.fcs 	 103436177
+953012 	 Flow cytometry result 	 D552_MLN_DMSO_tcp2.953012.fcs 	 23920885
+953013 	 Flow cytometry compensation or control 	 BV605 (Beads)_tcp2_con.953013.fcs 	 1086044
+953014 	 Flow cytometry compensation or control 	 Alexa Fluor 488 (Beads)_tcp2_con.953014.fcs 	 1086064
+953015 	 Flow cytometry compensation or control 	 PE (Cells)_tcp2_con.953015.fcs 	 1086040
+953016 	 Flow cytometry compensation or control 	 BV605 (Cells)_tcp2_con.953016.fcs 	 1086044
+953017 	 Flow cytometry compensation or control 	 PerCP-eFluor 710 (Beads)_tcp2_con.953017.fcs 	 1086068
+953018 	 Flow cytometry compensation or control 	 BUV395 (Beads)_tcp2_con.953018.fcs 	 1086048
+953019 	 Flow cytometry compensation or control 	 BV711 (Cells)_tcp2_con.953019.fcs 	 1086044
+953020 	 Flow cytometry compensation or control 	 BV510 (Cells)_tcp2_con.953020.fcs 	 1086044
+953021 	 Flow cytometry compensation or control 	 Alexa Fluor 700 (Beads)_tcp2_con.953021.fcs 	 1086064
+953022 	 Flow cytometry compensation or control 	 BV650 (Beads)_tcp2_con.953022.fcs 	 1086044
+953023 	 Flow cytometry compensation or control 	 Alexa Fluor 488 (Cells)_tcp2_con.953023.fcs 	 1086064
+953024 	 Flow cytometry compensation or control 	 BUV496 (Cells)_tcp2_con.953024.fcs 	 1086048
+953025 	 Flow cytometry compensation or control 	 BUV661 (Cells)_tcp2_con.953025.fcs 	 1086048
+953026 	 Flow cytometry compensation or control 	 APC (Cells)_tcp2_con.953026.fcs 	 1086040
+953027 	 Flow cytometry compensation or control 	 BV421 (Beads)_tcp2_con.953027.fcs 	 1086044
+953028 	 Flow cytometry compensation or control 	 PerCP-eFluor 710 (Cells)_tcp2_con.953028.fcs 	 1086068
+953029 	 Flow cytometry compensation or control 	 BUV615 (Cells)_tcp2_con.953029.fcs 	 546044
+953030 	 Flow cytometry compensation or control 	 Alexa Fluor 700 (Cells)_tcp2_con.953030.fcs 	 1086064
+953031 	 Flow cytometry compensation or control 	 BUV615 (Beads)_tcp2_con.953031.fcs 	 546044
+953032 	 Flow cytometry compensation or control 	 PerCP-Cy5.5 (Cells)_tcp2_con.953032.fcs 	 1086056
+953033 	 Flow cytometry compensation or control 	 BV750 (Cells)_tcp2_con.953033.fcs 	 1086044
+953034 	 Flow cytometry compensation or control 	 APC-Cy7 (Cells)_tcp2_con.953034.fcs 	 1086048
+953035 	 Flow cytometry compensation or control 	 BUV661 (Beads)_tcp2_con.953035.fcs 	 1086048
+953036 	 Flow cytometry compensation or control 	 BV510 (Beads)_tcp2_con.953036.fcs 	 1086044
+953037 	 Flow cytometry compensation or control 	 PE-Cy7 (Cells)_tcp2_con.953037.fcs 	 1086048
+953038 	 Flow cytometry compensation or control 	 PE-Cy7 (Beads)_tcp2_con.953038.fcs 	 1086048
+953039 	 Flow cytometry compensation or control 	 BV570 (Cells)_tcp2_con.953039.fcs 	 1086044
+953040 	 Flow cytometry compensation or control 	 PerCP-Cy5.5 (Beads)_tcp2_con.953040.fcs 	 1086056
+953041 	 Flow cytometry compensation or control 	 APC (Beads)_tcp2_con.953041.fcs 	 1086040
+953042 	 Flow cytometry compensation or control 	 BV750 (Beads)_tcp2_con.953042.fcs 	 1086044
+953043 	 Flow cytometry compensation or control 	 Unstained (Cells)_tcp2_con.953043.fcs 	 1086052
+953044 	 Flow cytometry compensation or control 	 BV421 (Cells)_tcp2_con.953044.fcs 	 1086044
+953045 	 Flow cytometry compensation or control 	 BV711 (Beads)_tcp2_con.953045.fcs 	 1086044
+953046 	 Flow cytometry compensation or control 	 BUV395 (Cells)_tcp2_con.953046.fcs 	 1086048
+953047 	 Flow cytometry compensation or control 	 BV650 (Cells)_tcp2_con.953047.fcs 	 1086044
+953048 	 Flow cytometry compensation or control 	 BV570 (Beads)_tcp2_con.953048.fcs 	 1086044
+953049 	 Flow cytometry compensation or control 	 PE (Beads)_tcp2_con.953049.fcs 	 1086040
+953050 	 Flow cytometry compensation or control 	 BUV496 (Beads)_tcp2_con.953050.fcs 	 1086048
+953051 	 Flow cytometry result 	 D552_BLD_DMSO_tcp2.953051.fcs 	 40558933
+953052 	 Flow cytometry result 	 D549_LLN_DMSO_tcp2.953052.fcs 	 24684657
+953053 	 Flow cytometry result 	 D548_LLN_S_tcp2.953053.fcs 	 36356441
+953054 	 Flow cytometry result 	 D548_LLN_DMSO_tcp2.953054.fcs 	 30365469
+953055 	 Flow cytometry result 	 D549_SPL_S_tcp2.953055.fcs 	 37152169
+953056 	 Flow cytometry result 	 D367_MLN_DMSO_tcp2.953056.fcs 	 42681789
+953057 	 Flow cytometry result 	 D549_MLN_DMSO_tcp2.953057.fcs 	 23382609
+953058 	 Flow cytometry result 	 D548_SPL_DMSO_tcp2.953058.fcs 	 45275517
+953059 	 Flow cytometry result 	 D345_MLN_DMSO_tcp2.953059.fcs 	 33418845
+953060 	 Flow cytometry result 	 D549_LLN_S_tcp2.953060.fcs 	 26470537
+953061 	 Flow cytometry result 	 D549_SPL_DMSO_tcp2.953061.fcs 	 24612081
+953062 	 Flow cytometry result 	 D534_LNG_DMSO_tcp2.953062.fcs 	 81173849
+953063 	 Flow cytometry result 	 D536_LNG_DMSO_tcp2.953063.fcs 	 48704729
+953064 	 Flow cytometry result 	 D525_LNG_DMSO_tcp2.953064.fcs 	 76823609
+953065 	 Flow cytometry result 	 D525_LNG_328_tcp2.953065.fcs 	 108006229
+953066 	 Flow cytometry result 	 D345_MLN_S_tcp2.953066.fcs 	 36587129
+953067 	 Flow cytometry result 	 D528_LNG_328_tcp2.953067.fcs 	 75650293
+953068 	 Flow cytometry result 	 D528_LNG_S_tcp2.953068.fcs 	 56499729
+953069 	 Flow cytometry result 	 D552_ILN_328_tcp2.953069.fcs 	 31700337
+953070 	 Flow cytometry result 	 D548_BLD_328_tcp2.953070.fcs 	 58769469
+953071 	 Flow cytometry result 	 D552_BM_328_tcp2.953071.fcs 	 40488081
+953072 	 Flow cytometry result 	 D531_LNG_S_tcp2.953072.fcs 	 146977809
+953073 	 Flow cytometry result 	 D549_MLN_S_tcp2.953073.fcs 	 26460169
+953074 	 Flow cytometry result 	 D552_MLN_328_tcp2.953074.fcs 	 27415761
+953075 	 Flow cytometry result 	 D548_MLN_S_tcp2.953075.fcs 	 26735801
+953076 	 Flow cytometry result 	 D548_SPL_S_tcp2.953076.fcs 	 54468473
+953077 	 Flow cytometry result 	 D531_LNG_DMSO_tcp2.953077.fcs 	 137878169
+953078 	 Flow cytometry result 	 D552_LLN_S_tcp2.953078.fcs 	 26075693
+953079 	 Flow cytometry result 	 D549_ILN_DMSO_tcp2.953079.fcs 	 18179601
+953080 	 Flow cytometry result 	 D552_MLN_S_tcp2.953080.fcs 	 25781069
+953081 	 Flow cytometry result 	 D552_BLD_328_tcp2.953081.fcs 	 53433393
+953082 	 Flow cytometry result 	 D552_SPL_DMSO_tcp2.953082.fcs 	 31191445
+953083 	 Flow cytometry result 	 D549_LNG_DMSO_tcp2.953083.fcs 	 68564625
+953084 	 Flow cytometry result 	 D549_LNG_S_tcp2.953084.fcs 	 89232361
+953085 	 Flow cytometry result 	 D345_MLN_328_tcp2.953085.fcs 	 34153245
+953086 	 Flow cytometry result 	 D536_LNG_S_tcp2.953086.fcs 	 58101585
+953087 	 Flow cytometry result 	 D537_LNG_DMSO_tcp2.953087.fcs 	 44717369
+953088 	 Flow cytometry result 	 D549_SPL_328_tcp2.953088.fcs 	 40267757
+953089 	 Flow cytometry result 	 D537_LNG_S_tcp2.953089.fcs 	 36136113
+953090 	 Flow cytometry result 	 D548_LNG_DMSO_tcp2.953090.fcs 	 58615677
+953091 	 Flow cytometry result 	 D531_LNG_328_tcp2.953091.fcs 	 91402741
+953092 	 Flow cytometry result 	 D319_MLN_DMSO_tcp2.953092.fcs 	 37866717
+953093 	 Flow cytometry result 	 D552_LLN_DMSO_tcp2.953093.fcs 	 25183189
+953094 	 Flow cytometry result 	 D552_ILN_DMSO_tcp2.953094.fcs 	 29651797
+953095 	 Flow cytometry result 	 D171_LNG_S_tcp2.953095.fcs 	 66269841
+953096 	 Flow cytometry result 	 D533_LNG_DMSO_tcp2.953096.fcs 	 182110649
+953097 	 Flow cytometry result 	 D549_ILN_S_tcp2.953097.fcs 	 21874057
+953098 	 Flow cytometry result 	 D548_BLD_DMSO_tcp2.953098.fcs 	 43636509
+953099 	 Flow cytometry result 	 D533_LNG_S_tcp2.953099.fcs 	 183776433
+953100 	 Flow cytometry result 	 D367_MLN_S_tcp2.953100.fcs 	 33279737
+953101 	 Flow cytometry result 	 D548_SPL_328_tcp2.953101.fcs 	 48877533
+953102 	 Flow cytometry result 	 D552_SPL_328_tcp2.953102.fcs 	 35330001
+953103 	 Flow cytometry result 	 D534_LNG_328_tcp2.953103.fcs 	 75796309
+953104 	 Flow cytometry result 	 D171_LNG_328_tcp2.953104.fcs 	 108006229
+953105 	 Flow cytometry result 	 D549_MLN_328_tcp2.953105.fcs 	 28032653
+953106 	 Flow cytometry result 	 D537_LNG_328_tcp2.953106.fcs 	 50208085
+953107 	 Flow cytometry result 	 D552_BM_DMSO_tcp2.953107.fcs 	 35892465
+953108 	 Flow cytometry result 	 D548_LNG_328_tcp2.953108.fcs 	 60088797
+953109 	 Flow cytometry result 	 D549_LNG_328_tcp2.953109.fcs 	 81424397
+953110 	 Flow cytometry result 	 D552_SPL_S_tcp2.953110.fcs 	 35020685
+953111 	 Flow cytometry result 	 D319_MLN_328_tcp2.953111.fcs 	 36604413
+953112 	 Flow cytometry result 	 D552_ILN_S_tcp2.953112.fcs 	 32306861
+953113 	 Flow cytometry result 	 D525_LNG_S_tcp2.953113.fcs 	 108006225
+953114 	 Flow cytometry result 	 D552_BLD_S_tcp2.953114.fcs 	 55828397
+953115 	 Flow cytometry result 	 D536_LNG_328_tcp2.953115.fcs 	 58588885
+953116 	 Flow cytometry result 	 D549_ILN_328_tcp2.953116.fcs 	 24664781
+953117 	 Flow cytometry result 	 D367_MLN_328_tcp2.953117.fcs 	 40266909
+953118 	 Flow cytometry result 	 D548_LLN_328_tcp2.953118.fcs 	 28838781
+953119 	 Flow cytometry result 	 D528_LNG_DMSO_tcp2.953119.fcs 	 58900793
+953120 	 Flow cytometry result 	 D534_LNG_S_tcp2.953120.fcs 	 72426705
+953121 	 Flow cytometry result 	 D171_LNG_DMSO_tcp2.953121.fcs 	 84489881
+953122 	 Flow cytometry result 	 D533_LNG_328_tcp2.953122.fcs 	 108006229
+953123 	 Flow cytometry result 	 D549_LLN_328_tcp2.953123.fcs 	 27432173
+953124 	 Flow cytometry result 	 D548_LNG_S_tcp2.953124.fcs 	 55541561
+953125 	 Flow cytometry result 	 D552_BM_S_tcp2.953125.fcs 	 48097325
+953126 	 Flow cytometry result 	 D319_MLN_S_tcp2.953126.fcs 	 41901593
+953127 	 Flow cytometry result 	 D548_BLD_S_tcp2.953127.fcs 	 53072249
+953128 	 Flow cytometry result 	 D548_MLN_DMSO_tcp2.953128.fcs 	 46008189
+953129 	 Flow cytometry result 	 D552_LLN_328_tcp2.953129.fcs 	 28730769
+953130 	 Flow cytometry result 	 D562_LLN_328_tcp3.953130.fcs 	 28863825
+953131 	 Flow cytometry compensation or control 	 BV605 (Beads)_tcp3_con.953131.fcs 	 1086044
+953132 	 Flow cytometry compensation or control 	 Alexa Fluor 488 (Beads)_tcp3_con.953132.fcs 	 1086064
+953133 	 Flow cytometry compensation or control 	 PerCP-eFluor 710 (Beads)_tcp3_con.953133.fcs 	 1086068
+953134 	 Flow cytometry compensation or control 	 BUV395 (Beads)_tcp3_con.953134.fcs 	 1086048
+953135 	 Flow cytometry compensation or control 	 APC-Cy7 (Beads)_tcp3_con.953135.fcs 	 1086048
+953136 	 Flow cytometry compensation or control 	 Alexa Fluor 700 (Beads)_tcp3_con.953136.fcs 	 1086064
+953137 	 Flow cytometry compensation or control 	 BV650 (Beads)_tcp3_con.953137.fcs 	 1086044
+953138 	 Flow cytometry compensation or control 	 BV421 (Beads)_tcp3_con.953138.fcs 	 1086044
+953139 	 Flow cytometry compensation or control 	 BUV615 (Beads)_tcp3_con.953139.fcs 	 546044
+953140 	 Flow cytometry compensation or control 	 BUV661 (Beads)_tcp3_con.953140.fcs 	 1086048
+953141 	 Flow cytometry compensation or control 	 BV510 (Beads)_tcp3_con.953141.fcs 	 1086044
+953142 	 Flow cytometry compensation or control 	 Unstained (Beads)_tcp3_con.953142.fcs 	 1086052
+953143 	 Flow cytometry compensation or control 	 PE-Cy7 (Beads)_tcp3_con.953143.fcs 	 1086048
+953144 	 Flow cytometry compensation or control 	 PerCP-Cy5.5 (Beads)_tcp3_con.953144.fcs 	 1086056
+953145 	 Flow cytometry compensation or control 	 APC (Beads)_tcp3_con.953145.fcs 	 1086040
+953146 	 Flow cytometry compensation or control 	 BV750 (Beads)_tcp3_con.953146.fcs 	 1086044
+953147 	 Flow cytometry compensation or control 	 BV711 (Beads)_tcp3_con.953147.fcs 	 1086044
+953148 	 Flow cytometry compensation or control 	 BV570 (Beads)_tcp3_con.953148.fcs 	 1086044
+953149 	 Flow cytometry compensation or control 	 PE (Beads)_tcp3_con.953149.fcs 	 1086040
+953150 	 Flow cytometry compensation or control 	 BUV496 (Beads)_tcp3_con.953150.fcs 	 1086048
+953151 	 Flow cytometry result 	 D544_LLN_DMSO_tcp3.953151.fcs 	 33276277
+953152 	 Flow cytometry result 	 D561_LLN_328_tcp3.953152.fcs 	 40545969
+953153 	 Flow cytometry result 	 D310_BLD_328_tcp3.953153.fcs 	 49332870
+953154 	 Flow cytometry result 	 D528_ILN_DMSO_tcp3.953154.fcs 	 31048893
+953155 	 Flow cytometry result 	 D537_BLD_S_tcp3.953155.fcs 	 53913781
+953156 	 Flow cytometry result 	 D331_BLD_S_tcp3.953156.fcs 	 164294961
+953157 	 Flow cytometry result 	 D544_LLN_328_tcp3.953157.fcs 	 21347025
+953158 	 Flow cytometry result 	 D561_LLN_DMSO_tcp3.953158.fcs 	 42363825
+953159 	 Flow cytometry result 	 D543_LNG_328_tcp3.953159.fcs 	 71278449
+953160 	 Flow cytometry result 	 D562_LNG_S_tcp3.953160.fcs 	 71708717
+953161 	 Flow cytometry result 	 D418_ILN_328_tcp3.953161.fcs 	 22265473
+953162 	 Flow cytometry result 	 D383_ILN_DMSO_tcp3.953162.fcs 	 27116837
+953163 	 Flow cytometry result 	 D511_SPL_DMSO_tcp3.953163.fcs 	 50164885
+953164 	 Flow cytometry result 	 D544_BM_S_tcp3.953164.fcs 	 56915309
+953165 	 Flow cytometry result 	 D544_BM_328_tcp3.953165.fcs 	 75156081
+953166 	 Flow cytometry result 	 D525_MLN_328_tcp3.953166.fcs 	 29910137
+953167 	 Flow cytometry result 	 D511_SPL_S_tcp3.953167.fcs 	 54377741
+953168 	 Flow cytometry result 	 D449_ILN_328_tcp3.953168.fcs 	 57147745
+953169 	 Flow cytometry result 	 D531_MLN_S_tcp3.953169.fcs 	 19416853
+953170 	 Flow cytometry result 	 D562_LLN_S_tcp3.953170.fcs 	 33872429
+953171 	 Flow cytometry result 	 D464_BLD_DMSO_tcp3.953171.fcs 	 86456345
+953172 	 Flow cytometry result 	 D561_BM_DMSO_tcp3.953172.fcs 	 90900753
+953173 	 Flow cytometry result 	 D542_LLN_DMSO_tcp3.953173.fcs 	 24136021
+953174 	 Flow cytometry result 	 D549_BLD_328_tcp3.953174.fcs 	 57732665
+953175 	 Flow cytometry result 	 D562_BLD_S_tcp3.953175.fcs 	 43218317
+953176 	 Flow cytometry result 	 D564_BLD_S_tcp3.953176.fcs 	 39639629
+953177 	 Flow cytometry result 	 D310_BLD_DMSO_tcp3.953177.fcs 	 45284166
+953178 	 Flow cytometry result 	 D511_LLN_S_tcp3.953178.fcs 	 31098125
+953179 	 Flow cytometry result 	 D564_BLD_DMSO_tcp3.953179.fcs 	 49948885
+953180 	 Flow cytometry result 	 D543_LLN_DMSO_tcp3.953180.fcs 	 25644565
+953181 	 Flow cytometry result 	 D481_ILN_328_tcp3.953181.fcs 	 28945913
+953182 	 Flow cytometry result 	 D418_ILN_DMSO_tcp3.953182.fcs 	 48615749
+953183 	 Flow cytometry result 	 D544_SPL_DMSO_tcp3.953183.fcs 	 63454069
+953184 	 Flow cytometry result 	 D536_MLN_DMSO_tcp3.953184.fcs 	 28621053
+953185 	 Flow cytometry result 	 D331_BLD_328_tcp3.953185.fcs 	 168519925
+953186 	 Flow cytometry result 	 D544_LNG_S_tcp3.953186.fcs 	 216006221
+953187 	 Flow cytometry result 	 D449_ILN_DMSO_tcp3.953187.fcs 	 82024037
+953188 	 Flow cytometry result 	 D544_LNG_DMSO_tcp3.953188.fcs 	 216006229
+953189 	 Flow cytometry result 	 D534_MLN_DMSO_tcp3.953189.fcs 	 22565277
+953190 	 Flow cytometry result 	 D480_ILN_S_tcp3.953190.fcs 	 38060245
+953191 	 Flow cytometry result 	 D312_BLD_S_tcp3.953191.fcs 	 71932514
+953192 	 Flow cytometry result 	 D544_BLD_328_tcp3.953192.fcs 	 85865361
+953193 	 Flow cytometry result 	 D561_SPL_S_tcp3.953193.fcs 	 15393197
+953194 	 Flow cytometry result 	 D476_ILN_DMSO_tcp3.953194.fcs 	 18372285
+953195 	 Flow cytometry result 	 D561_SPL_328_tcp3.953195.fcs 	 54686193
+953196 	 Flow cytometry result 	 D543_BLD_S_tcp3.953196.fcs 	 120421901
+953197 	 Flow cytometry result 	 D562_BLD_328_tcp3.953197.fcs 	 47248017
+953198 	 Flow cytometry result 	 D537_BLD_DMSO_tcp3.953198.fcs 	 69617853
+953199 	 Flow cytometry result 	 D549_BLD_DMSO_tcp3.953199.fcs 	 49605885
+953200 	 Flow cytometry result 	 D534_MLN_S_tcp3.953200.fcs 	 21533653
+953201 	 Flow cytometry result 	 D365_BLD_DMSO_tcp3.953201.fcs 	 108006233
+953202 	 Flow cytometry result 	 D564_LLN_S_tcp3.953202.fcs 	 30257453
+953203 	 Flow cytometry result 	 D561_BLD_DMSO_tcp3.953203.fcs 	 57987537
+953204 	 Flow cytometry result 	 D511_BLD_S_tcp3.953204.fcs 	 65401517
+953205 	 Flow cytometry result 	 D542_LLN_S_tcp3.953205.fcs 	 29542061
+953206 	 Flow cytometry result 	 D531_MLN_DMSO_tcp3.953206.fcs 	 11820573
+953207 	 Flow cytometry result 	 D561_BLD_S_tcp3.953207.fcs 	 48351341
+953208 	 Flow cytometry result 	 D564_LNG_S_tcp3.953208.fcs 	 73096301
+953209 	 Flow cytometry result 	 D536_MLN_328_tcp3.953209.fcs 	 28221017
+953210 	 Flow cytometry result 	 D542_LNG_S_tcp3.953210.fcs 	 117888653
+953211 	 Flow cytometry result 	 D481_ILN_DMSO_tcp3.953211.fcs 	 16268445
+953212 	 Flow cytometry result 	 D562_SPL_DMSO_tcp3.953212.fcs 	 32920305
+953213 	 Flow cytometry result 	 D542_LNG_328_tcp3.953213.fcs 	 129353073
+953214 	 Flow cytometry result 	 D311_BLD_S_tcp3.953214.fcs 	 64126274
+953215 	 Flow cytometry result 	 D476_ILN_S_tcp3.953215.fcs 	 25107157
+953216 	 Flow cytometry result 	 D543_LLN_S_tcp3.953216.fcs 	 26537069
+953217 	 Flow cytometry result 	 D542_LLN_328_tcp3.953217.fcs 	 24764145
+953218 	 Flow cytometry result 	 D561_LNG_S_tcp3.953218.fcs 	 103715597
+953219 	 Flow cytometry result 	 D544_BLD_S_tcp3.953219.fcs 	 73866989
+953220 	 Flow cytometry result 	 D464_BLD_328_tcp3.953220.fcs 	 100629397
+953221 	 Flow cytometry result 	 D564_ILN_S_tcp3.953221.fcs 	 28532909
+953222 	 Flow cytometry result 	 D383_ILN_328_tcp3.953222.fcs 	 26088673
+953223 	 Flow cytometry result 	 D534_MLN_328_tcp3.953223.fcs 	 23428409
+953224 	 Flow cytometry result 	 D511_LNG_328_tcp3.953224.fcs 	 216006225
+953225 	 Flow cytometry result 	 D561_LNG_328_tcp3.953225.fcs 	 82081905
+953226 	 Flow cytometry result 	 D449_BLD_328_tcp3.953226.fcs 	 54788149
+953227 	 Flow cytometry result 	 D511_LNG_S_tcp3.953227.fcs 	 216006221
+953228 	 Flow cytometry result 	 D543_BLD_DMSO_tcp3.953228.fcs 	 95279509
+953229 	 Flow cytometry result 	 D449_ILN_S_tcp3.953229.fcs 	 83390013
+953230 	 Flow cytometry result 	 D525_BLD_DMSO_tcp3.953230.fcs 	 30940893
+953231 	 Flow cytometry result 	 D561_BM_S_tcp3.953231.fcs 	 72174409
+953232 	 Flow cytometry result 	 D525_MLN_S_tcp3.953232.fcs 	 35130421
+953233 	 Flow cytometry result 	 D544_BM_DMSO_tcp3.953233.fcs 	 54812337
+953234 	 Flow cytometry result 	 D564_BLD_328_tcp3.953234.fcs 	 58660593
+953235 	 Flow cytometry result 	 D562_BLD_DMSO_tcp3.953235.fcs 	 41470449
+953236 	 Flow cytometry result 	 D525_BLD_328_tcp3.953236.fcs 	 31198361
+953237 	 Flow cytometry result 	 D564_ILN_DMSO_tcp3.953237.fcs 	 26986357
+953238 	 Flow cytometry result 	 D544_BLD_DMSO_tcp3.953238.fcs 	 82278901
+953239 	 Flow cytometry result 	 D564_ILN_328_tcp3.953239.fcs 	 35471697
+953240 	 Flow cytometry result 	 D418_ILN_S_tcp3.953240.fcs 	 65249469
+953241 	 Flow cytometry result 	 D449_BLD_S_tcp3.953241.fcs 	 95059185
+953242 	 Flow cytometry result 	 D544_LNG_328_tcp3.953242.fcs 	 129363441
+953243 	 Flow cytometry result 	 D310_BLD_S_tcp3.953243.fcs 	 46733954
+953244 	 Flow cytometry result 	 D564_SPL_DMSO_tcp3.953244.fcs 	 49155733
+953245 	 Flow cytometry result 	 D312_BLD_328_tcp3.953245.fcs 	 90293382
+953246 	 Flow cytometry result 	 D564_LLN_DMSO_tcp3.953246.fcs 	 27315541
+953247 	 Flow cytometry result 	 D561_BLD_328_tcp3.953247.fcs 	 48114609
+953248 	 Flow cytometry result 	 D564_BM_S_tcp3.953248.fcs 	 50551949
+953249 	 Flow cytometry result 	 D543_LNG_DMSO_tcp3.953249.fcs 	 89145973
+953250 	 Flow cytometry result 	 D528_ILN_328_tcp3.953250.fcs 	 24112697
+953251 	 Flow cytometry result 	 D564_BM_DMSO_tcp3.953251.fcs 	 53988945
+953252 	 Flow cytometry result 	 D562_LNG_328_tcp3.953252.fcs 	 73890321
+953253 	 Flow cytometry result 	 D564_BM_328_tcp3.953253.fcs 	 51542961
+953254 	 Flow cytometry result 	 D449_BLD_DMSO_tcp3.953254.fcs 	 48843833
+953255 	 Flow cytometry result 	 D511_BLD_DMSO_tcp3.953255.fcs 	 50183893
+953256 	 Flow cytometry result 	 D365_BLD_S_tcp3.953256.fcs 	 216006225
+953257 	 Flow cytometry result 	 D528_ILN_S_tcp3.953257.fcs 	 26154325
+953258 	 Flow cytometry result 	 D511_BLD_328_tcp3.953258.fcs 	 56089329
+953259 	 Flow cytometry result 	 D543_LLN_328_tcp3.953259.fcs 	 27611025
+953260 	 Flow cytometry result 	 D365_BLD_328_tcp3.953260.fcs 	 108006229
+953261 	 Flow cytometry result 	 D536_MLN_S_tcp3.953261.fcs 	 37642933
+953262 	 Flow cytometry result 	 D480_ILN_DMSO_tcp3.953262.fcs 	 53664093
+953263 	 Flow cytometry result 	 D312_BLD_DMSO_tcp3.953263.fcs 	 83456550
+953264 	 Flow cytometry result 	 D564_LLN_328_tcp3.953264.fcs 	 30334353
+953265 	 Flow cytometry result 	 D511_LLN_328_tcp3.953265.fcs 	 29216337
+953266 	 Flow cytometry result 	 D487_ILN_S_tcp3.953266.fcs 	 22469365
+953267 	 Flow cytometry result 	 D562_LNG_DMSO_tcp3.953267.fcs 	 73857489
+953268 	 Flow cytometry result 	 D562_LLN_DMSO_tcp3.953268.fcs 	 35816433
+953269 	 Flow cytometry result 	 D531_MLN_328_tcp3.953269.fcs 	 19435001
+953270 	 Flow cytometry result 	 D533_BLD_DMSO_tcp3.953270.fcs 	 77812893
+953271 	 Flow cytometry result 	 D511_LNG_DMSO_tcp3.953271.fcs 	 169518709
+953272 	 Flow cytometry result 	 D564_SPL_328_tcp3.953272.fcs 	 41937873
+953273 	 Flow cytometry result 	 D525_BLD_S_tcp3.953273.fcs 	 24822037
+953274 	 Flow cytometry result 	 D511_LLN_DMSO_tcp3.953274.fcs 	 28926037
+953275 	 Flow cytometry result 	 D331_BLD_DMSO_tcp3.953275.fcs 	 137838425
+953276 	 Flow cytometry result 	 D481_ILN_S_tcp3.953276.fcs 	 23178709
+953277 	 Flow cytometry result 	 D561_SPL_DMSO_tcp3.953277.fcs 	 15683505
+953278 	 Flow cytometry result 	 D383_ILN_S_tcp3.953278.fcs 	 108006237
+953279 	 Flow cytometry result 	 D311_BLD_DMSO_tcp3.953279.fcs 	 70223526
+953280 	 Flow cytometry result 	 D561_LLN_S_tcp3.953280.fcs 	 40874285
+953281 	 Flow cytometry result 	 D544_LLN_S_tcp3.953281.fcs 	 37181549
+953282 	 Flow cytometry result 	 D487_ILN_DMSO_tcp3.953282.fcs 	 22005405
+953283 	 Flow cytometry result 	 D311_BLD_328_tcp3.953283.fcs 	 64473606
+953284 	 Flow cytometry result 	 D564_SPL_S_tcp3.953284.fcs 	 48614861
+953285 	 Flow cytometry result 	 D542_LNG_DMSO_tcp3.953285.fcs 	 108006229
+953286 	 Flow cytometry result 	 D544_SPL_328_tcp3.953286.fcs 	 69748305
+953287 	 Flow cytometry result 	 D487_ILN_328_tcp3.953287.fcs 	 23564921
+953288 	 Flow cytometry result 	 D537_BLD_328_tcp3.953288.fcs 	 53759129
+953289 	 Flow cytometry result 	 D549_BLD_S_tcp3.953289.fcs 	 50094901
+953290 	 Flow cytometry result 	 D543_BLD_328_tcp3.953290.fcs 	 133911537
+953291 	 Flow cytometry result 	 D533_BLD_S_tcp3.953291.fcs 	 82599445
+953292 	 Flow cytometry result 	 D544_SPL_S_tcp3.953292.fcs 	 64915085
+953293 	 Flow cytometry result 	 D533_BLD_328_tcp3.953293.fcs 	 90348665
+953294 	 Flow cytometry result 	 D562_SPL_328_tcp3.953294.fcs 	 42028593
+953295 	 Flow cytometry result 	 D564_LNG_328_tcp3.953295.fcs 	 73632849
+953296 	 Flow cytometry result 	 D561_BM_328_tcp3.953296.fcs 	 64604045
+953297 	 Flow cytometry result 	 D464_BLD_S_tcp3.953297.fcs 	 77433585
+953298 	 Flow cytometry result 	 D543_LNG_S_tcp3.953298.fcs 	 81071885
+953299 	 Flow cytometry result 	 D511_SPL_328_tcp3.953299.fcs 	 55172625
+953300 	 Flow cytometry result 	 D564_LNG_DMSO_tcp3.953300.fcs 	 66726037
+953301 	 Flow cytometry result 	 D562_SPL_S_tcp3.953301.fcs 	 39492749
+953302 	 Flow cytometry result 	 D561_LNG_DMSO_tcp3.953302.fcs 	 97125009
+1064196 	 MBAA result 	 SDY2188_cytokinedata_part2.1064196.xlsx 	 72081
+1064208 	 Flow cytometry result 	 D581_MLN_NegControl_tcm2.1064208.fcs 	 40507398
+1064209 	 Flow cytometry compensation or control 	 BV605 (Cells)_tcm2_con.1064209.fcs 	 2861330
+1064210 	 Flow cytometry compensation or control 	 BV711 (Cells)_tcm2_con.1064210.fcs 	 3414856
+1064211 	 Flow cytometry compensation or control 	 BUV496 (Cells)_tcm2_con.1064211.fcs 	 2861332
+1064212 	 Flow cytometry compensation or control 	 Livedead APC-eFluor 780 (Cells)_tcm2_con.1064212.fcs 	 2858628
+1064213 	 Flow cytometry compensation or control 	 APC (Cells)_tcm2_con.1064213.fcs 	 2861330
+1064214 	 Flow cytometry compensation or control 	 PE-Dazzle594 (Cells)_tcm2_con.1064214.fcs 	 2861344
+1064215 	 Flow cytometry compensation or control 	 APC-Fire810 (Cells)_tcm2_con.1064215.fcs 	 2861344
+1064216 	 Flow cytometry compensation or control 	 BUV737 (Cells)_tcm2_con.1064216.fcs 	 2861332
+1064217 	 Flow cytometry compensation or control 	 BUV615 (Cells)_tcm2_con.1064217.fcs 	 2861332
+1064218 	 Flow cytometry compensation or control 	 PE-Cy5 (Cells)_tcm2_con.1064218.fcs 	 2861332
+1064219 	 Flow cytometry compensation or control 	 PerCP-Cy5.5 (Cells)_tcm2_con.1064219.fcs 	 2861343
+1064220 	 Flow cytometry compensation or control 	 BUV805 (Cells)_tcm2_con.1064220.fcs 	 2861332
+1064221 	 Flow cytometry compensation or control 	 BV750 (Cells)_tcm2_con.1064221.fcs 	 2861330
+1064222 	 Flow cytometry compensation or control 	 PE-Cy7 (Cells)_tcm2_con.1064222.fcs 	 2861333
+1064223 	 Flow cytometry compensation or control 	 BV570 (Cells)_tcm2_con.1064223.fcs 	 2861330
+1064224 	 Flow cytometry compensation or control 	 Unstained (Cells)_tcm2_con.1064224.fcs 	 2858616
+1064225 	 Flow cytometry compensation or control 	 BV421 (Cells)_tcm2_con.1064225.fcs 	 2861331
+1064226 	 Flow cytometry compensation or control 	 BV480  (Cells)_tcm2_con.1064226.fcs 	 2861331
+1064227 	 Flow cytometry compensation or control 	 BUV395 (Cells)_tcm2_con.1064227.fcs 	 2861336
+1064228 	 Flow cytometry compensation or control 	 BV650 (Cells)_tcm2_con.1064228.fcs 	 2861330
+1064229 	 Flow cytometry result 	 D573_SPL_NegControl_tcm2.1064229.fcs 	 99139844
+1064230 	 Flow cytometry result 	 D602_SPL_Multi_tcm2.1064230.fcs 	 474507395
+1064231 	 Flow cytometry result 	 D610_MLN_Multi_tcm2.1064231.fcs 	 272019461
+1064232 	 Flow cytometry result 	 D581_SPL_NegControl_tcm2.1064232.fcs 	 43356678
+1064233 	 Flow cytometry result 	 D610_SPL_NegControl_tcm2.1064233.fcs 	 27971462
+1064234 	 Flow cytometry result 	 D572_SPL_Multi_tcm2.1064234.fcs 	 342905603
+1064235 	 Flow cytometry result 	 D581_MLN_Multi_tcm2.1064235.fcs 	 310339589
+1064236 	 Flow cytometry result 	 D610_MLN_NegControl_tcm2.1064236.fcs 	 35200390
+1064237 	 Flow cytometry result 	 D572_SPL_NegControl_tcm2.1064237.fcs 	 36510340
+1064238 	 Flow cytometry result 	 D573_SPL_Multi_tcm2.1064238.fcs 	 676182659
+1064239 	 Flow cytometry result 	 D581_SPL_Multi_tcm2.1064239.fcs 	 396830470
+1064240 	 Flow cytometry result 	 D610_SPL_Multi_tcm2.1064240.fcs 	 270257029
+1064241 	 Flow cytometry result 	 D602_SPL_NegControl_tcm2.1064241.fcs 	 55042308
+1064242 	 Flow cytometry result 	 D611_BM_Multi_DR1_tcm1.1064242.fcs 	 342505073
+1064243 	 Flow cytometry compensation or control 	 Reference Group_Unstained (Cells)_2023_04_06_08_56_58_tcm1_con.1064243.fcs 	 1438624
+1064244 	 Flow cytometry compensation or control 	 Reference Group_PE-Dazzle594 (Cells)_2023_04_06_09_04_03_tcm1_con.1064244.fcs 	 1438628
+1064245 	 Flow cytometry compensation or control 	 Reference Group_BV570 (Cells)_2023_04_06_09_00_53_tcm1_con.1064245.fcs 	 1438620
+1064246 	 Flow cytometry compensation or control 	 Reference Group_Alexa Fluor 700 (Cells)_2023_04_06_09_06_06_tcm1_con.1064246.fcs 	 1438632
+1064247 	 Flow cytometry compensation or control 	 Reference Group_BV480 (Cells)_2023_04_06_09_00_23_tcm1_con.1064247.fcs 	 1438620
+1064248 	 Flow cytometry compensation or control 	 Reference Group_PE-Cy5 (Cells)_2023_04_06_09_04_34_tcm1_con.1064248.fcs 	 1438624
+1064249 	 Flow cytometry compensation or control 	 Reference Group_PE-Cy7 (Cells)_2023_04_06_09_05_06_tcm1_con.1064249.fcs 	 1438624
+1064250 	 Flow cytometry compensation or control 	 Reference Group_BUV395 (Beads)_2023_04_06_09_12_02_tcm1_con.1064250.fcs 	 1438624
+1064251 	 Flow cytometry compensation or control 	 Reference Group_BUV737 (Cells)_2023_04_06_08_58_54_tcm1_con.1064251.fcs 	 1438624
+1064252 	 Flow cytometry compensation or control 	 Reference Group_BUV615 (Cells)_2023_04_06_08_58_25_tcm1_con.1064252.fcs 	 1438624
+1064253 	 Flow cytometry compensation or control 	 Reference Group_BUV805 (Cells)_2023_04_06_08_59_23_tcm1_con.1064253.fcs 	 1438624
+1064254 	 Flow cytometry compensation or control 	 Reference Group_BUV395 (Cells)_2023_04_06_08_57_28_tcm1_con.1064254.fcs 	 1438624
+1064255 	 Flow cytometry compensation or control 	 Reference Group_BV421 (Cells)_2023_04_06_08_59_51_tcm1_con.1064255.fcs 	 1438620
+1064256 	 Flow cytometry compensation or control 	 Reference Group_BV605 (Beads)_2023_04_06_09_13_36_tcm1_con.1064256.fcs 	 1438620
+1064257 	 Flow cytometry compensation or control 	 Reference Group_BV480 (Beads)_2023_04_06_09_13_05_tcm1_con.1064257.fcs 	 1438620
+1064258 	 Flow cytometry compensation or control 	 Reference Group_BV711 (Cells)_2023_04_06_09_02_27_tcm1_con.1064258.fcs 	 1438620
+1064259 	 Flow cytometry compensation or control 	 Reference Group_BUV496 (Cells)_2023_04_06_08_57_54_tcm1_con.1064259.fcs 	 1438624
+1064260 	 Flow cytometry compensation or control 	 Reference Group_BUV615 (Beads)_2023_04_06_09_12_34_tcm1_con.1064260.fcs 	 1438624
+1064261 	 Flow cytometry compensation or control 	 Reference Group_APC-Cy7 (Cells)_2023_04_06_09_06_38_tcm1_con.1064261.fcs 	 1438624
+1064262 	 Flow cytometry compensation or control 	 Reference Group_BV750 (Cells)_2023_04_06_09_02_57_tcm1_con.1064262.fcs 	 1438620
+1064263 	 Flow cytometry compensation or control 	 Reference Group_APC (Cells)_2023_04_06_09_05_36_tcm1_con.1064263.fcs 	 1438620
+1064264 	 Flow cytometry compensation or control 	 Reference Group_APC-Fire 810 (Cells)_2023_04_06_09_07_06_tcm1_con.1064264.fcs 	 1438628
+1064265 	 Flow cytometry compensation or control 	 Reference Group_BV605 (Cells)_2023_04_06_09_01_25_tcm1_con.1064265.fcs 	 1438620
+1064266 	 Flow cytometry compensation or control 	 Reference Group_BV650 (Cells)_2023_04_06_09_01_57_tcm1_con.1064266.fcs 	 1438620
+1064267 	 Flow cytometry compensation or control 	 Reference Group_PerCP-Cy5.5 (Cells)_2023_04_06_09_03_28_tcm1_con.1064267.fcs 	 1438628
+1064268 	 Flow cytometry result 	 D611_LNG_Multi_DR4_tcm1.1064268.fcs 	 1120004597
+1064269 	 Flow cytometry result 	 D625_SPL_NegControl_tcm1.1064269.fcs 	 139574513
+1064270 	 Flow cytometry result 	 D612_LLN_Multi_tcm1.1064270.fcs 	 495270379
+1064271 	 Flow cytometry result 	 D626_LLN_Multi_tcm1.1064271.fcs 	 422943470
+1064272 	 Flow cytometry result 	 D626_BLD_Multi_tcm1.1064272.fcs 	 1120004594
+1064273 	 Flow cytometry result 	 D614_BM_Multi_tcm1.1064273.fcs 	 573763358
+1064274 	 Flow cytometry result 	 D626_LNG_NegControl_tcm1.1064274.fcs 	 373658101
+1064275 	 Flow cytometry result 	 D625_ILN_NegControl_tcm1.1064275.fcs 	 72367343
+1064276 	 Flow cytometry result 	 D626_MLN_NegControl_tcm1.1064276.fcs 	 272108149
+1064277 	 Flow cytometry result 	 D626_BLD_NegControl_tcm1.1064277.fcs 	 533119221
+1064278 	 Flow cytometry result 	 D612_BM_Multi_tcm1.1064278.fcs 	 442732521
+1064279 	 Flow cytometry result 	 D626_SPL_NegControl_tcm1.1064279.fcs 	 612584565
+1064280 	 Flow cytometry result 	 D614_LLN_Multi_tcm1.1064280.fcs 	 549990893
+1064281 	 Flow cytometry result 	 D614_BM_NegControl_tcm1.1064281.fcs 	 77474551
+1064282 	 Flow cytometry result 	 D625_SPL_Multi_tcm1.1064282.fcs 	 377591530
+1064283 	 Flow cytometry result 	 D611_SPL_Multi_DR4_tcm1.1064283.fcs 	 355247091
+1064284 	 Flow cytometry result 	 D625_ILN_Multi_tcm1.1064284.fcs 	 244712042
+1064285 	 Flow cytometry result 	 D625_LLN_Multi_tcm1.1064285.fcs 	 319860458
+1064286 	 Flow cytometry result 	 D612_ILN_Multi_tcm1.1064286.fcs 	 144360939
+1064287 	 Flow cytometry result 	 D611_SPL_Multi_DR1_tcm1.1064287.fcs 	 365768819
+1064288 	 Flow cytometry result 	 D611_LLN_Multi_DR4_tcm1.1064288.fcs 	 285617139
+1064289 	 Flow cytometry result 	 D625_LNG_Multi_tcm1.1064289.fcs 	 537553514
+1064290 	 Flow cytometry result 	 D611_MLN_Multi_DR1_tcm1.1064290.fcs 	 446941939
+1064291 	 Flow cytometry result 	 D611_BLD_Multi_DR1_tcm1.1064291.fcs 	 413293554
+1064292 	 Flow cytometry result 	 D611_BM_Multi_DR4_tcm1.1064292.fcs 	 307584369
+1064293 	 Flow cytometry result 	 D614_SPL_NegControl_tcm1.1064293.fcs 	 79139321
+1064294 	 Flow cytometry result 	 D625_LNG_NegControl_tcm1.1064294.fcs 	 172426353
+1064295 	 Flow cytometry result 	 D625_BLD_Multi_tcm1.1064295.fcs 	 297914730
+1064296 	 Flow cytometry result 	 D612_MLN_Multi_tcm1.1064296.fcs 	 446178539
+1064297 	 Flow cytometry result 	 D614_BLD_NegControl_tcm1.1064297.fcs 	 82368505
+1064298 	 Flow cytometry result 	 D625_BM_NegControl_tcm1.1064298.fcs 	 113194479
+1064299 	 Flow cytometry result 	 D614_LNG_NegControl_tcm1.1064299.fcs 	 209643515
+1064300 	 Flow cytometry result 	 D611_LNG_Multi_DR1_tcm1.1064300.fcs 	 877176051
+1064301 	 Flow cytometry result 	 D611_BLD_Multi_DR4_tcm1.1064301.fcs 	 467831283
+1064302 	 Flow cytometry result 	 D612_BLD_Multi_tcm1.1064302.fcs 	 349378281
+1064303 	 Flow cytometry result 	 D614_SPL_Multi_tcm1.1064303.fcs 	 548425581
+1064304 	 Flow cytometry result 	 D626_SPL_Multi_tcm1.1064304.fcs 	 707224560
+1064305 	 Flow cytometry result 	 D614_LLN_NegControl_tcm1.1064305.fcs 	 33324153
+1064306 	 Flow cytometry result 	 D625_BLD_NegControl_tcm1.1064306.fcs 	 99630830
+1064307 	 Flow cytometry result 	 D625_LLN_NegControl_tcm1.1064307.fcs 	 114693489
+1064308 	 Flow cytometry result 	 D611_LLN_Multi_DR1_tcm1.1064308.fcs 	 240520563
+1064309 	 Flow cytometry result 	 D612_SPL_Multi_tcm1.1064309.fcs 	 680746859
+1064310 	 Flow cytometry result 	 D614_BLD_Multi_tcm1.1064310.fcs 	 667726189
+1064311 	 Flow cytometry result 	 D611_ILN_Multi_DR1_tcm1.1064311.fcs 	 201138675
+1064312 	 Flow cytometry result 	 D626_MLN_Multi_tcm1.1064312.fcs 	 564315246
+1064313 	 Flow cytometry result 	 D625_BM_Multi_tcm1.1064313.fcs 	 321052136
+1064314 	 Flow cytometry result 	 D626_BM_NegControl_tcm1.1064314.fcs 	 294337012
+1064315 	 Flow cytometry result 	 D626_LNG_Multi_tcm1.1064315.fcs 	 567740654
+1064316 	 Flow cytometry result 	 D626_LLN_NegControl_tcm1.1064316.fcs 	 180570101
+1064317 	 Flow cytometry result 	 D626_BM_Multi_tcm1.1064317.fcs 	 561513452
+1064318 	 Flow cytometry result 	 D612_LNG_Multi_tcm1.1064318.fcs 	 1194079714
+1064319 	 Flow cytometry result 	 D625_MLN_NegControl_tcm1.1064319.fcs 	 75419119
+1064320 	 Flow cytometry result 	 D614_LNG_Multi_tcm1.1064320.fcs 	 1120004591
+1064321 	 Flow cytometry result 	 D625_MLN_Multi_tcm1.1064321.fcs 	 226394218
+1064809 	 Neutralizing antibody titer result 	 SDY2188_neutralizing_assay_data.1064809.xlsx 	 15407
+1146818 	 Flow cytometry result 	 D585_LNG_DMSO_tcp6.1146818.fcs 	 59187989
+1146819 	 Flow cytometry compensation or control 	 CD19 PerCP-Cy5.5 (Cells)_tcp6_con.1146819.fcs 	 2858624
+1146820 	 Flow cytometry compensation or control 	 CD4 BV605 (Cells)_tcp6_con.1146820.fcs 	 2858616
+1146821 	 Flow cytometry compensation or control 	 CD4 Alexa Fluor 488 (Cells)_tcp6_con.1146821.fcs 	 2858628
+1146822 	 Flow cytometry compensation or control 	 CD4 BUV737 (Cells)_tcp6_con.1146822.fcs 	 2858616
+1146823 	 Flow cytometry compensation or control 	 CD4 PE (Cells)_tcp6_con.1146823.fcs 	 2858612
+1146824 	 Flow cytometry compensation or control 	 CD19 PE-Cy7 (Cells)_tcp6_con.1146824.fcs 	 2858620
+1146825 	 Flow cytometry compensation or control 	 CD3 BUV615 (Cells)_tcp6_con.1146825.fcs 	 2858616
+1146826 	 Flow cytometry compensation or control 	 CD45 Alexa Fluor 700 (Cells)_tcp6_con.1146826.fcs 	 2858628
+1146827 	 Flow cytometry compensation or control 	 CD4 BV421 (Cells)_tcp6_con.1146827.fcs 	 2858616
+1146828 	 Flow cytometry compensation or control 	 L_D eFluor 780 (Cells)_tcp6_con.1146828.fcs 	 2858620
+1146829 	 Flow cytometry compensation or control 	 CD3 BUV496 (Cells)_tcp6_con.1146829.fcs 	 2858616
+1146830 	 Flow cytometry compensation or control 	 CD8 BUV805 (Cells)_tcp6_con.1146830.fcs 	 2858616
+1146831 	 Flow cytometry compensation or control 	 CD8 APC (Cells)_tcp6_con.1146831.fcs 	 2858616
+1146832 	 Flow cytometry compensation or control 	 CD8 BV750 (Cells)_tcp6_con.1146832.fcs 	 2858616
+1146833 	 Flow cytometry compensation or control 	 CD8 BV711 (Cells)_tcp6_con.1146833.fcs 	 2858616
+1146834 	 Flow cytometry compensation or control 	 CD45RA BV570 (Cells)_tcp6_con.1146834.fcs 	 2858620
+1146835 	 Flow cytometry compensation or control 	 CD8 BV480 (Cells)_tcp6_con.1146835.fcs 	 2858616
+1146836 	 Flow cytometry compensation or control 	 CD19 BUV395 (Cells)_tcp6_con.1146836.fcs 	 2858620
+1146837 	 Flow cytometry compensation or control 	 Unstained (Cells)_tcp6_con.1146837.fcs 	 2858620
+1146838 	 Flow cytometry compensation or control 	 CD4 BV650 (Cells)_tcp6_con.1146838.fcs 	 2858616
+1146839 	 Flow cytometry result 	 D591_BM_bcp.1146839.fcs 	 439391460
+1146840 	 Flow cytometry compensation or control 	 BV605 (Beads)_bcp_con.1146840.fcs 	 626752
+1146841 	 Flow cytometry compensation or control 	 APC-Fire 810 (Beads)_bcp_con.1146841.fcs 	 1246772
+1146842 	 Flow cytometry compensation or control 	 BV480 (Cells)_bcp_con.1146842.fcs 	 1246756
+1146843 	 Flow cytometry compensation or control 	 PE (Cells)_bcp_con.1146843.fcs 	 1246752
+1146844 	 Flow cytometry compensation or control 	 Alexa Fluor 647 (Beads)_bcp_con.1146844.fcs 	 1246776
+1146845 	 Flow cytometry compensation or control 	 BV605 (Cells)_bcp_con.1146845.fcs 	 626752
+1146846 	 Flow cytometry compensation or control 	 LIVE DEAD Blue (Cells)_bcp_con.1146846.fcs 	 1246776
+1146847 	 Flow cytometry compensation or control 	 BUV395 (Beads)_bcp_con.1146847.fcs 	 1246760
+1146848 	 Flow cytometry compensation or control 	 APC-Cy7 (Beads)_bcp_con.1146848.fcs 	 1246760
+1146849 	 Flow cytometry compensation or control 	 BV711 (Cells)_bcp_con.1146849.fcs 	 1246756
+1146850 	 Flow cytometry compensation or control 	 Alexa Fluor 647 (Cells)_bcp_con.1146850.fcs 	 1246776
+1146851 	 Flow cytometry compensation or control 	 BV510 (Cells)_bcp_con.1146851.fcs 	 1246756
+1146852 	 Flow cytometry compensation or control 	 Alexa Fluor 700 (Beads)_bcp_con.1146852.fcs 	 1246776
+1146853 	 Flow cytometry compensation or control 	 PerCP (Beads)_bcp_con.1146853.fcs 	 1246756
+1146854 	 Flow cytometry compensation or control 	 BV650 (Beads)_bcp_con.1146854.fcs 	 1246756
+1146855 	 Flow cytometry compensation or control 	 VioBright FITC (Cells)_bcp_con.1146855.fcs 	 1246776
+1146856 	 Flow cytometry compensation or control 	 VioBright FITC (Beads)_bcp_con.1146856.fcs 	 1246776
+1146857 	 Flow cytometry compensation or control 	 BUV661 (Cells)_bcp_con.1146857.fcs 	 1246760
+1146858 	 Flow cytometry compensation or control 	 Pacific Blue (Beads)_bcp_con.1146858.fcs 	 1246772
+1146859 	 Flow cytometry compensation or control 	 APC-Fire 810 (Cells)_bcp_con.1146859.fcs 	 1246772
+1146860 	 Flow cytometry compensation or control 	 BUV563 (Beads)_bcp_con.1146860.fcs 	 606564
+1146861 	 Flow cytometry compensation or control 	 BV421 (Beads)_bcp_con.1146861.fcs 	 1246756
+1146862 	 Flow cytometry compensation or control 	 BUV737 (Cells)_bcp_con.1146862.fcs 	 1246760
+1146863 	 Flow cytometry compensation or control 	 Alexa Fluor 700 (Cells)_bcp_con.1146863.fcs 	 1246776
+1146864 	 Flow cytometry compensation or control 	 PerCP (Cells)_bcp_con.1146864.fcs 	 1246756
+1146865 	 Flow cytometry compensation or control 	 BV480 (Beads)_bcp_con.1146865.fcs 	 1246756
+1146866 	 Flow cytometry compensation or control 	 PE-Cy5 (Cells)_bcp_con.1146866.fcs 	 1246760
+1146867 	 Flow cytometry compensation or control 	 Pacific Blue (Cells)_bcp_con.1146867.fcs 	 1246772
+1146868 	 Flow cytometry compensation or control 	 BV750 (Cells)_bcp_con.1146868.fcs 	 1246756
+1146869 	 Flow cytometry compensation or control 	 APC-Cy7 (Cells)_bcp_con.1146869.fcs 	 1246760
+1146870 	 Flow cytometry compensation or control 	 BUV661 (Beads)_bcp_con.1146870.fcs 	 1246760
+1146871 	 Flow cytometry compensation or control 	 BV510 (Beads)_bcp_con.1146871.fcs 	 1246756
+1146872 	 Flow cytometry compensation or control 	 PE-Cy7 (Cells)_bcp_con.1146872.fcs 	 1246760
+1146873 	 Flow cytometry compensation or control 	 BV785 (Beads)_bcp_con.1146873.fcs 	 1246756
+1146874 	 Flow cytometry compensation or control 	 PE-Cy7 (Beads)_bcp_con.1146874.fcs 	 1246760
+1146875 	 Flow cytometry compensation or control 	 BV785 (Cells)_bcp_con.1146875.fcs 	 1246756
+1146876 	 Flow cytometry compensation or control 	 BV570 (Cells)_bcp_con.1146876.fcs 	 1246756
+1146877 	 Flow cytometry compensation or control 	 BV750 (Beads)_bcp_con.1146877.fcs 	 1246756
+1146878 	 Flow cytometry compensation or control 	 PE-Cy5 (Beads)_bcp_con.1146878.fcs 	 1246760
+1146879 	 Flow cytometry compensation or control 	 BUV737 (Beads)_bcp_con.1146879.fcs 	 1246760
+1146880 	 Flow cytometry compensation or control 	 Unstained (Cells)_bcp_con.1146880.fcs 	 1246764
+1146881 	 Flow cytometry compensation or control 	 BV421 (Cells)_bcp_con.1146881.fcs 	 1246756
+1146882 	 Flow cytometry compensation or control 	 BV711 (Beads)_bcp_con.1146882.fcs 	 1246756
+1146883 	 Flow cytometry compensation or control 	 BUV395 (Cells)_bcp_con.1146883.fcs 	 1246760
+1146884 	 Flow cytometry compensation or control 	 BV650 (Cells)_bcp_con.1146884.fcs 	 1246756
+1146885 	 Flow cytometry compensation or control 	 BV570 (Beads)_bcp_con.1146885.fcs 	 1246756
+1146886 	 Flow cytometry compensation or control 	 PE (Beads)_bcp_con.1146886.fcs 	 1246752
+1146887 	 Flow cytometry result 	 D607_SPL_DMSO_tcp6.1146887.fcs 	 49113365
+1146888 	 Flow cytometry result 	 D596_BLD_328_tcp6.1146888.fcs 	 75603605
+1146889 	 Flow cytometry result 	 D607_LNG_S_tcp6.1146889.fcs 	 38019089
+1146890 	 Flow cytometry result 	 D581_BLD_328_tcp6.1146890.fcs 	 83830677
+1146891 	 Flow cytometry result 	 D591_LLN_bcp.1146891.fcs 	 487530248
+1146892 	 Flow cytometry result 	 D580_LLN_bcp.1146892.fcs 	 320596472
+1146893 	 Flow cytometry result 	 D591_SPL_bcp.1146893.fcs 	 599086600
+1146894 	 Flow cytometry result 	 D600_SPL_S_tcp6.1146894.fcs 	 66370321
+1146895 	 Flow cytometry result 	 D666_BLD_DMSO_tcp6.1146895.fcs 	 45713037
+1146896 	 Flow cytometry result 	 D616_LLN_328_tcp6.1146896.fcs 	 41411349
+1146897 	 Flow cytometry result 	 D619_MLN_S_tcp6.1146897.fcs 	 32430737
+1146898 	 Flow cytometry result 	 D647_BLD_bcp.1146898.fcs 	 493202500
+1146899 	 Flow cytometry result 	 D580_BLD_328_tcp6.1146899.fcs 	 64945685
+1146900 	 Flow cytometry result 	 D631_BM_bcp.1146900.fcs 	 493861188
+1146901 	 Flow cytometry result 	 D616_BM_bcp.1146901.fcs 	 325743960
+1146902 	 Flow cytometry result 	 D605_ILN_bcp.1146902.fcs 	 416565528
+1146903 	 Flow cytometry result 	 D608_BM_bcp.1146903.fcs 	 550287140
+1146904 	 Flow cytometry result 	 D581_ILN_bcp.1146904.fcs 	 82019480
+1146905 	 Flow cytometry result 	 D652_SPL_DMSO_tcp6.1146905.fcs 	 30366365
+1146906 	 Flow cytometry result 	 D605_MLN_bcp.1146906.fcs 	 349404152
+1146907 	 Flow cytometry result 	 D590_LNG_DMSO_tcp6.1146907.fcs 	 40822677
+1146908 	 Flow cytometry result 	 D591_SPL_328_tcp6.1146908.fcs 	 60214817
+1146909 	 Flow cytometry result 	 D590_SPL_S_tcp6.1146909.fcs 	 31626129
+1146910 	 Flow cytometry result 	 D607_LLN_S_tcp6.1146910.fcs 	 33545361
+1146911 	 Flow cytometry result 	 D652_BM_S_tcp6.1146911.fcs 	 56580633
+1146912 	 Flow cytometry result 	 D590_LNG_328_tcp6.1146912.fcs 	 36919701
+1146913 	 Flow cytometry result 	 D605_SPL_DMSO_tcp6.1146913.fcs 	 50608789
+1146914 	 Flow cytometry result 	 D605_BLD_S_tcp6.1146914.fcs 	 43538449
+1146915 	 Flow cytometry result 	 D581_BLD_DMSO_tcp6.1146915.fcs 	 78467221
+1146916 	 Flow cytometry result 	 D608_LNG_328_tcp6.1146916.fcs 	 180679409
+1146917 	 Flow cytometry result 	 D607_LLN_DMSO_tcp6.1146917.fcs 	 34268437
+1146918 	 Flow cytometry result 	 D607_MLN_DMSO_tcp6.1146918.fcs 	 22835477
+1146919 	 Flow cytometry result 	 D607_BLD_328_tcp6.1146919.fcs 	 60332181
+1146920 	 Flow cytometry result 	 D585_SPL_bcp.1146920.fcs 	 370884920
+1146921 	 Flow cytometry result 	 D605_LLN_bcp.1146921.fcs 	 337343416
+1146922 	 Flow cytometry result 	 D619_MLN_328_tcp6.1146922.fcs 	 26494741
+1146923 	 Flow cytometry result 	 D581_LLN_S_tcp6.1146923.fcs 	 118273809
+1146924 	 Flow cytometry result 	 D660_BLD_328_tcp6.1146924.fcs 	 51529889
+1146925 	 Flow cytometry result 	 D603_SPL_DMSO_tcp6.1146925.fcs 	 51639189
+1146926 	 Flow cytometry result 	 D608_LLN_bcp.1146926.fcs 	 464468232
+1146927 	 Flow cytometry result 	 D596_SPL_328_tcp6.1146927.fcs 	 50605205
+1146928 	 Flow cytometry result 	 D616_LNG_DMSO_tcp6.1146928.fcs 	 124108565
+1146929 	 Flow cytometry result 	 D605_SPL_bcp.1146929.fcs 	 312724952
+1146930 	 Flow cytometry result 	 D607_ILN_DMSO_tcp6.1146930.fcs 	 26268053
+1146931 	 Flow cytometry result 	 D631_BM_DMSO_tcp6.1146931.fcs 	 74137761
+1146932 	 Flow cytometry result 	 D619_LLN_bcp.1146932.fcs 	 637968024
+1146933 	 Flow cytometry result 	 D580_LNG_bcp.1146933.fcs 	 489180920
+1146934 	 Flow cytometry result 	 D619_BLD_S_tcp6.1146934.fcs 	 46772113
+1146935 	 Flow cytometry result 	 D605_SPL_S_tcp6.1146935.fcs 	 48720913
+1146936 	 Flow cytometry result 	 D610_MLN_S_tcp6.1146936.fcs 	 39716113
+1146937 	 Flow cytometry result 	 D619_MLN_bcp.1146937.fcs 	 43285848
+1146938 	 Flow cytometry result 	 D619_LNG_328_tcp6.1146938.fcs 	 84487445
+1146939 	 Flow cytometry result 	 D610_LNG_S_tcp6.1146939.fcs 	 68698129
+1146940 	 Flow cytometry result 	 D581_SPL_DMSO_tcp6.1146940.fcs 	 86480149
+1146941 	 Flow cytometry result 	 D580_LNG_DMSO_tcp6.1146941.fcs 	 52966165
+1146942 	 Flow cytometry result 	 D591_LLN_DMSO_tcp6.1146942.fcs 	 47715617
+1146943 	 Flow cytometry result 	 D581_SPL_bcp.1146943.fcs 	 672107704
+1146944 	 Flow cytometry result 	 D603_LLN_328_tcp6.1146944.fcs 	 50440341
+1146945 	 Flow cytometry result 	 D616_LNG_328_tcp6.1146945.fcs 	 86421909
+1146946 	 Flow cytometry result 	 D661_BM_328_tcp6.1146946.fcs 	 75685149
+1146947 	 Flow cytometry result 	 D596_LNG_bcp.1146947.fcs 	 438824024
+1146948 	 Flow cytometry result 	 D585_BLD_S_tcp6.1146948.fcs 	 53871121
+1146949 	 Flow cytometry result 	 D591_SPL_DMSO_tcp6.1146949.fcs 	 63711905
+1146950 	 Flow cytometry result 	 D602_SPL_DMSO_tcp6.1146950.fcs 	 46371605
+1146951 	 Flow cytometry result 	 D631_LNG_S_tcp6.1146951.fcs 	 49857949
+1146952 	 Flow cytometry result 	 D603_LLN_S_tcp6.1146952.fcs 	 46187921
+1146953 	 Flow cytometry result 	 D647_LNG_S_tcp6.1146953.fcs 	 55722265
+1146954 	 Flow cytometry result 	 D616_SPL_DMSO_tcp6.1146954.fcs 	 54539541
+1146955 	 Flow cytometry result 	 D610_LNG_DMSO_tcp6.1146955.fcs 	 72030357
+1146956 	 Flow cytometry result 	 D605_ILN_S_tcp6.1146956.fcs 	 32536465
+1146957 	 Flow cytometry result 	 D585_LLN_S_tcp6.1146957.fcs 	 31907473
+1146958 	 Flow cytometry result 	 D616_BLD_328_tcp6.1146958.fcs 	 67865749
+1146959 	 Flow cytometry result 	 D596_BM_bcp.1146959.fcs 	 510601176
+1146960 	 Flow cytometry result 	 D605_SPL_328_tcp6.1146960.fcs 	 521493
+1146961 	 Flow cytometry result 	 D648_LLN_DMSO_tcp6.1146961.fcs 	 28617357
+1146962 	 Flow cytometry result 	 D660_LNG_S_tcp6.1146962.fcs 	 58920093
+1146963 	 Flow cytometry result 	 D581_LLN_bcp.1146963.fcs 	 645834584
+1146964 	 Flow cytometry result 	 D581_LNG_bcp.1146964.fcs 	 722697720
+1146965 	 Flow cytometry result 	 D607_LLN_328_tcp6.1146965.fcs 	 30165653
+1146966 	 Flow cytometry result 	 D645_LLN_328_tcp6.1146966.fcs 	 40139021
+1146967 	 Flow cytometry result 	 D645_BLD_328_tcp6.1146967.fcs 	 40912269
+1146968 	 Flow cytometry result 	 D580_LLN_S_tcp6.1146968.fcs 	 38286097
+1146969 	 Flow cytometry result 	 D666_BLD_328_tcp6.1146969.fcs 	 65849741
+1146970 	 Flow cytometry result 	 D600_LLN_DMSO_tcp6.1146970.fcs 	 33006869
+1146971 	 Flow cytometry result 	 D608_LLN_DMSO_tcp6.1146971.fcs 	 31892336
+1146972 	 Flow cytometry result 	 D585_LNG_S_tcp6.1146972.fcs 	 59659281
+1146973 	 Flow cytometry result 	 D645_LLN_DMSO_tcp6.1146973.fcs 	 29826957
+1146974 	 Flow cytometry result 	 D647_LLN_S_tcp6.1146974.fcs 	 37243161
+1146975 	 Flow cytometry result 	 D585_BM_328_tcp6.1146975.fcs 	 24411537
+1146976 	 Flow cytometry result 	 D646_LLN_S_tcp6.1146976.fcs 	 38086285
+1146977 	 Flow cytometry result 	 D580_MLN_328_tcp6.1146977.fcs 	 27074453
+1146978 	 Flow cytometry result 	 D585_BM_S_tcp6.1146978.fcs 	 23365905
+1146979 	 Flow cytometry result 	 D585_MLN_bcp.1146979.fcs 	 292591320
+1146980 	 Flow cytometry result 	 D600_SPL_DMSO_tcp6.1146980.fcs 	 63030933
+1146981 	 Flow cytometry result 	 D581_LLN_328_tcp6.1146981.fcs 	 128138773
+1146982 	 Flow cytometry result 	 D580_BM_S_tcp6.1146982.fcs 	 70961425
+1146983 	 Flow cytometry result 	 D667_LLN_S_tcp6.1146983.fcs 	 29806349
+1146984 	 Flow cytometry result 	 D619_SPL_S_tcp6.1146984.fcs 	 58655761
+1146985 	 Flow cytometry result 	 D590_BM_328_tcp6.1146985.fcs 	 34339217
+1146986 	 Flow cytometry result 	 D600_LLN_328_tcp6.1146986.fcs 	 36903573
+1146987 	 Flow cytometry result 	 D660_LNG_bcp.1146987.fcs 	 724119272
+1146988 	 Flow cytometry result 	 D603_LNG_bcp.1146988.fcs 	 319863384
+1146989 	 Flow cytometry result 	 D585_ILN_S_tcp6.1146989.fcs 	 39000209
+1146990 	 Flow cytometry result 	 D596_SPL_DMSO_tcp6.1146990.fcs 	 55405973
+1146991 	 Flow cytometry result 	 D591_BLD_328_tcp6.1146991.fcs 	 47495201
+1146992 	 Flow cytometry result 	 D645_BLD_DMSO_tcp6.1146992.fcs 	 36301453
+1146993 	 Flow cytometry result 	 D580_LLN_328_tcp6.1146993.fcs 	 33877781
+1146994 	 Flow cytometry result 	 D647_LLN_bcp.1146994.fcs 	 335065796
+1146995 	 Flow cytometry result 	 D600_BM_DMSO_tcp6.1146995.fcs 	 38054933
+1146996 	 Flow cytometry result 	 D580_MLN_bcp.1146996.fcs 	 308603192
+1146997 	 Flow cytometry result 	 D661_BM_DMSO_tcp6.1146997.fcs 	 3470237
+1146998 	 Flow cytometry result 	 D580_BM_bcp.1146998.fcs 	 605142744
+1146999 	 Flow cytometry result 	 D616_BM_328_tcp6.1146999.fcs 	 43384337
+1147000 	 Flow cytometry result 	 D602_SPL_328_tcp6.1147000.fcs 	 46023957
+1147001 	 Flow cytometry result 	 D603_LLN_bcp.1147001.fcs 	 461641016
+1147002 	 Flow cytometry result 	 D648_BLD_DMSO_tcp6.1147002.fcs 	 32347405
+1147003 	 Flow cytometry result 	 D585_SPL_328_tcp6.1147003.fcs 	 32737173
+1147004 	 Flow cytometry result 	 D619_LLN_328_tcp6.1147004.fcs 	 84532245
+1147005 	 Flow cytometry result 	 D580_MLN_S_tcp6.1147005.fcs 	 27288593
+1147006 	 Flow cytometry result 	 D591_LLN_328_tcp6.1147006.fcs 	 50951073
+1147007 	 Flow cytometry result 	 D585_MLN_DMSO_tcp6.1147007.fcs 	 23562133
+1147008 	 Flow cytometry result 	 D661_LLN_S_tcp6.1147008.fcs 	 34728985
+1147009 	 Flow cytometry result 	 D619_BLD_328_tcp6.1147009.fcs 	 57475733
+1147010 	 Flow cytometry result 	 D607_MLN_S_tcp6.1147010.fcs 	 20475409
+1147011 	 Flow cytometry result 	 D610_BLD_328_tcp6.1147011.fcs 	 59071509
+1147012 	 Flow cytometry result 	 D590_BLD_328_tcp6.1147012.fcs 	 29124501
+1147013 	 Flow cytometry result 	 D580_BLD_bcp.1147013.fcs 	 205439160
+1147014 	 Flow cytometry result 	 D631_LLN_328_tcp6.1147014.fcs 	 27698081
+1147015 	 Flow cytometry result 	 D581_SPL_S_tcp6.1147015.fcs 	 88982673
+1147016 	 Flow cytometry result 	 D585_ILN_328_tcp6.1147016.fcs 	 37063061
+1147017 	 Flow cytometry result 	 D600_BM_S_tcp6.1147017.fcs 	 44479249
+1147018 	 Flow cytometry result 	 D647_LLN_DMSO_tcp6.1147018.fcs 	 37342621
+1147019 	 Flow cytometry result 	 D602_LLN_328_tcp6.1147019.fcs 	 29349397
+1147020 	 Flow cytometry result 	 D607_SPL_bcp.1147020.fcs 	 456339768
+1147021 	 Flow cytometry result 	 D666_BLD_S_tcp6.1147021.fcs 	 72423693
+1147022 	 Flow cytometry result 	 D652_SPL_bcp.1147022.fcs 	 317596676
+1147023 	 Flow cytometry result 	 D580_BM_DMSO_tcp6.1147023.fcs 	 65754773
+1147024 	 Flow cytometry result 	 D652_LLN_bcp.1147024.fcs 	 325459268
+1147025 	 Flow cytometry result 	 D608_SPL_DMSO_tcp6.1147025.fcs 	 56994673
+1147026 	 Flow cytometry result 	 D607_SPL_328_tcp6.1147026.fcs 	 49108885
+1147027 	 Flow cytometry result 	 D591_SPL_S_tcp6.1147027.fcs 	 52093469
+1147028 	 Flow cytometry result 	 D619_BM_S_tcp6.1147028.fcs 	 44086801
+1147029 	 Flow cytometry result 	 D600_LLN_bcp.1147029.fcs 	 382624248
+1147030 	 Flow cytometry result 	 D585_BLD_bcp.1147030.fcs 	 161151320
+1147031 	 Flow cytometry result 	 D605_BLD_328_tcp6.1147031.fcs 	 41476757
+1147032 	 Flow cytometry result 	 D631_LNG_328_tcp6.1147032.fcs 	 51644577
+1147033 	 Flow cytometry result 	 D631_SPL_bcp.1147033.fcs 	 750683048
+1147034 	 Flow cytometry result 	 D581_BLD_S_tcp6.1147034.fcs 	 84349457
+1147035 	 Flow cytometry result 	 D661_LNG_DMSO_tcp6.1147035.fcs 	 50303261
+1147036 	 Flow cytometry result 	 D619_BM_328_tcp6.1147036.fcs 	 42455185
+1147037 	 Flow cytometry result 	 D648_BLD_S_tcp6.1147037.fcs 	 50139277
+1147038 	 Flow cytometry result 	 D605_MLN_DMSO_tcp6.1147038.fcs 	 29153173
+1147039 	 Flow cytometry result 	 D608_SPL_S_tcp6.1147039.fcs 	 53918699
+1147040 	 Flow cytometry result 	 D647_SPL_S_tcp6.1147040.fcs 	 31112729
+1147041 	 Flow cytometry result 	 D605_LNG_DMSO_tcp6.1147041.fcs 	 59978261
+1147042 	 Flow cytometry result 	 D619_ILN_S_tcp6.1147042.fcs 	 3945105
+1147043 	 Flow cytometry result 	 D631_LNG_bcp.1147043.fcs 	 584539912
+1147044 	 Flow cytometry result 	 D600_BM_bcp.1147044.fcs 	 432119096
+1147045 	 Flow cytometry result 	 D585_LLN_bcp.1147045.fcs 	 358725976
+1147046 	 Flow cytometry result 	 D590_SPL_DMSO_tcp6.1147046.fcs 	 31416469
+1147047 	 Flow cytometry result 	 D667_BLD_328_tcp6.1147047.fcs 	 40723213
+1147048 	 Flow cytometry result 	 D607_BLD_DMSO_tcp6.1147048.fcs 	 60841109
+1147049 	 Flow cytometry result 	 D616_LNG_bcp.1147049.fcs 	 432155800
+1147050 	 Flow cytometry result 	 D667_BLD_DMSO_tcp6.1147050.fcs 	 35456525
+1147051 	 Flow cytometry result 	 D619_LNG_DMSO_tcp6.1147051.fcs 	 74698645
+1147052 	 Flow cytometry result 	 D616_LLN_S_tcp6.1147052.fcs 	 40421265
+1147053 	 Flow cytometry result 	 D608_LNG_S_tcp6.1147053.fcs 	 159556205
+1147054 	 Flow cytometry result 	 D585_ILN_bcp.1147054.fcs 	 379071896
+1147055 	 Flow cytometry result 	 D608_BM_S_tcp6.1147055.fcs 	 44630685
+1147056 	 Flow cytometry result 	 D605_LLN_DMSO_tcp6.1147056.fcs 	 98581
+1147057 	 Flow cytometry result 	 D619_SPL_DMSO_tcp6.1147057.fcs 	 56817173
+1147058 	 Flow cytometry result 	 D610_SPL_328_tcp6.1147058.fcs 	 50103445
+1147059 	 Flow cytometry result 	 D631_BLD_DMSO_tcp6.1147059.fcs 	 62823969
+1147060 	 Flow cytometry result 	 D585_LLN_DMSO_tcp6.1147060.fcs 	 32107285
+1147061 	 Flow cytometry result 	 D580_BLD_S_tcp6.1147061.fcs 	 67303057
+1147062 	 Flow cytometry result 	 D661_SPL_bcp.1147062.fcs 	 634911684
+1147063 	 Flow cytometry result 	 D596_SPL_bcp.1147063.fcs 	 412204696
+1147064 	 Flow cytometry result 	 D607_BLD_bcp.1147064.fcs 	 529523576
+1147065 	 Flow cytometry result 	 D596_BLD_DMSO_tcp6.1147065.fcs 	 62248725
+1147066 	 Flow cytometry result 	 D652_BLD_DMSO_tcp6.1147066.fcs 	 37983261
+1147067 	 Flow cytometry result 	 D585_LNG_bcp.1147067.fcs 	 405140664
+1147068 	 Flow cytometry result 	 D645_LLN_S_tcp6.1147068.fcs 	 38726925
+1147069 	 Flow cytometry result 	 D602_BM_DMSO_tcp6.1147069.fcs 	 42906773
+1147070 	 Flow cytometry result 	 D610_MLN_DMSO_tcp6.1147070.fcs 	 37307669
+1147071 	 Flow cytometry result 	 D605_MLN_328_tcp6.1147071.fcs 	 29293845
+1147072 	 Flow cytometry result 	 D661_SPL_DMSO_tcp6.1147072.fcs 	 57678237
+1147073 	 Flow cytometry result 	 D602_BM_S_tcp6.1147073.fcs 	 45060753
+1147074 	 Flow cytometry result 	 D605_BLD_bcp.1147074.fcs 	 255200856
+1147075 	 Flow cytometry result 	 D605_ILN_DMSO_tcp6.1147075.fcs 	 35108885
+1147076 	 Flow cytometry result 	 D661_BM_bcp.1147076.fcs 	 747631648
+1147077 	 Flow cytometry result 	 D596_BM_328_tcp6.1147077.fcs 	 84472209
+1147078 	 Flow cytometry result 	 D619_LNG_S_tcp6.1147078.fcs 	 82638097
+1147079 	 Flow cytometry result 	 D619_ILN_328_tcp6.1147079.fcs 	 2291164
+1147080 	 Flow cytometry result 	 D580_SPL_DMSO_tcp6.1147080.fcs 	 32975509
+1147081 	 Flow cytometry result 	 D652_BLD_bcp.1147081.fcs 	 212742276
+1147082 	 Flow cytometry result 	 D591_BM_328_tcp6.1147082.fcs 	 42006301
+1147083 	 Flow cytometry result 	 D608_LNG_bcp.1147083.fcs 	 966268944
+1147084 	 Flow cytometry result 	 D660_BLD_bcp.1147084.fcs 	 491556776
+1147085 	 Flow cytometry result 	 D646_BLD_S_tcp6.1147085.fcs 	 63895565
+1147086 	 Flow cytometry result 	 D652_LLN_S_tcp6.1147086.fcs 	 25885465
+1147087 	 Flow cytometry result 	 D603_LLN_DMSO_tcp6.1147087.fcs 	 43801877
+1147088 	 Flow cytometry result 	 D603_LNG_328_tcp6.1147088.fcs 	 33082133
+1147089 	 Flow cytometry result 	 D602_BM_328_tcp6.1147089.fcs 	 45686161
+1147090 	 Flow cytometry result 	 D648_LLN_328_tcp6.1147090.fcs 	 35240589
+1147091 	 Flow cytometry result 	 D647_LNG_bcp.1147091.fcs 	 567710628
+1147092 	 Flow cytometry result 	 D616_SPL_S_tcp6.1147092.fcs 	 57404945
+1147093 	 Flow cytometry result 	 D647_BLD_DMSO_tcp6.1147093.fcs 	 89938717
+1147094 	 Flow cytometry result 	 D596_LNG_DMSO_tcp6.1147094.fcs 	 48169877
+1147095 	 Flow cytometry result 	 D602_LNG_bcp.1147095.fcs 	 374813240
+1147096 	 Flow cytometry result 	 D607_BM_S_tcp6.1147096.fcs 	 76819473
+1147097 	 Flow cytometry result 	 D581_ILN_328_tcp6.1147097.fcs 	 23757461
+1147098 	 Flow cytometry result 	 D619_BLD_DMSO_tcp6.1147098.fcs 	 54351381
+1147099 	 Flow cytometry result 	 D608_BM_DMSO_tcp6.1147099.fcs 	 50643745
+1147100 	 Flow cytometry result 	 D580_LNG_328_tcp6.1147100.fcs 	 48851733
+1147101 	 Flow cytometry result 	 D580_SPL_S_tcp6.1147101.fcs 	 34134929
+1147102 	 Flow cytometry result 	 D607_MLN_328_tcp6.1147102.fcs 	 24715285
+1147103 	 Flow cytometry result 	 D619_BLD_bcp.1147103.fcs 	 363705816
+1147104 	 Flow cytometry result 	 D603_LNG_DMSO_tcp6.1147104.fcs 	 37594389
+1147105 	 Flow cytometry result 	 D631_LNG_DMSO_tcp6.1147105.fcs 	 44488225
+1147106 	 Flow cytometry result 	 D647_BM_S_tcp6.1147106.fcs 	 50761113
+1147107 	 Flow cytometry result 	 D591_LLN_S_tcp6.1147107.fcs 	 42755357
+1147108 	 Flow cytometry result 	 D607_LLN_bcp.1147108.fcs 	 389794424
+1147109 	 Flow cytometry result 	 D616_LLN_bcp.1147109.fcs 	 331974712
+1147110 	 Flow cytometry result 	 D605_LLN_S_tcp6.1147110.fcs 	 30722961
+1147111 	 Flow cytometry result 	 D581_LNG_328_tcp6.1147111.fcs 	 151072789
+1147112 	 Flow cytometry result 	 D580_MLN_DMSO_tcp6.1147112.fcs 	 26414997
+1147113 	 Flow cytometry result 	 D602_BM_bcp.1147113.fcs 	 325832248
+1147114 	 Flow cytometry result 	 D661_BLD_328_tcp6.1147114.fcs 	 46885917
+1147115 	 Flow cytometry result 	 D646_LLN_328_tcp6.1147115.fcs 	 38089869
+1147116 	 Flow cytometry result 	 D590_BM_bcp.1147116.fcs 	 355314488
+1147117 	 Flow cytometry result 	 D645_BLD_S_tcp6.1147117.fcs 	 41167629
+1147118 	 Flow cytometry result 	 D610_SPL_S_tcp6.1147118.fcs 	 44986385
+1147119 	 Flow cytometry result 	 D581_LNG_DMSO_tcp6.1147119.fcs 	 156015125
+1147120 	 Flow cytometry result 	 D605_LNG_bcp.1147120.fcs 	 658066936
+1147121 	 Flow cytometry result 	 D661_LNG_328_tcp6.1147121.fcs 	 51011101
+1147122 	 Flow cytometry result 	 D610_MLN_328_tcp6.1147122.fcs 	 39204501
+1147123 	 Flow cytometry result 	 D647_BM_328_tcp6.1147123.fcs 	 49903645
+1147124 	 Flow cytometry result 	 D619_ILN_bcp.1147124.fcs 	 9101528
+1147125 	 Flow cytometry result 	 D596_BM_DMSO_tcp6.1147125.fcs 	 82439189
+1147126 	 Flow cytometry result 	 D652_LNG_DMSO_tcp6.1147126.fcs 	 64208285
+1147127 	 Flow cytometry result 	 D596_LNG_S_tcp6.1147127.fcs 	 48060561
+1147128 	 Flow cytometry result 	 D661_BLD_S_tcp6.1147128.fcs 	 51546009
+1147129 	 Flow cytometry result 	 D590_SPL_328_tcp6.1147129.fcs 	 31845653
+1147130 	 Flow cytometry result 	 D619_LNG_bcp.1147130.fcs 	 562701016
+1147131 	 Flow cytometry result 	 D661_LNG_bcp.1147131.fcs 	 564150340
+1147132 	 Flow cytometry result 	 D605_LLN_328_tcp6.1147132.fcs 	 34005909
+1147133 	 Flow cytometry result 	 D591_BLD_bcp.1147133.fcs 	 353502120
+1147134 	 Flow cytometry result 	 D580_ILN_bcp.1147134.fcs 	 123251960
+1147135 	 Flow cytometry result 	 D580_SPL_bcp.1147135.fcs 	 331268408
+1147136 	 Flow cytometry result 	 D585_BM_bcp.1147136.fcs 	 210514232
+1147137 	 Flow cytometry result 	 D619_SPL_328_tcp6.1147137.fcs 	 59231893
+1147138 	 Flow cytometry result 	 D590_BLD_bcp.1147138.fcs 	 353131096
+1147139 	 Flow cytometry result 	 D652_SPL_328_tcp6.1147139.fcs 	 29786653
+1147140 	 Flow cytometry result 	 D600_SPL_bcp.1147140.fcs 	 462005080
+1147141 	 Flow cytometry result 	 D596_BM_S_tcp6.1147141.fcs 	 83000081
+1147142 	 Flow cytometry result 	 D648_BLD_328_tcp6.1147142.fcs 	 48751373
+1147143 	 Flow cytometry result 	 D610_BLD_bcp.1147143.fcs 	 487438968
+1147144 	 Flow cytometry result 	 D585_BLD_328_tcp6.1147144.fcs 	 59790997
+1147145 	 Flow cytometry result 	 D666_LLN_S_tcp6.1147145.fcs 	 29618189
+1147146 	 Flow cytometry result 	 D602_LLN_DMSO_tcp6.1147146.fcs 	 28848533
+1147147 	 Flow cytometry result 	 D631_LLN_bcp.1147147.fcs 	 316353704
+1147148 	 Flow cytometry result 	 D607_ILN_328_tcp6.1147148.fcs 	 22434965
+1147149 	 Flow cytometry result 	 D591_BLD_DMSO_tcp6.1147149.fcs 	 62750497
+1147150 	 Flow cytometry result 	 D647_BM_bcp.1147150.fcs 	 415323552
+1147151 	 Flow cytometry result 	 D581_ILN_S_tcp6.1147151.fcs 	 22916113
+1147152 	 Flow cytometry result 	 D616_BM_S_tcp6.1147152.fcs 	 43809041
+1147153 	 Flow cytometry result 	 D666_LLN_328_tcp6.1147153.fcs 	 28084237
+1147154 	 Flow cytometry result 	 D652_BM_bcp.1147154.fcs 	 458186880
+1147155 	 Flow cytometry result 	 D652_BM_DMSO_tcp6.1147155.fcs 	 66757405
+1147156 	 Flow cytometry result 	 D591_BM_DMSO_tcp6.1147156.fcs 	 51161633
+1147157 	 Flow cytometry result 	 D610_LNG_bcp.1147157.fcs 	 561491768
+1147158 	 Flow cytometry result 	 D660_BLD_DMSO_tcp6.1147158.fcs 	 57060897
+1147159 	 Flow cytometry result 	 D631_BLD_328_tcp6.1147159.fcs 	 65252129
+1147160 	 Flow cytometry result 	 D580_SPL_328_tcp6.1147160.fcs 	 32874261
+1147161 	 Flow cytometry result 	 D648_LLN_S_tcp6.1147161.fcs 	 38679437
+1147162 	 Flow cytometry result 	 D600_LLN_S_tcp6.1147162.fcs 	 29955985
+1147163 	 Flow cytometry result 	 D607_ILN_S_tcp6.1147163.fcs 	 25220625
+1147164 	 Flow cytometry result 	 D652_LNG_328_tcp6.1147164.fcs 	 63466397
+1147165 	 Flow cytometry result 	 D616_BLD_S_tcp6.1147165.fcs 	 3196049
+1147166 	 Flow cytometry result 	 D619_LLN_DMSO_tcp6.1147166.fcs 	 82611221
+1147167 	 Flow cytometry result 	 D652_LNG_bcp.1147167.fcs 	 568222500
+1147168 	 Flow cytometry result 	 D646_BLD_DMSO_tcp6.1147168.fcs 	 33924365
+1147169 	 Flow cytometry result 	 D607_BM_328_tcp6.1147169.fcs 	 78518289
+1147170 	 Flow cytometry result 	 D619_BM_bcp.1147170.fcs 	 400698488
+1147171 	 Flow cytometry result 	 D619_BM_DMSO_tcp6.1147171.fcs 	 46163733
+1147172 	 Flow cytometry result 	 D590_BLD_S_tcp6.1147172.fcs 	 29378065
+1147173 	 Flow cytometry result 	 D647_BLD_328_tcp6.1147173.fcs 	 92303261
+1147174 	 Flow cytometry result 	 D661_SPL_328_tcp6.1147174.fcs 	 53841565
+1147175 	 Flow cytometry result 	 D605_LNG_S_tcp6.1147175.fcs 	 62356241
+1147176 	 Flow cytometry result 	 D607_MLN_bcp.1147176.fcs 	 287156152
+1147177 	 Flow cytometry result 	 D607_BLD_S_tcp6.1147177.fcs 	 65094417
+1147178 	 Flow cytometry result 	 D610_SPL_bcp.1147178.fcs 	 406592952
+1147179 	 Flow cytometry result 	 D661_BLD_DMSO_tcp6.1147179.fcs 	 52504733
+1147180 	 Flow cytometry result 	 D605_LNG_328_tcp6.1147180.fcs 	 58132501
+1147181 	 Flow cytometry result 	 D652_LNG_S_tcp6.1147181.fcs 	 69602201
+1147182 	 Flow cytometry result 	 D581_SPL_328_tcp6.1147182.fcs 	 94902549
+1147183 	 Flow cytometry result 	 D600_SPL_328_tcp6.1147183.fcs 	 68536853
+1147184 	 Flow cytometry result 	 D666_LLN_DMSO_tcp6.1147184.fcs 	 24387341
+1147185 	 Flow cytometry result 	 D590_BLD_DMSO_tcp6.1147185.fcs 	 32683413
+1147186 	 Flow cytometry result 	 D603_LNG_S_tcp6.1147186.fcs 	 53223313
+1147187 	 Flow cytometry result 	 D605_BLD_DMSO_tcp6.1147187.fcs 	 41390741
+1147188 	 Flow cytometry result 	 D590_MLN_DMSO_tcp6.1147188.fcs 	 423829
+1147189 	 Flow cytometry result 	 D590_LNG_bcp.1147189.fcs 	 393754488
+1147190 	 Flow cytometry result 	 D610_LNG_328_tcp6.1147190.fcs 	 70938133
+1147191 	 Flow cytometry result 	 D660_BLD_S_tcp6.1147191.fcs 	 51856925
+1147192 	 Flow cytometry result 	 D631_SPL_328_tcp6.1147192.fcs 	 78388385
+1147193 	 Flow cytometry result 	 D619_MLN_DMSO_tcp6.1147193.fcs 	 33211157
+1147194 	 Flow cytometry result 	 D603_SPL_328_tcp6.1147194.fcs 	 45906581
+1147195 	 Flow cytometry result 	 D602_LLN_bcp.1147195.fcs 	 309540632
+1147196 	 Flow cytometry result 	 D661_BLD_bcp.1147196.fcs 	 460453604
+1147197 	 Flow cytometry result 	 D608_LNG_DMSO_tcp6.1147197.fcs 	 177889267
+1147198 	 Flow cytometry result 	 D661_LNG_S_tcp6.1147198.fcs 	 49599897
+1147199 	 Flow cytometry result 	 D590_BM_DMSO_tcp6.1147199.fcs 	 33630485
+1147200 	 Flow cytometry result 	 D605_ILN_328_tcp6.1147200.fcs 	 36766485
+1147201 	 Flow cytometry result 	 D652_LLN_DMSO_tcp6.1147201.fcs 	 27019805
+1147202 	 Flow cytometry result 	 D608_LLN_328_tcp6.1147202.fcs 	 51356142
+1147203 	 Flow cytometry result 	 D581_BLD_bcp.1147203.fcs 	 665083352
+1147204 	 Flow cytometry result 	 D631_SPL_S_tcp6.1147204.fcs 	 81994781
+1147205 	 Flow cytometry result 	 D619_SPL_bcp.1147205.fcs 	 389308344
+1147206 	 Flow cytometry result 	 D585_ILN_DMSO_tcp6.1147206.fcs 	 39371157
+1147207 	 Flow cytometry result 	 D580_LNG_S_tcp6.1147207.fcs 	 55769745
+1147208 	 Flow cytometry result 	 D607_BM_bcp.1147208.fcs 	 559645656
+1147209 	 Flow cytometry result 	 D661_SPL_S_tcp6.1147209.fcs 	 59967513
+1147210 	 Flow cytometry result 	 D647_BM_DMSO_tcp6.1147210.fcs 	 53740317
+1147211 	 Flow cytometry result 	 D585_SPL_DMSO_tcp6.1147211.fcs 	 31953173
+1147212 	 Flow cytometry result 	 D591_BLD_S_tcp6.1147212.fcs 	 56397853
+1147213 	 Flow cytometry result 	 D660_LNG_DMSO_tcp6.1147213.fcs 	 65411617
+1147214 	 Flow cytometry result 	 D581_ILN_DMSO_tcp6.1147214.fcs 	 23362325
+1147215 	 Flow cytometry result 	 D667_LLN_DMSO_tcp6.1147215.fcs 	 23327373
+1147216 	 Flow cytometry result 	 D616_LLN_DMSO_tcp6.1147216.fcs 	 39216149
+1147217 	 Flow cytometry result 	 D580_BM_328_tcp6.1147217.fcs 	 68087057
+1147218 	 Flow cytometry result 	 D591_BM_S_tcp6.1147218.fcs 	 36894621
+1147219 	 Flow cytometry result 	 D619_ILN_DMSO_tcp6.1147219.fcs 	 2077845
+1147220 	 Flow cytometry result 	 D652_LLN_328_tcp6.1147220.fcs 	 28166685
+1147221 	 Flow cytometry result 	 D616_BM_DMSO_tcp6.1147221.fcs 	 40130965
+1147222 	 Flow cytometry result 	 D585_LNG_328_tcp6.1147222.fcs 	 51118613
+1147223 	 Flow cytometry result 	 D661_LLN_bcp.1147223.fcs 	 397247332
+1147224 	 Flow cytometry result 	 D616_BLD_DMSO_tcp6.1147224.fcs 	 64168853
+1147225 	 Flow cytometry result 	 D605_MLN_S_tcp6.1147225.fcs 	 29284881
+1147226 	 Flow cytometry result 	 D647_SPL_328_tcp6.1147226.fcs 	 27412253
+1147227 	 Flow cytometry result 	 D631_LLN_S_tcp6.1147227.fcs 	 26736669
+1147228 	 Flow cytometry result 	 D667_LLN_328_tcp6.1147228.fcs 	 30688013
+1147229 	 Flow cytometry result 	 D596_SPL_S_tcp6.1147229.fcs 	 56546577
+1147230 	 Flow cytometry result 	 D596_LNG_328_tcp6.1147230.fcs 	 37822869
+1147231 	 Flow cytometry result 	 D607_BM_DMSO_tcp6.1147231.fcs 	 73718421
+1147232 	 Flow cytometry result 	 D661_LLN_328_tcp6.1147232.fcs 	 34018461
+1147233 	 Flow cytometry result 	 D631_SPL_DMSO_tcp6.1147233.fcs 	 80465313
+1147234 	 Flow cytometry result 	 D631_BLD_bcp.1147234.fcs 	 214866152
+1147235 	 Flow cytometry result 	 D647_LNG_DMSO_tcp6.1147235.fcs 	 61943197
+1147236 	 Flow cytometry result 	 D608_SPL_328_tcp6.1147236.fcs 	 53247599
+1147237 	 Flow cytometry result 	 D590_SPL_bcp.1147237.fcs 	 341847096
+1147238 	 Flow cytometry result 	 D602_SPL_S_tcp6.1147238.fcs 	 48032785
+1147239 	 Flow cytometry result 	 D647_LLN_328_tcp6.1147239.fcs 	 35243293
+1147240 	 Flow cytometry result 	 D610_BLD_S_tcp6.1147240.fcs 	 57436305
+1147241 	 Flow cytometry result 	 D616_BLD_bcp.1147241.fcs 	 501438072
+1147242 	 Flow cytometry result 	 D631_BLD_S_tcp6.1147242.fcs 	 57398685
+1147243 	 Flow cytometry result 	 D590_MLN_bcp.1147243.fcs 	 333057976
+1147244 	 Flow cytometry result 	 D661_LLN_DMSO_tcp6.1147244.fcs 	 30490013
+1147245 	 Flow cytometry result 	 D647_BLD_S_tcp6.1147245.fcs 	 95652505
+1147246 	 Flow cytometry result 	 D590_LNG_S_tcp6.1147246.fcs 	 40919441
+1147247 	 Flow cytometry result 	 D603_SPL_S_tcp6.1147247.fcs 	 48576657
+1147248 	 Flow cytometry result 	 D608_SPL_bcp.1147248.fcs 	 609350320
+1147249 	 Flow cytometry result 	 D652_BM_328_tcp6.1147249.fcs 	 61729949
+1147250 	 Flow cytometry result 	 D600_BM_328_tcp6.1147250.fcs 	 43731985
+1147251 	 Flow cytometry result 	 D619_LLN_S_tcp6.1147251.fcs 	 86522257
+1147252 	 Flow cytometry result 	 D647_SPL_bcp.1147252.fcs 	 350858436
+1147253 	 Flow cytometry result 	 D652_BLD_S_tcp6.1147253.fcs 	 33896601
+1147254 	 Flow cytometry result 	 D585_LLN_328_tcp6.1147254.fcs 	 32516757
+1147255 	 Flow cytometry result 	 D631_LLN_DMSO_tcp6.1147255.fcs 	 30463137
+1147256 	 Flow cytometry result 	 D647_SPL_DMSO_tcp6.1147256.fcs 	 31613597
+1147257 	 Flow cytometry result 	 D585_MLN_328_tcp6.1147257.fcs 	 27242005
+1147258 	 Flow cytometry result 	 D631_BM_S_tcp6.1147258.fcs 	 75437853
+1147259 	 Flow cytometry result 	 D602_SPL_bcp.1147259.fcs 	 450205240
+1147260 	 Flow cytometry result 	 D580_BLD_DMSO_tcp6.1147260.fcs 	 55707925
+1147261 	 Flow cytometry result 	 D596_BLD_S_tcp6.1147261.fcs 	 73902993
+1147262 	 Flow cytometry result 	 D652_SPL_S_tcp6.1147262.fcs 	 29608345
+1147263 	 Flow cytometry result 	 D608_BM_328_tcp6.1147263.fcs 	 47541789
+1147264 	 Flow cytometry result 	 D603_SPL_bcp.1147264.fcs 	 450954200
+1147265 	 Flow cytometry result 	 D607_LNG_DMSO_tcp6.1147265.fcs 	 37005717
+1147266 	 Flow cytometry result 	 D590_MLN_328_tcp6.1147266.fcs 	 26912277
+1147267 	 Flow cytometry result 	 D608_LLN_S_tcp6.1147267.fcs 	 32657514
+1147268 	 Flow cytometry result 	 D667_BLD_S_tcp6.1147268.fcs 	 39976845
+1147269 	 Flow cytometry result 	 D646_LLN_DMSO_tcp6.1147269.fcs 	 34665357
+1147270 	 Flow cytometry result 	 D585_MLN_S_tcp6.1147270.fcs 	 28839569
+1147271 	 Flow cytometry result 	 D652_BLD_328_tcp6.1147271.fcs 	 32583069
+1147272 	 Flow cytometry result 	 D596_BLD_bcp.1147272.fcs 	 528044504
+1147273 	 Flow cytometry result 	 D661_BM_S_tcp6.1147273.fcs 	 77170713
+1147274 	 Flow cytometry result 	 D590_MLN_S_tcp6.1147274.fcs 	 25224209
+1147275 	 Flow cytometry result 	 D602_LLN_S_tcp6.1147275.fcs 	 29539345
+1147276 	 Flow cytometry result 	 D607_LNG_bcp.1147276.fcs 	 346173208
+1147277 	 Flow cytometry result 	 D590_BM_S_tcp6.1147277.fcs 	 33420817
+1147278 	 Flow cytometry result 	 D580_LLN_DMSO_tcp6.1147278.fcs 	 32147605
+1147279 	 Flow cytometry result 	 D616_SPL_bcp.1147279.fcs 	 415408856
+1147280 	 Flow cytometry result 	 D607_SPL_S_tcp6.1147280.fcs 	 49501329
+1147281 	 Flow cytometry result 	 D607_LNG_328_tcp6.1147281.fcs 	 38901653
+1147282 	 Flow cytometry result 	 D646_BLD_328_tcp6.1147282.fcs 	 38605965
+1147283 	 Flow cytometry result 	 D585_SPL_S_tcp6.1147283.fcs 	 34201233
+1147284 	 Flow cytometry result 	 D610_SPL_DMSO_tcp6.1147284.fcs 	 50107925
+1147285 	 Flow cytometry result 	 D581_LNG_S_tcp6.1147285.fcs 	 159779217
+1147286 	 Flow cytometry result 	 D585_BM_DMSO_tcp6.1147286.fcs 	 22437653
+1147287 	 Flow cytometry result 	 D610_MLN_bcp.1147287.fcs 	 378913176
+1147288 	 Flow cytometry result 	 D647_LNG_328_tcp6.1147288.fcs 	 55901469
+1147289 	 Flow cytometry result 	 D616_LNG_S_tcp6.1147289.fcs 	 113399569
+1147290 	 Flow cytometry result 	 D581_LLN_DMSO_tcp6.1147290.fcs 	 118771093
+1147291 	 Flow cytometry result 	 D631_BM_328_tcp6.1147291.fcs 	 77031837
+1147292 	 Flow cytometry result 	 D616_SPL_328_tcp6.1147292.fcs 	 54167701
+1147293 	 Flow cytometry result 	 D585_BLD_DMSO_tcp6.1147293.fcs 	 65408917
+1147294 	 Flow cytometry result 	 D660_LNG_328_tcp6.1147294.fcs 	 56620961
+1147295 	 Flow cytometry result 	 D610_BLD_DMSO_tcp6.1147295.fcs 	 62756757

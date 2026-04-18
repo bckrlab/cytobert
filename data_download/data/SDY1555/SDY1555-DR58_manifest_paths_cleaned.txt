@@ -1,0 +1,129 @@
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain1_Tube_008_020.739793.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain1_Tube_010_022.739795.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain2(New DQ)_Tube_001_023.739796.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain 1 (Old)_Tube_003_038.739856.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain 2 (New)_Tube_004_046.739865.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain1_Tube_003_035.739809.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain2(New DQ)_Tube_006_048.739822.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 3 - Stain 1 (Old)_Tube_003_060.739871.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 3 - Stain 1 (Old)_Tube_005_062.739873.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 3 - Stain 1 (Old)_Tube_010_066.739877.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 7 - Stain 1 (Old)_Tube_004_070.739891.fcs
+SDY1555/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls_AmCyan Stained Control_005.739775.fcs
+SDY1555/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls_FITC Stained Control_002.739781.fcs
+SDY1555/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls_PE Stained Control_011.739783.fcs
+SDY1555/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls_Unstained Control_010.739835.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain 1 (Old)_Tube_003_019.739837.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain1_Tube_004_016.739789.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain1_Tube_006_018.739791.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain2(New DQ)_Tube_006_028.739801.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain 1 (Old)_Tube_002_037.739855.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain 1 (Old)_Tube_008_043.739861.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain 2 (New)_Tube_003_045.739864.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 7 - Stain 1 (Old)_Tube_007_073.739894.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 7 - Stain 1 (Old)_Tube_008_074.739895.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 7 - Stain 2 (New)_Tube_002_078.739899.fcs
+SDY1555/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls_BV421 Stained Control_013.739830.fcs
+SDY1555/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls_Unstained Control_001.739786.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain 1 (Old)_Tube_006_022.739840.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain 1 (Old)_Tube_008_024.739842.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain1_Tube_009_021.739794.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain2(New DQ)_Tube_003_025.739798.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain2(New DQ)_Tube_008_030.739803.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain2(New DQ)_Tube_010_032.739805.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain 2 (New)_Tube_008_050.739869.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain1_Tube_002_034.739808.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain2(New DQ)_Tube_010_052.739826.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 3 - Stain 1 (Old)_Tube_008_065.739876.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 3 - Stain 2 (New)_Tube_002_051.739879.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 3 - Stain 2 (New)_Tube_004_053.739881.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 3 - Stain 2 (New)_Tube_005_054.739882.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 3 - Stain 2 (New)_Tube_007_056.739884.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 7 - Stain 2 (New)_Tube_003_079.739900.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 7 - Stain 2 (New)_Tube_006_082.739903.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 7 - Stain 2 (New)_Tube_009_085.739906.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 7 - Stain 2 (New)_Tube_010_086.739907.fcs
+SDY1555/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls_APC Stained Control_014.739829.fcs
+SDY1555/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls_BV711 Stained Control_015.739831.fcs
+SDY1555/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls_PerCP-Cy5-5 Stained Control_003.739785.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain 1 (Old)_Tube_007_023.739841.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain 2 (New)_Tube_001_027.739845.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain 2 (New)_Tube_005_031.739849.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain 2 (New)_Tube_008_034.739852.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain 1 (Old)_Tube_007_042.739860.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain1_Tube_006_038.739812.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain1_Tube_009_041.739815.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain2(New DQ)_Tube_002_044.739818.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain2(New DQ)_Tube_007_049.739823.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 3 - Stain 2 (New)_Tube_003_052.739880.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 7 - Stain 1 (Old)_Tube_003_069.739890.fcs
+SDY1555/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls_Indo-1 (Blue) Stained Control_009.739782.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain 1 (Old)_Tube_009_025.739843.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain 2 (New)_Tube_002_028.739846.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain 2 (New)_Tube_003_029.739847.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain 2 (New)_Tube_004_030.739848.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain 2 (New)_Tube_006_032.739850.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain 2 (New)_Tube_010_036.739854.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain2(New DQ)_Tube_007_029.739802.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain 1 (Old)_Tube_004_039.739857.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain 1 (Old)_Tube_005_040.739858.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain 2 (New)_Tube_002_044.739862.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain1_Tube_007_039.739813.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain2(New DQ)_Tube_001_043.739817.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain2(New DQ)_Tube_008_050.739824.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 7 - Stain 1 (Old)_Tube_009_075.739896.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 7 - Stain 2 (New)_Tube_001_077.739898.fcs
+SDY1555/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls_BV650 Stained Control_007.739779.fcs
+SDY1555/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls_BV786 Stained Control_008.739780.fcs
+SDY1555/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls_FITC Stained Control_011.739832.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain2(New DQ)_Tube_002_024.739797.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain2(New DQ)_Tube_004_026.739799.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain 2 (New)_Tube_005_047.739866.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain2(New DQ)_Tube_004_046.739820.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 3 - Stain 1 (Old)_Tube_006_063.739874.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 3 - Stain 2 (New)_Tube_006_055.739883.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 3 - Stain 2 (New)_Tube_010_058.739886.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 7 - Stain 1 (Old)_Tube_001_067.739887.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 7 - Stain 2 (New)_Tube_004_080.739901.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 7 - Stain 2 (New)_Tube_007_083.739904.fcs
+SDY1555/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls_APC Stained Control_010.739776.fcs
+SDY1555/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls_BV605 Stained Control_006.739778.fcs
+SDY1555/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls_PE Stained Control_012.739833.fcs
+SDY1555/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls_PE-Cy7 Stained Control_012.739784.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain 1 (Old)_Tube_004_020.739838.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain1_Tube_001_013.739773.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain1_Tube_005_017.739790.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain2(New DQ)_Tube_005_027.739800.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain2(New DQ)_Tube_009_031.739804.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain 2 (New)_Tube_007_049.739868.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain1_Tube_008_040.739814.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain1_Tube_010_042.739816.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain2(New DQ)_Tube_003_045.739819.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain2(New DQ)_Tube_005_047.739821.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain2(New DQ)_Tube_009_051.739825.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 3 - Stain 1 (Old)_Tube_002_059.739870.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 3 - Stain 1 (Old)_Tube_004_061.739872.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 3 - Stain 2 (New)_Tube_008_057.739885.fcs
+SDY1555/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls_BV421 Stained Control_004.739777.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain 1 (Old)_Tube_001_017.739827.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain 1 (Old)_Tube_005_021.739839.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain 2 (New)_Tube_007_033.739851.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain1_Tube_007_019.739792.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain 1 (Old)_Tube_006_041.739859.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain 2 (New)_Tube_006_048.739867.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain1_Tube_001_033.739806.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain1_Tube_004_036.739810.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 1 - Stain1_Tube_005_037.739811.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 3 - Stain 1 (Old)_Tube_007_064.739875.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 7 - Stain 1 (Old)_Tube_002_068.739889.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 7 - Stain 1 (Old)_Tube_005_071.739892.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 7 - Stain 1 (Old)_Tube_006_072.739893.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 7 - Stain 1 (Old)_Tube_010_076.739897.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 7 - Stain 2 (New)_Tube_005_081.739902.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 7 - Stain 2 (New)_Tube_008_084.739905.fcs
+SDY1555/ResultFiles/Flow_cytometry_compensation_or_control/Compensation Controls_PE-Cy7 Stained Control_016.739834.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain 1 (Old)_Tube_002_018.739836.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain 1 (Old)_Tube_010_026.739844.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain 2 (New)_Tube_009_035.739853.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain1_Tube_002_014.739787.fcs
+SDY1555/ResultFiles/Flow_cytometry_result/Day 0 - Stain1_Tube_003_015.739788.fcs

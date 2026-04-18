@@ -1,0 +1,91 @@
+# Temporary and binary files
+*~
+*.py[cod]
+*.so
+*.cfg
+!.isort.cfg
+!setup.cfg
+*.orig
+*.log
+*.pot
+__pycache__/*
+.cache/*
+.*.swp
+*/.ipynb_checkpoints/*
+.DS_Store
+*.h5ad
+*.fcs
+*.FCS
+*.parquet
+*.diff
+*.save
+*.npy
+*.pdf
+*.onnx
+
+# --------------------
+# Model checkpoints
+# --------------------
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.model
+*.safetensors
+
+# --------------------
+# Outputs / logs
+# --------------------
+outputs/
+results/
+logs/
+wandb/
+runs/
+save/
+src/TabPFN/TabPFN/
+
+# Project files
+.ropeproject
+.project
+.pydevproject
+.settings
+.idea
+.vscode
+tags
+
+# Package files
+*.egg
+*.eggs/
+.installed.cfg
+*.egg-info
+
+# Unittest and coverage
+htmlcov/*
+.coverage
+.coverage.*
+.tox
+junit*.xml
+coverage.xml
+.pytest_cache/
+
+# Build and docs folder/files
+build/*
+dist/*
+sdist/*
+docs/api/*
+docs/_rst/*
+docs/_build/*
+cover/*
+MANIFEST
+
+# Per-project virtualenvs
+.venv*/
+.conda*/
+.python-version
+
+# --------------------
+# Large temporary files
+# --------------------
+*.zip
+*.tar
+*.tar.gz

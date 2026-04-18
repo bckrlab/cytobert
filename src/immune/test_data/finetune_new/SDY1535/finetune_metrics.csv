@@ -1,0 +1,2 @@
+fold,test_accuracy,test_auc_class_0,test_auc_class_1,test_auc_class_2
+1,0.375,0.578125,0.42578125,0.490234375

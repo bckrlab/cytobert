@@ -1,0 +1,12 @@
+name: thesis
+dependencies:
+  - r-base[version='>=4.2']
+  - r-devtools
+  - python=3.12
+  - pip:
+      - cellxgene-census
+      - ipykernel
+
+
+
+

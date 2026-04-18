@@ -1,0 +1,127 @@
+subject,file_name,label
+1,1634_Yabu-080411samples_080411-JulieYabu-nredOFF_080311-JulieYabu-SS-021710_cells_found.601531.h5ad,Responder
+2,1633_Yabu-080411samples_080411-JulieYabu-nredOFF_080311-JulieYabu-SS-021710_cells_found.601532.h5ad,Responder
+3,1634_Yabu-080411samples_080411-JulieYabu-nredOFF_080311-JulieYabu-SS-031710_cells_found.601529.h5ad,Responder
+4,1633_Yabu-080411samples_080411-JulieYabu-nredOFF_080311-JulieYabu-SS-031710_cells_found.601530.h5ad,Responder
+5,1634_Yabu-080411samples_080411-JulieYabu-nredOFF_080311-JulieYabu-124256_cells_found.601539.h5ad,Responder
+6,1633_Yabu-080411samples_080411-JulieYabu-nredOFF_080311-JulieYabu-124256_cells_found.601540.h5ad,Responder
+7,1623_Yabu-050113samples_043013 samples_050113-Mike-Yabu-1258-0030-103012_cells_found.601562.h5ad,Responder
+8,1622_Yabu-050113samples_043013 samples_050113-Mike-Yabu-1258-0030-103012_cells_found.601563.h5ad,Responder
+9,1634_Yabu-080411samples_080411-JulieYabu-nredOFF_080311-JulieYabu-149945_cells_found.601537.h5ad,Responder
+10,1633_Yabu-080411samples_080411-JulieYabu-nredOFF_080311-JulieYabu-149945_cells_found.601538.h5ad,Responder
+11,1634_Yabu-080411samples_080411-JulieYabu-nredOFF_080311-JulieYabu-163116_cells_found.601535.h5ad,Responder
+12,1633_Yabu-080411samples_080411-JulieYabu-nredOFF_080311-JulieYabu-163116_cells_found.601536.h5ad,Responder
+13,1621_Yabu-030712samples_030612 samples_030612-JulieYabu-130376_cells_found.601513.h5ad,Responder
+14,1620_Yabu-030712samples_030612 samples_030612-JulieYabu-130376_cells_found.601514.h5ad,Responder
+15,1621_Yabu-030712samples_030612 samples_030612-JulieYabu-140614_cells_found.601509.h5ad,Responder
+16,1620_Yabu-030712samples_030612 samples_030612-JulieYabu-140614_cells_found.601510.h5ad,Responder
+17,1621_Yabu-030712samples_030612 samples_030612-JulieYabu-156425_cells_found.601503.h5ad,Responder
+18,1620_Yabu-030712samples_030612 samples_030612-JulieYabu-156425_cells_found.601504.h5ad,Responder
+19,1621_Yabu-030712samples_030612 samples_030612-JulieYabu-H101033_cells_found.601473.h5ad,Responder
+20,1620_Yabu-030712samples_030612 samples_030612-JulieYabu-H101033_cells_found.601474.h5ad,Responder
+21,1621_Yabu-030712samples_030612 samples_030612-JulieYabu-125295_cells_found.601525.h5ad,Non-responder
+22,1620_Yabu-030712samples_030612 samples_030612-JulieYabu-125295_cells_found.601526.h5ad,Non-responder
+23,1621_Yabu-030712samples_030612 samples_030612-JulieYabu-160067_cells_found.601499.h5ad,Non-responder
+24,1620_Yabu-030712samples_030612 samples_030612-JulieYabu-160067_cells_found.601500.h5ad,Non-responder
+25,1621_Yabu-030712samples_030612 samples_030612-JulieYabu-172432_cells_found.601495.h5ad,Non-responder
+26,1620_Yabu-030712samples_030612 samples_030612-JulieYabu-172432_cells_found.601496.h5ad,Non-responder
+27,1625_Yabu-050212samples_050112 samples_050212-Mike-JulieYabu-163930_cells_found.601544.h5ad,Non-responder
+28,1624_Yabu-050212samples_050112 samples_050212-Mike-JulieYabu-163930_cells_found.601545.h5ad,Non-responder
+29,1625_Yabu-050212samples_050112 samples_050212-Mike-JulieYabu-156987_cells_found.601546.h5ad,Non-responder
+30,1624_Yabu-050212samples_050112 samples_050212-Mike-JulieYabu-156987_cells_found.601547.h5ad,Non-responder
+31,1621_Yabu-030712samples_030612 samples_030612-JulieYabu-122293_cells_found.601527.h5ad,Non-responder
+32,1620_Yabu-030712samples_030612 samples_030612-JulieYabu-122293_cells_found.601528.h5ad,Non-responder
+33,1621_Yabu-030712samples_030612 samples_030612-JulieYabu-137975_cells_found.601511.h5ad,Non-responder
+34,1620_Yabu-030712samples_030612 samples_030612-JulieYabu-137975_cells_found.601512.h5ad,Non-responder
+35,1621_Yabu-030712samples_030612 samples_030612-JulieYabu-156405_cells_found.601505.h5ad,Non-responder
+36,1620_Yabu-030712samples_030612 samples_030612-JulieYabu-156405_cells_found.601506.h5ad,Non-responder
+37,1621_Yabu-030712samples_030612 samples_030612-JulieYabu-H94366_cells_found.601429.h5ad,Non-responder
+38,1620_Yabu-030712samples_030612 samples_030612-JulieYabu-H94366_cells_found.601430.h5ad,Non-responder
+39,1621_Yabu-030712samples_030612 samples_030612-JulieYabu-145525imd_no_ext_cells_found.601507.h5ad,Responder
+40,1620_Yabu-030712samples_030612 samples_030612-JulieYabu-145525imd_no_ext_cells_found.601508.h5ad,Responder
+41,1621_Yabu-030712samples_030612 samples_030612-JulieYabu-160039_cells_found.601501.h5ad,Responder
+42,1620_Yabu-030712samples_030612 samples_030612-JulieYabu-160039_cells_found.601502.h5ad,Responder
+43,1621_Yabu-030712samples_030612 samples_030612-JulieYabu-168687-b_cells_found.601497.h5ad,Responder
+44,1620_Yabu-030712samples_030612 samples_030612-JulieYabu-168687-b_cells_found.601498.h5ad,Responder
+45,1621_Yabu-030712samples_030612 samples_030612-JulieYabu-H94697_cells_found.601427.h5ad,Responder
+46,1620_Yabu-030712samples_030612 samples_030612-JulieYabu-H94697_cells_found.601428.h5ad,Responder
+47,1628_Yabu-Summer2012samples_Summer 2012 samples_080912 samples-BAD-machine problems_081412-Mike-Yabu leftover-H105298_cells_found.601471.h5ad,Responder
+48,1627_Yabu-Summer2012samples_Summer 2012 samples_080912 samples-BAD-machine problems_081412-Mike-Yabu leftover-H105298_cells_found.601472.h5ad,Responder
+49,1628_Yabu-Summer2012samples_Summer 2012 samples_080912 samples-BAD-machine problems_081412-Mike-Yabu leftover-H108372_cells_found.601469.h5ad,Responder
+50,1627_Yabu-Summer2012samples_Summer 2012 samples_080912 samples-BAD-machine problems_081412-Mike-Yabu leftover-H108372_cells_found.601470.h5ad,Responder
+51,1630_Yabu-Summer2012samples_Summer 2012 samples_082212 samples_082212-Mike-Yabu-pt12-repeat-H109392_cells_found.601465.h5ad,Responder
+52,1629_Yabu-Summer2012samples_Summer 2012 samples_082212 samples_082212-Mike-Yabu-pt12-repeat-H109392_cells_found.601466.h5ad,Responder
+53,1630_Yabu-Summer2012samples_Summer 2012 samples_082212 samples_082212-Mike-Yabu-pt12-repeat-H113758_cells_found.601457.h5ad,Responder
+54,1629_Yabu-Summer2012samples_Summer 2012 samples_082212 samples_082212-Mike-Yabu-pt12-repeat-H113758_cells_found.601458.h5ad,Responder
+55,1630_Yabu-Summer2012samples_Summer 2012 samples_082212 samples_082212-Mike-Yabu-pt12-repeat-H115610_cells_found.601445.h5ad,Responder
+56,1629_Yabu-Summer2012samples_Summer 2012 samples_082212 samples_082212-Mike-Yabu-pt12-repeat-H115610_cells_found.601446.h5ad,Responder
+57,1628_Yabu-Summer2012samples_Summer 2012 samples_080912 samples-BAD-machine problems_081412-Mike-Yabu leftover-H115813_cells_found.601443.h5ad,Responder
+58,1627_Yabu-Summer2012samples_Summer 2012 samples_080912 samples-BAD-machine problems_081412-Mike-Yabu leftover-H115813_cells_found.601444.h5ad,Responder
+59,1630_Yabu-Summer2012samples_Summer 2012 samples_082212 samples_082212-Mike-Yabu-pt12-repeat-H116599_cells_found.601435.h5ad,Responder
+60,1629_Yabu-Summer2012samples_Summer 2012 samples_082212 samples_082212-Mike-Yabu-pt12-repeat-H116599_cells_found.601436.h5ad,Responder
+61,1628_Yabu-Summer2012samples_Summer 2012 samples_080912 samples-BAD-machine problems_081412-Mike-Yabu leftover-H117861_cells_found.601431.h5ad,Responder
+62,1627_Yabu-Summer2012samples_Summer 2012 samples_080912 samples-BAD-machine problems_081412-Mike-Yabu leftover-H117861_cells_found.601432.h5ad,Responder
+63,1630_Yabu-Summer2012samples_Summer 2012 samples_082212 samples_082212-Mike-Yabu-pt12-repeat-H109213_cells_found.601467.h5ad,Non-responder
+64,1629_Yabu-Summer2012samples_Summer 2012 samples_082212 samples_082212-Mike-Yabu-pt12-repeat-H109213_cells_found.601468.h5ad,Non-responder
+65,1630_Yabu-Summer2012samples_Summer 2012 samples_082212 samples_082212-Mike-Yabu-pt12-repeat-H110270_cells_found.601461.h5ad,Non-responder
+66,1629_Yabu-Summer2012samples_Summer 2012 samples_082212 samples_082212-Mike-Yabu-pt12-repeat-H110270_cells_found.601462.h5ad,Non-responder
+67,1630_Yabu-Summer2012samples_Summer 2012 samples_082212 samples_082212-Mike-Yabu-pt12-repeat-H111530_cells_found.601459.h5ad,Non-responder
+68,1629_Yabu-Summer2012samples_Summer 2012 samples_082212 samples_082212-Mike-Yabu-pt12-repeat-H111530_cells_found.601460.h5ad,Non-responder
+69,1628_Yabu-Summer2012samples_Summer 2012 samples_080912 samples-BAD-machine problems_081412-Mike-Yabu leftover-H116207_cells_found.601439.h5ad,Non-responder
+70,1627_Yabu-Summer2012samples_Summer 2012 samples_080912 samples-BAD-machine problems_081412-Mike-Yabu leftover-H116207_cells_found.601440.h5ad,Non-responder
+71,1632_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-180091_cells_found.601493.h5ad,Responder
+72,1631_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-180091_cells_found.601494.h5ad,Responder
+73,1632_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-184657_cells_found.601491.h5ad,Responder
+74,1631_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-184657_cells_found.601492.h5ad,Responder
+75,1632_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-188974_cells_found.601489.h5ad,Responder
+76,1631_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-188974_cells_found.601490.h5ad,Responder
+77,1632_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H100016_cells_found.601477.h5ad,Responder
+78,1631_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H100016_cells_found.601478.h5ad,Responder
+79,1632_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H114219_cells_found.601451.h5ad,Responder
+80,1631_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H114219_cells_found.601452.h5ad,Responder
+81,1632_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H114926_cells_found.601449.h5ad,Responder
+82,1631_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H114926_cells_found.601450.h5ad,Responder
+83,1632_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H117789_cells_found.601433.h5ad,Responder
+84,1631_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H117789_cells_found.601434.h5ad,Responder
+85,1632_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H116281_cells_found.601437.h5ad,Responder
+86,1631_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H116281_cells_found.601438.h5ad,Responder
+87,1623_Yabu-050113samples_043013 samples_050113-Mike-Yabu-1258-896-122012_cells_found.601548.h5ad,Responder
+88,1622_Yabu-050113samples_043013 samples_050113-Mike-Yabu-1258-896-122012_cells_found.601549.h5ad,Responder
+89,1632_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-192795_cells_found.601487.h5ad,Non-responder
+90,1631_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-192795_cells_found.601488.h5ad,Non-responder
+91,1632_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H100710_cells_found.601475.h5ad,Non-responder
+92,1631_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H100710_cells_found.601476.h5ad,Non-responder
+93,1632_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H109450_cells_found.601463.h5ad,Non-responder
+94,1631_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H109450_cells_found.601464.h5ad,Non-responder
+95,1632_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H113943_cells_found.601455.h5ad,Non-responder
+96,1631_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H113943_cells_found.601456.h5ad,Non-responder
+97,1632_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H114090_cells_found.601453.h5ad,Non-responder
+98,1631_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H114090_cells_found.601454.h5ad,Non-responder
+99,1632_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H115461_cells_found.601447.h5ad,Non-responder
+100,1631_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H115461_cells_found.601448.h5ad,Non-responder
+101,1632_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H115889_cells_found.601441.h5ad,Non-responder
+102,1631_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H115889_cells_found.601442.h5ad,Non-responder
+103,1632_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H95883_cells_found.601425.h5ad,Non-responder
+104,1631_Yabu-Summer2012samples_Summer 2012 samples_082412 samples_082412-Mike-Yabu-pt2-H95883_cells_found.601426.h5ad,Non-responder
+105,1623_Yabu-050113samples_043013 samples_050113-Mike-Yabu-1258-1086-031513_cells_found.601558.h5ad,Non-responder
+106,1622_Yabu-050113samples_043013 samples_050113-Mike-Yabu-1258-1086-031513_cells_found.601559.h5ad,Non-responder
+107,1623_Yabu-050113samples_043013 samples_050113-Mike-Yabu-1258-1086-021413_cells_found.601560.h5ad,Non-responder
+108,1622_Yabu-050113samples_043013 samples_050113-Mike-Yabu-1258-1086-021413_cells_found.601561.h5ad,Non-responder
+109,1623_Yabu-050113samples_043013 samples_050113-Mike-Yabu-1258-1086-092112_cells_found.601550.h5ad,Non-responder
+110,1622_Yabu-050113samples_043013 samples_050113-Mike-Yabu-1258-1086-092112_cells_found.601551.h5ad,Non-responder
+111,1623_Yabu-050113samples_043013 samples_050113-Mike-Yabu-1258-1086-041612_cells_found.601556.h5ad,Non-responder
+112,1622_Yabu-050113samples_043013 samples_050113-Mike-Yabu-1258-1086-041612_cells_found.601557.h5ad,Non-responder
+113,1623_Yabu-050113samples_043013 samples_050113-Mike-Yabu-1258-1086-062212_cells_found.601552.h5ad,Non-responder
+114,1622_Yabu-050113samples_043013 samples_050113-Mike-Yabu-1258-1086-062212_cells_found.601553.h5ad,Non-responder
+115,1623_Yabu-050113samples_043013 samples_050113-Mike-Yabu-1258-1086-051712_cells_found.601554.h5ad,Non-responder
+116,1622_Yabu-050113samples_043013 samples_050113-Mike-Yabu-1258-1086-051712_cells_found.601555.h5ad,Non-responder
+117,2198_052914 samples_052914 samples_053014-1258-1001-042612_cct.601524.h5ad,Responder
+118,2198_052914 samples_052914 samples_053014-1258-1036-053112_cct.601523.h5ad,Responder
+119,2198_052914 samples_052914 samples_053014-Mike-Yabu-52-1404-01-091212_cells_found.601522.h5ad,Non-responder
+120,2198_052914 samples_052914 samples_053014-Mike-Yabu-52-1416-01-013013_cells_found.601520.h5ad,Responder
+121,2198_052914 samples_052914 samples_053014-Mike-Yabu-52-1417-01-013113_cells_found.601519.h5ad,Responder
+122,2198_052914 samples_052914 samples_053014-Mike-Yabu-52-1418-01-021313_cells_found.601518.h5ad,Responder
+123,2198_052914 samples_052914 samples_053014-Mike-Yabu-52-1415-01-022013_cells_found.601521.h5ad,Non-responder
+124,2198_052914 samples_052914 samples_053014-Mike-Yabu-52-1425-01-040313_cells_found.601517.h5ad,Non-responder
+125,2198_052914 samples_052914 samples_053014-Mike-Yabu-52-1462-01-012414_cells_found.601516.h5ad,Non-responder
+126,2198_052914 samples_052914 samples_053014-Mike-Yabu-52-1463-01-012914_cells_found.601515.h5ad,Non-responder

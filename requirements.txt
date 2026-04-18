@@ -1,0 +1,7 @@
+# add your pip requirements here and rebuild the container!
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+ipykernel

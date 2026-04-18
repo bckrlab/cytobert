@@ -1,0 +1,9 @@
+,B_cells,Dendritic_cells,Erythroid_Megakaryocyte,HSPC_Progenitors,Myeloid,NK_cells,T_cells,Unassigned
+B_cells,5629,0,3,4,5,14,17,1208
+Dendritic_cells,0,232,0,0,0,0,0,15
+Erythroid_Megakaryocyte,1,0,712,0,4,0,0,20
+HSPC_Progenitors,0,0,0,1032,0,1,2,55
+Myeloid,0,0,9,0,5462,1,47,1100
+NK_cells,3,0,0,0,0,1031,0,969
+T_cells,7,0,66,5,6,0,10121,9164
+Unassigned,4034,266,145,1235,4466,444,1798,37202

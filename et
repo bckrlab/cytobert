@@ -1,0 +1,23 @@
+[33mb410bcd[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mthesis[m[33m, [m[1;31morigin/thesis[m[33m, [m[1;32mbackup[m[33m)[m HEAD@{2026-01-21 18:27:56 +0000}: commit: Vendor external repositories as source code (remove gitlinks)
+[33m4e9eeda[m HEAD@{2026-01-21 18:25:18 +0000}: commit: Add thesis source code (excluding pretrained models and datasets)
+[33m04ee76f[m HEAD@{2026-01-21 18:24:20 +0000}: reset: moving to origin/thesis
+[33m8d987ae[m HEAD@{2026-01-21 18:21:02 +0000}: commit: Remove large pretrained model binaries and ignore vendor assets
+[33mcf4b12e[m HEAD@{2026-01-21 18:07:38 +0000}: commit: Vendor external repositories into thesis source tree
+[33m04ee76f[m HEAD@{2026-01-21 16:16:56 +0000}: commit: pushing full code
+[33m7eece69[m HEAD@{2026-01-21 16:16:00 +0000}: commit: Extend PointBERT with cytometry-specific graph construction
+[33ma21a2ed[m HEAD@{2026-01-21 16:14:44 +0000}: commit: Extend CyMAE with cytometry-specific graph construction
+[33m63daaf6[m HEAD@{2026-01-21 16:10:59 +0000}: commit: Update readfcs submodule with cytometry extensions
+[33m21c10e4[m HEAD@{2026-01-21 16:09:12 +0000}: commit: Update Thesis report submodule with cytometry extensions
+[33mb5afade[m HEAD@{2026-01-21 15:57:31 +0000}: commit: Update AnyGraph submodule with cytometry extensions
+[33m8bbe78b[m HEAD@{2026-01-21 15:53:36 +0000}: commit: Update PRODIGY submodule with cytometry extensions
+[33m39bb153[m HEAD@{2026-01-21 15:44:54 +0000}: commit: Update Point-BERT submodule with cytometry extensions
+[33m42564d0[m HEAD@{2026-01-21 15:28:17 +0000}: commit: new_methods
+[33m4457661[m HEAD@{2025-12-27 13:24:12 +0000}: commit: data downloading scripts
+[33md477032[m[33m ([m[1;32mmain[m[33m, [m[1;32mcleanup/scgpt-vendor-fix[m[33m)[m HEAD@{2025-12-24 12:44:45 +0000}: checkout: moving from main to thesis
+[33md477032[m[33m ([m[1;32mmain[m[33m, [m[1;32mcleanup/scgpt-vendor-fix[m[33m)[m HEAD@{2025-12-24 12:33:25 +0000}: reset: moving to cleanup/scgpt-vendor-fix
+[33md477032[m[33m ([m[1;32mmain[m[33m, [m[1;32mcleanup/scgpt-vendor-fix[m[33m)[m HEAD@{2025-12-24 12:31:13 +0000}: reset: moving to cleanup/scgpt-vendor-fix
+[33m7e91440[m[33m ([m[1;31morigin/cleanup/scgpt-vendor-fix[m[33m)[m HEAD@{2025-12-24 12:30:15 +0000}: checkout: moving from cleanup/scgpt-vendor-fix to main
+[33md477032[m[33m ([m[1;32mmain[m[33m, [m[1;32mcleanup/scgpt-vendor-fix[m[33m)[m HEAD@{2025-12-24 12:30:03 +0000}: commit: final version: move work to main
+[33m7e91440[m[33m ([m[1;31morigin/cleanup/scgpt-vendor-fix[m[33m)[m HEAD@{2025-12-23 15:44:42 +0100}: checkout: moving from main to cleanup/scgpt-vendor-fix
+[33m7e91440[m[33m ([m[1;31morigin/cleanup/scgpt-vendor-fix[m[33m)[m HEAD@{2025-12-23 15:43:36 +0100}: commit: Remove duplicate vendored scGPT directory (keep src/scGPT only)
+[33m16cbc22[m HEAD@{2025-12-23 15:37:14 +0100}: commit: Vendor scGPT source code (remove gitlinks, add full contents)

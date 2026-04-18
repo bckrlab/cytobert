@@ -1,0 +1,14 @@
+{
+    "FSC-A": 0,
+    "SSC-A": 1,
+    "CD4": 2,
+    "MHCII": 3,
+    "IL12": 4,
+    "Pacifc Orange-A": 5,
+    "QDot 605-A": 6,
+    "CD11c": 7,
+    "TNFa": 8,
+    "CD123": 9,
+    "CD8": 10,
+    "CD14": 11
+}

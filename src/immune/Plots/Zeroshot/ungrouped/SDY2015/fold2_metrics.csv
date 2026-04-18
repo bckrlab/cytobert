@@ -1,0 +1,4 @@
+metric,value
+accuracy,0.8695652173913043
+roc_auc_PA,0.946969696969697
+roc_auc_PST,0.9469696969696969

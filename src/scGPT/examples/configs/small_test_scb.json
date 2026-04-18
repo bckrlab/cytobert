@@ -1,0 +1,21 @@
+{
+    "data_source": "/mnt/scratch/gn2301/datasets/cellxgene/scb/heart",
+    "vocab_path": "/workspaces/2025_syed_qadri/src/scGPT/scgpt/tokenizer/default_census_vocab.json",
+    "save_dir": "./save/test_scb_pretrain",
+
+    "max_seq_len": 800,
+    "batch_size": 2,
+    "eval_batch_size": 2,
+    "epochs": 1,
+    "log_interval": 50,
+
+    "nlayers": 2,
+    "nheads": 2,
+    "embsize": 128,
+    "d_hid": 128,
+    "fp16": true,
+
+    "trunc_by_sample": true,
+    "no_cls": true,
+    "no_cce": true
+}

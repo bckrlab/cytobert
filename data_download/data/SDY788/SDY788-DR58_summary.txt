@@ -1,0 +1,7 @@
+Study Files 	 2
+Protocols 	 5
+Flow cytometry result 	 45
+Flow cytometry compensation or control 	 30
+Flow cytometry workspace 	 18
+Gene expression result 	 39
+CyTOF result 	 141

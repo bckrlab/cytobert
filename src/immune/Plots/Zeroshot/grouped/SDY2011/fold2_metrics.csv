@@ -1,0 +1,4 @@
+metric,value
+accuracy,0.8928571428571429
+roc_auc_COVID negative,0.7580174927113703
+roc_auc_COVID positive,0.7580174927113703

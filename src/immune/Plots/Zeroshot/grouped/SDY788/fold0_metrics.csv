@@ -1,0 +1,5 @@
+metric,value
+accuracy,0.21052631578947367
+roc_auc_Non-responder,0.8118686868686869
+roc_auc_Responder,0.39457070707070707
+roc_auc_control,nan

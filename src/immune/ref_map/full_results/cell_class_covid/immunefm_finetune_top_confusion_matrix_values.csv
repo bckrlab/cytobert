@@ -1,0 +1,11 @@
+,CD45hiCD66bpos,CD4Naive,CD8Naive,CD8TEMRA,ClassicalMono,Eosinophil,Granulocyte,Mononuclear,NaiveB,Neutrophil
+CD45hiCD66bpos,47,0,0,0,0,0,0,0,1,4
+CD4Naive,0,19,0,0,0,0,0,0,0,0
+CD8Naive,0,0,16,2,0,0,0,0,0,0
+CD8TEMRA,0,0,1,26,0,0,0,0,0,0
+ClassicalMono,0,0,0,0,32,0,0,7,0,0
+Eosinophil,0,0,0,0,0,60,0,0,0,0
+Granulocyte,1,0,0,0,0,1,4,0,1,13
+Mononuclear,0,1,0,1,9,0,0,38,1,0
+NaiveB,0,0,0,0,0,0,0,0,38,0
+Neutrophil,1,0,0,0,0,0,1,1,1,2807

@@ -1,0 +1,5 @@
+metric,value
+accuracy,0.5735294117647058
+roc_auc_healthy,0.912202380952381
+roc_auc_treated HIV-1-infected,0.6642857142857143
+roc_auc_untreated HIV-1-infected,0.5812499999999999

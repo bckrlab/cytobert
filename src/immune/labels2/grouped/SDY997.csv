@@ -1,0 +1,260 @@
+subject,file_name,label
+SUB177475,PMN_SLE_200-0061.661452.h5ad,lupus nephritis
+SUB177475,PMN_SLE_200-0061_live_cells.661507.h5ad,lupus nephritis
+SUB177475,TL_SLE_200-0061.661877.h5ad,lupus nephritis
+SUB177475,TL_SLE_200-0061_live_cells.661927.h5ad,lupus nephritis
+SUB177476,PMN_SLE_200-0062.661453.h5ad,lupus nephritis
+SUB177476,PMN_SLE_200-0062_live_cells.661508.h5ad,lupus nephritis
+SUB177476,TL_SLE_200-0062.661878.h5ad,lupus nephritis
+SUB177476,TL_SLE_200-0062_live_cells.661928.h5ad,lupus nephritis
+SUB177478,SLE_B cell_200-0104.627405.h5ad,lupus nephritis
+SUB177478,SLE_Myeloid_200-0104.627451.h5ad,lupus nephritis
+SUB177478,SLE_T cell_200-0104.627543.h5ad,lupus nephritis
+SUB177478,PMN_SLE_200-0104.661454.h5ad,lupus nephritis
+SUB177478,PMN_SLE_200-0104_live_cells.661509.h5ad,lupus nephritis
+SUB177478,TL_SLE_200-0104.661879.h5ad,lupus nephritis
+SUB177478,TL_SLE_200-0104_live_cells.661929.h5ad,lupus nephritis
+SUB177479,SLE_B cell_200-0105.627406.h5ad,lupus nephritis
+SUB177479,SLE_Myeloid_200-0105.627452.h5ad,lupus nephritis
+SUB177479,SLE_T cell_200-0105.627544.h5ad,lupus nephritis
+SUB177479,PMN_SLE_200-0105.661455.h5ad,lupus nephritis
+SUB177479,PMN_SLE_200-0105_live_cells.661510.h5ad,lupus nephritis
+SUB177479,TL_SLE_200-0105.661880.h5ad,lupus nephritis
+SUB177479,TL_SLE_200-0105_live_cells.661930.h5ad,lupus nephritis
+SUB177480,SLE_B cell_200-0107.627407.h5ad,lupus nephritis
+SUB177480,SLE_Myeloid_200-0107.627453.h5ad,lupus nephritis
+SUB177480,SLE_T cell_200-0107.627545.h5ad,lupus nephritis
+SUB177482,SLE_B cell_200-0109.627408.h5ad,lupus nephritis
+SUB177482,SLE_Myeloid_200-0109.627454.h5ad,lupus nephritis
+SUB177482,SLE_T cell_200-0109.627546.h5ad,lupus nephritis
+SUB177483,SLE_B cell_200-0114.627411.h5ad,lupus nephritis
+SUB177483,SLE_Myeloid_200-0114.627457.h5ad,lupus nephritis
+SUB177483,SLE_T cell_200-0114.627549.h5ad,lupus nephritis
+SUB177483,PMN_SLE_200-0114.661457.h5ad,lupus nephritis
+SUB177483,PMN_SLE_200-0114_live_cells.661512.h5ad,lupus nephritis
+SUB177483,TL_SLE_200-0114.661882.h5ad,lupus nephritis
+SUB177483,TL_SLE_200-0114_live_cells.661932.h5ad,lupus nephritis
+SUB177484,PMN_SLE_200-0115.661458.h5ad,lupus nephritis
+SUB177484,PMN_SLE_200-0115_live_cells.661513.h5ad,lupus nephritis
+SUB177484,TL_SLE_200-0115.661883.h5ad,lupus nephritis
+SUB177484,TL_SLE_200-0115_live_cells.661933.h5ad,lupus nephritis
+SUB177485,SLE_B cell_200-0124.627412.h5ad,lupus nephritis
+SUB177485,SLE_Myeloid_200-0124.627458.h5ad,lupus nephritis
+SUB177485,SLE_T cell_200-0124.627550.h5ad,lupus nephritis
+SUB177485,PMN_SLE_200-0124.661459.h5ad,lupus nephritis
+SUB177485,PMN_SLE_200-0124_live_cells.661514.h5ad,lupus nephritis
+SUB177485,TL_SLE_200-0124.661884.h5ad,lupus nephritis
+SUB177485,TL_SLE_200-0124_live_cells.661934.h5ad,lupus nephritis
+SUB177486,PMN_SLE_200-0127.661460.h5ad,lupus nephritis
+SUB177486,PMN_SLE_200-0127_live_cells.661515.h5ad,lupus nephritis
+SUB177486,TL_SLE_200-0127.661885.h5ad,lupus nephritis
+SUB177486,TL_SLE_200-0127_live_cells.661935.h5ad,lupus nephritis
+SUB177501,PMN_SLE_200-0361.661461.h5ad,lupus nephritis
+SUB177501,PMN_SLE_200-0361_live_cells.661516.h5ad,lupus nephritis
+SUB177501,TL_SLE_200-0361.661886.h5ad,lupus nephritis
+SUB177501,TL_SLE_200-0361_live_cells.661936.h5ad,lupus nephritis
+SUB177502,PMN_SLE_200-0362.661462.h5ad,lupus nephritis
+SUB177502,PMN_SLE_200-0362_live_cells.661517.h5ad,lupus nephritis
+SUB177502,TL_SLE_200-0362.661887.h5ad,lupus nephritis
+SUB177502,TL_SLE_200-0362_live_cells.661937.h5ad,lupus nephritis
+SUB177504,B cell_200-0610.627327.h5ad,control
+SUB177504,Myeloid_200-0610.627435.h5ad,control
+SUB177504,T cell_200-0610.627527.h5ad,control
+SUB177505,B cell_200-0611.627328.h5ad,lupus nephritis
+SUB177505,Myeloid_200-0611.627436.h5ad,lupus nephritis
+SUB177505,T cell_200-0611.627528.h5ad,lupus nephritis
+SUB177506,B cell_200-0612.627329.h5ad,lupus nephritis
+SUB177506,Myeloid_200-0612.627437.h5ad,lupus nephritis
+SUB177506,T cell_200-0612.627529.h5ad,lupus nephritis
+SUB177507,B cell_200-0613.627330.h5ad,control
+SUB177507,Myeloid_200-0613.627438.h5ad,control
+SUB177507,T cell_200-0613.627530.h5ad,control
+SUB177508,B cell_200-0614.627331.h5ad,control
+SUB177508,Myeloid_200-0614.627439.h5ad,control
+SUB177508,T cell_200-0614.627531.h5ad,control
+SUB177512,SLE_B cell_200-0841.627418.h5ad,lupus nephritis
+SUB177512,SLE_Myeloid_200-0841.627464.h5ad,lupus nephritis
+SUB177512,SLE_T cell_200-0841.627556.h5ad,lupus nephritis
+SUB177512,PMN_SLE_200-0841.661465.h5ad,lupus nephritis
+SUB177512,PMN_SLE_200-0841_live_cells.661520.h5ad,lupus nephritis
+SUB177512,TL_SLE_200-0841.661890.h5ad,lupus nephritis
+SUB177512,TL_SLE_200-0841_live_cells.661940.h5ad,lupus nephritis
+SUB177513,PMN_SLE_200-0871.661466.h5ad,lupus nephritis
+SUB177513,PMN_SLE_200-0871_live_cells.661521.h5ad,lupus nephritis
+SUB177513,TL_SLE_200-0871.661891.h5ad,lupus nephritis
+SUB177513,TL_SLE_200-0871_live_cells.661941.h5ad,lupus nephritis
+SUB177514,SLE_B cell_200-0872.627419.h5ad,lupus nephritis
+SUB177514,SLE_Myeloid_200-0872.627465.h5ad,lupus nephritis
+SUB177514,SLE_T cell_200-0872.627557.h5ad,lupus nephritis
+SUB177514,PMN_SLE_200-0872.661467.h5ad,lupus nephritis
+SUB177514,PMN_SLE_200-0872_live_cells.661522.h5ad,lupus nephritis
+SUB177514,TL_SLE_200-0872.661892.h5ad,lupus nephritis
+SUB177514,TL_SLE_200-0872_live_cells.661942.h5ad,lupus nephritis
+SUB177515,PMN_SLE_200-0873.661468.h5ad,lupus nephritis
+SUB177515,PMN_SLE_200-0873_live_cells.661523.h5ad,lupus nephritis
+SUB177515,TL_SLE_200-0873.661893.h5ad,lupus nephritis
+SUB177515,TL_SLE_200-0873_live_cells.661943.h5ad,lupus nephritis
+SUB177516,SLE_B cell_200-0874.627420.h5ad,lupus nephritis
+SUB177516,SLE_Myeloid_200-0874.627466.h5ad,lupus nephritis
+SUB177516,SLE_T cell_200-0874.627558.h5ad,lupus nephritis
+SUB177516,PMN_SLE_200-0874.661469.h5ad,lupus nephritis
+SUB177516,PMN_SLE_200-0874_live_cells.661524.h5ad,lupus nephritis
+SUB177516,TL_SLE_200-0874.661894.h5ad,lupus nephritis
+SUB177516,TL_SLE_200-0874_live_cells.661944.h5ad,lupus nephritis
+SUB177517,SLE_B cell_200-0875.627421.h5ad,lupus nephritis
+SUB177517,SLE_Myeloid_200-0875.627467.h5ad,lupus nephritis
+SUB177517,SLE_T cell_200-0875.627559.h5ad,lupus nephritis
+SUB177517,PMN_SLE_200-0875.661470.h5ad,lupus nephritis
+SUB177517,PMN_SLE_200-0875_live_cells.661525.h5ad,lupus nephritis
+SUB177517,TL_SLE_200-0875.661895.h5ad,lupus nephritis
+SUB177517,TL_SLE_200-0875_live_cells.661945.h5ad,lupus nephritis
+SUB177518,PMN_SLE_200-0961.661471.h5ad,lupus nephritis
+SUB177518,PMN_SLE_200-0961_live_cells.661526.h5ad,lupus nephritis
+SUB177518,TL_SLE_200-0961.661896.h5ad,lupus nephritis
+SUB177518,TL_SLE_200-0961_live_cells.661946.h5ad,lupus nephritis
+SUB177519,SLE_B cell_200-1216.627423.h5ad,lupus nephritis
+SUB177519,SLE_Myeloid_200-1216.627469.h5ad,lupus nephritis
+SUB177519,SLE_T cell_200-1216.627561.h5ad,lupus nephritis
+SUB177520,SLE_B cell_200-1217.627424.h5ad,lupus nephritis
+SUB177520,SLE_Myeloid_200-1217.627470.h5ad,lupus nephritis
+SUB177520,SLE_T cell_200-1217.627562.h5ad,lupus nephritis
+SUB179464,Ctrl_B cell_10053014.627363.h5ad,control
+SUB179464,Ctrl_Myeloid_10053014.627440.h5ad,control
+SUB179464,Ctrl_T cell_10053014.627532.h5ad,control
+SUB179464,PMN_Ctrl_10053014.661442.h5ad,control
+SUB179464,PMN_Ctrl_10053014_live_cells.661497.h5ad,control
+SUB179464,TL_Ctrl_10053014.661867.h5ad,control
+SUB179464,TL_Ctrl_10053014_live_cells.661917.h5ad,control
+SUB179465,Ctrl_B cell_10053519.627364.h5ad,control
+SUB179465,Ctrl_Myeloid_10053519.627441.h5ad,control
+SUB179465,Ctrl_T cell_10053519.627533.h5ad,control
+SUB179465,PMN_Ctrl_10053519.661443.h5ad,control
+SUB179465,PMN_Ctrl_10053519_live_cells.661498.h5ad,control
+SUB179465,TL_Ctrl_10053519.661868.h5ad,control
+SUB179465,TL_Ctrl_10053519_live_cells.661918.h5ad,control
+SUB179466,Ctrl_B cell_10055776.627370.h5ad,control
+SUB179466,Ctrl_Myeloid_10055776.627447.h5ad,control
+SUB179466,Ctrl_T cell_10055776.627539.h5ad,control
+SUB179467,Ctrl_B cell_10053784.627365.h5ad,control
+SUB179467,Ctrl_Myeloid_10053784.627442.h5ad,control
+SUB179467,Ctrl_T cell_10053784.627534.h5ad,control
+SUB179467,PMN_Ctrl_10053784.661444.h5ad,control
+SUB179467,PMN_Ctrl_10053784_live_cells.661499.h5ad,control
+SUB179467,TL_Ctrl_10053784.661869.h5ad,control
+SUB179467,TL_Ctrl_10053784_live_cells.661919.h5ad,control
+SUB179468,Ctrl_B cell_10053868.627366.h5ad,control
+SUB179468,Ctrl_Myeloid_10053868.627443.h5ad,control
+SUB179468,Ctrl_T cell_10053868.627535.h5ad,control
+SUB179468,PMN_Ctrl_10053868.661445.h5ad,control
+SUB179468,PMN_Ctrl_10053868_live_cells.661500.h5ad,control
+SUB179468,TL_Ctrl_10053868.661870.h5ad,control
+SUB179468,TL_Ctrl_10053868_live_cells.661920.h5ad,control
+SUB179469,Ctrl_B cell_10054671.627367.h5ad,control
+SUB179469,Ctrl_Myeloid_10054671.627444.h5ad,control
+SUB179469,Ctrl_T cell_10054671.627536.h5ad,control
+SUB179469,PMN_Ctrl_10054671.661446.h5ad,control
+SUB179469,PMN_Ctrl_10054671_live_cells.661501.h5ad,control
+SUB179469,TL_Ctrl_10054671.661871.h5ad,control
+SUB179469,TL_Ctrl_10054671_live_cells.661921.h5ad,control
+SUB179470,Ctrl_B cell_10057462.627372.h5ad,control
+SUB179470,Ctrl_Myeloid_10057462.627449.h5ad,control
+SUB179470,Ctrl_T cell_10057462.627541.h5ad,control
+SUB179470,PMN_Ctrl_10057462.661450.h5ad,control
+SUB179470,PMN_Ctrl_10057462_live_cells.661505.h5ad,control
+SUB179470,TL_Ctrl_10057462.661875.h5ad,control
+SUB179470,TL_Ctrl_10057462_live_cells.661925.h5ad,control
+SUB179471,Ctrl_B cell_10055211.627369.h5ad,control
+SUB179471,Ctrl_Myeloid_10055211.627446.h5ad,control
+SUB179471,Ctrl_T cell_10055211.627538.h5ad,control
+SUB179471,PMN_Ctrl_10055211.661448.h5ad,control
+SUB179471,PMN_Ctrl_10055211_live_cells.661503.h5ad,control
+SUB179471,TL_Ctrl_10055211.661873.h5ad,control
+SUB179471,TL_Ctrl_10055211_live_cells.661923.h5ad,control
+SUB179472,Ctrl_B cell_10056154.627371.h5ad,control
+SUB179472,Ctrl_Myeloid_10056154.627448.h5ad,control
+SUB179472,Ctrl_T cell_10056154.627540.h5ad,control
+SUB179472,PMN_Ctrl_10056154.661449.h5ad,control
+SUB179472,PMN_Ctrl_10056154_live_cells.661504.h5ad,control
+SUB179472,TL_Ctrl_10056154.661874.h5ad,control
+SUB179472,TL_Ctrl_10056154_live_cells.661924.h5ad,control
+SUB179473,Ctrl_B cell_10058523.627373.h5ad,control
+SUB179473,Ctrl_Myeloid_10058523.627450.h5ad,control
+SUB179473,Ctrl_T cell_10058523.627542.h5ad,control
+SUB179473,PMN_Ctrl_10058523.661451.h5ad,control
+SUB179473,PMN_Ctrl_10058523_live_cells.661506.h5ad,control
+SUB179473,TL_Ctrl_10058523.661876.h5ad,control
+SUB179473,TL_Ctrl_10058523_live_cells.661926.h5ad,control
+SUB179474,Ctrl_B cell_10054967.627368.h5ad,control
+SUB179474,Ctrl_Myeloid_10054967.627445.h5ad,control
+SUB179474,Ctrl_T cell_10054967.627537.h5ad,control
+SUB179474,PMN_Ctrl_10054967.661447.h5ad,control
+SUB179474,PMN_Ctrl_10054967_live_cells.661502.h5ad,control
+SUB179474,TL_Ctrl_10054967.661872.h5ad,control
+SUB179474,TL_Ctrl_10054967_live_cells.661922.h5ad,control
+SUB179477,B cell_200-0608.627325.h5ad,control
+SUB179477,Myeloid_200-0608.627433.h5ad,control
+SUB179477,T cell_200-0608.627525.h5ad,control
+SUB179479,B cell_200-0609.627326.h5ad,control
+SUB179479,Myeloid_200-0609.627434.h5ad,control
+SUB179479,T cell_200-0609.627526.h5ad,control
+SUB179480,SLE_B cell_200-0111.627409.h5ad,lupus nephritis
+SUB179480,SLE_Myeloid_200-0111.627455.h5ad,lupus nephritis
+SUB179480,SLE_T cell_200-0111.627547.h5ad,lupus nephritis
+SUB179480,PMN_SLE_200-0111.661456.h5ad,lupus nephritis
+SUB179480,PMN_SLE_200-0111_live_cells.661511.h5ad,lupus nephritis
+SUB179480,TL_SLE_200-0111.661881.h5ad,lupus nephritis
+SUB179480,TL_SLE_200-0111_live_cells.661931.h5ad,lupus nephritis
+SUB179481,SLE_B cell_200-0113.627410.h5ad,lupus nephritis
+SUB179481,SLE_Myeloid_200-0113.627456.h5ad,lupus nephritis
+SUB179481,SLE_T cell_200-0113.627548.h5ad,lupus nephritis
+SUB179482,SLE_B cell_200-0126.627413.h5ad,lupus nephritis
+SUB179482,SLE_Myeloid_200-0126.627459.h5ad,lupus nephritis
+SUB179482,SLE_T cell_200-0126.627551.h5ad,lupus nephritis
+SUB179483,SLE_B cell_200-0139.627414.h5ad,lupus nephritis
+SUB179483,SLE_Myeloid_200-0139.627460.h5ad,lupus nephritis
+SUB179483,SLE_T cell_200-0139.627552.h5ad,lupus nephritis
+SUB179484,SLE_B cell_200-0364.627415.h5ad,lupus nephritis
+SUB179484,SLE_Myeloid_200-0364.627461.h5ad,lupus nephritis
+SUB179484,SLE_T cell_200-0364.627553.h5ad,lupus nephritis
+SUB179484,PMN_SLE_200-0364.661463.h5ad,lupus nephritis
+SUB179484,PMN_SLE_200-0364_live_cells.661518.h5ad,lupus nephritis
+SUB179484,TL_SLE_200-0364.661888.h5ad,lupus nephritis
+SUB179484,TL_SLE_200-0364_live_cells.661938.h5ad,lupus nephritis
+SUB179485,SLE_B cell_200-0446.627416.h5ad,lupus nephritis
+SUB179485,SLE_Myeloid_200-0446.627462.h5ad,lupus nephritis
+SUB179485,SLE_T cell_200-0446.627554.h5ad,lupus nephritis
+SUB179486,SLE_B cell_200-0458.627417.h5ad,lupus nephritis
+SUB179486,SLE_Myeloid_200-0458.627463.h5ad,lupus nephritis
+SUB179486,SLE_T cell_200-0458.627555.h5ad,lupus nephritis
+SUB179486,PMN_SLE_200-0458.661464.h5ad,lupus nephritis
+SUB179486,PMN_SLE_200-0458_live_cells.661519.h5ad,lupus nephritis
+SUB179486,TL_SLE_200-0458.661889.h5ad,lupus nephritis
+SUB179486,TL_SLE_200-0458_live_cells.661939.h5ad,lupus nephritis
+SUB179487,SLE_B cell_200-1214.627422.h5ad,lupus nephritis
+SUB179487,SLE_Myeloid_200-1214.627468.h5ad,lupus nephritis
+SUB179487,SLE_T cell_200-1214.627560.h5ad,lupus nephritis
+SUB179487,PMN_SLE_200-1214.661472.h5ad,lupus nephritis
+SUB179487,PMN_SLE_200-1214_live_cells.661527.h5ad,lupus nephritis
+SUB179487,TL_SLE_200-1214.661897.h5ad,lupus nephritis
+SUB179487,TL_SLE_200-1214_live_cells.661947.h5ad,lupus nephritis
+SUB179488,SLE_B cell_200-5568.627425.h5ad,control
+SUB179488,SLE_Myeloid_200-5568.627471.h5ad,control
+SUB179488,SLE_T cell_200-5568.627563.h5ad,control
+SUB179489,SLE_B cell_200-5601.627426.h5ad,control
+SUB179489,SLE_Myeloid_200-5601.627472.h5ad,control
+SUB179489,SLE_T cell_200-5601.627564.h5ad,control
+SUB179490,SLE_B cell_200-5623.627427.h5ad,control
+SUB179490,SLE_Myeloid_200-5623.627473.h5ad,control
+SUB179490,SLE_T cell_200-5623.627565.h5ad,control
+SUB179491,SLE_B cell_200-5626.627428.h5ad,control
+SUB179491,SLE_Myeloid_200-5626.627474.h5ad,control
+SUB179491,SLE_T cell_200-5626.627566.h5ad,control
+SUB179492,SLE_B cell_200-5627.627429.h5ad,control
+SUB179492,SLE_Myeloid_200-5627.627475.h5ad,control
+SUB179492,SLE_T cell_200-5627.627567.h5ad,control
+SUB179493,SLE_B cell_200-5629.627430.h5ad,control
+SUB179493,SLE_Myeloid_200-5629.627476.h5ad,control
+SUB179493,SLE_T cell_200-5629.627568.h5ad,control
+SUB179494,SLE_B cell_200-5634.627431.h5ad,control
+SUB179494,SLE_Myeloid_200-5634.627477.h5ad,control
+SUB179494,SLE_T cell_200-5634.627569.h5ad,control

@@ -1,0 +1,17 @@
+,Bcells_CD19p,CD14nCD16n_DendriticCells,CD14pCD16n_cMC,CD45p_Ki67p_MononuclearCells,CD4Temra_like,CD4Tnaive,CD4_Tcells,CD56brightCD16n_NKcells,CD56dimCD16p_NKcells,CD56pCD3p_ALL_NKT,CD8_Tcells,Granulocytes,HLADRpCD16pn_myeloidcells,MononuclearCells,TCRgd_Tcells,Tcells_CD3p
+Bcells_CD19p,24,127,0,0,0,0,13,0,0,0,14,0,0,2,0,0
+CD14nCD16n_DendriticCells,8,808,0,0,0,0,73,0,0,0,76,0,19,45,0,0
+CD14pCD16n_cMC,0,13,0,0,0,0,0,0,0,0,0,0,3,1,0,0
+CD45p_Ki67p_MononuclearCells,0,0,0,28,0,0,0,0,0,0,2,0,0,119,0,0
+CD4Temra_like,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0
+CD4Tnaive,0,0,0,0,0,0,105,0,0,0,3,0,0,0,0,0
+CD4_Tcells,0,39,0,0,0,0,3522,0,0,0,209,0,1,12,0,0
+CD56brightCD16n_NKcells,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+CD56dimCD16p_NKcells,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+CD56pCD3p_ALL_NKT,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+CD8_Tcells,0,26,0,1,0,0,345,0,0,0,1426,0,0,51,7,0
+Granulocytes,0,0,0,0,0,0,4,0,0,0,1,13,0,3,0,0
+HLADRpCD16pn_myeloidcells,0,128,0,0,0,0,0,0,0,0,2,0,10,25,0,0
+MononuclearCells,0,99,0,10,0,0,174,0,0,0,207,3,5,1575,1,0
+TCRgd_Tcells,0,0,0,0,0,0,2,0,0,0,45,0,0,1,69,0
+Tcells_CD3p,0,0,0,0,0,0,1,0,0,0,1,0,0,2,0,0
