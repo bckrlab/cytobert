@@ -3,6 +3,7 @@ import numpy as np
 import pandas as pd
 import torch
 from torch.utils.data import Dataset
+from tqdm import tqdm
 
 
 class MaskedCellDataset(Dataset):
@@ -31,21 +32,25 @@ class MaskedCellDataset(Dataset):
         # These arrays are ordered according to marker_ids.npy saved during scaler fitting.
         self.min_vals = np.load(os.path.join(scaler_dir, "min_per_marker.npy"))
         self.max_vals = np.load(os.path.join(scaler_dir, "max_per_marker.npy"))
+
         self.bin_edges = np.load(os.path.join(scaler_dir, "bin_edges.npy"))
-        # Load the global marker ID order to build a mapping from marker_id → index
         marker_ids_path = os.path.join(scaler_dir, "marker_ids.npy")
+
         if os.path.isfile(marker_ids_path):
             self.marker_ids_sorted = np.load(marker_ids_path)
         else:
-            # Fallback: assume IDs are contiguous 0..n_markers-1
             self.marker_ids_sorted = np.arange(len(self.min_vals), dtype=np.int64)
-        # Build a dictionary mapping each marker_id (from vocab) to the index in
-        # scaler arrays.  This allows per-marker scaling and binning for
-        # variable-length panels.
+
         self.id2idx = {int(mid): idx for idx, mid in enumerate(self.marker_ids_sorted)}
-        # Number of unique markers corresponds to the length of the scaler arrays.
+
         self.n_markers = len(self.marker_ids_sorted)
-        # Number of bins inferred from bin_edges shape
+
+        # new bin definition
+        # ``bin_edges`` is an array of shape (n_markers, n_bins + 1).  The
+        # second dimension encodes the bin boundaries.  Compute
+        # ``n_bins`` from this shape rather than from the number of
+        # rows, which caused an incorrect value when the number of
+        # markers differed from the number of bins.
         self.n_bins = self.bin_edges.shape[1] - 1
 
         # -----------------------------
@@ -54,7 +59,7 @@ class MaskedCellDataset(Dataset):
         self.cells = []
         rng = np.random.RandomState(seed)
 
-        for pf in parquet_files:
+        for pf in tqdm(parquet_files, desc="Loading parquet files"):
             # Read only the marker and expression columns from each parquet
             # file.  These columns contain a list of marker IDs and
             # corresponding expression values per cell.  For variable
@@ -72,69 +77,142 @@ class MaskedCellDataset(Dataset):
                 df = df.sample(n=n_sample, random_state=seed)
 
             # Convert each row to a dict with marker IDs and expression values
-            for _, row in df.iterrows():
-                cell = {
-                    "marker_ids": row["marker"],
-                    "expr_values": row["expressions"],
-                }
-                self.cells.append(cell)
+            markers = df["marker"].tolist()
+            expressions = df["expressions"].tolist()
+
+            self.cells.extend([
+                {"marker_ids": m, "expr_values": e}
+                for m, e in zip(markers, expressions)
+            ])
 
         print(f"[INFO] Loaded {len(self.cells)} cells")
 
     def __len__(self):
         return len(self.cells)
 
+    # def _bin_expression(self, marker_ids, expr_values):
+    #     """
+    #     Bin expression values for a single cell.  This implementation
+    #     first performs min‑max scaling on each expression value using
+    #     per‑marker min and max arrays, then uses precomputed bin edges
+    #     (in the scaled [0,1] domain) to assign a bin index.  Unknown
+    #     marker IDs should have been filtered out prior to calling this
+    #     function, but a defensive check remains.
+
+    #     Parameters
+    #     ----------
+    #     marker_ids : list or array of int
+    #         Global marker IDs for this cell.
+    #     expr_values : list or array of float
+    #         Expression values corresponding to the marker IDs.
+
+    #     Returns
+    #     -------
+    #     bins : np.ndarray
+    #         Array of integer bin indices corresponding to each marker.
+    #     """
+    #     bins = np.zeros(len(marker_ids), dtype=np.int64)
+
+    #     for i, (mid, val) in enumerate(zip(marker_ids, expr_values)):
+    #         m_idx = self.id2idx.get(int(mid))
+
+    #         # Skip unknown markers (should already be filtered)
+    #         if m_idx is None:
+    #             continue
+
+    #         mn = self.min_vals[m_idx]
+    #         mx = self.max_vals[m_idx]
+
+    #         # Min‑Max scaling to [0,1]
+    #         scaled = (float(val) - mn) / (mx - mn)
+
+    #         # Clip to [0,1] to avoid out‑of‑range values
+    #         scaled = max(0.0, min(1.0, scaled))
+
+    #         # Retrieve the bin edges for this marker (already scaled)
+    #         edges = self.bin_edges[m_idx]
+
+    #         # Use numpy.digitize to find the bin index.  digitize
+    #         # returns the index in [1, n_bins+1], so subtract 1.
+    #         b = np.digitize(scaled, edges) - 1
+
+    #         # Clip bin index to valid range [0, n_bins‑1]
+    #         if b < 0:
+    #             b = 0
+    #         elif b >= self.n_bins:
+    #             b = self.n_bins - 1
+
+    #         bins[i] = b
+
+    #     return bins
     def _bin_expression(self, marker_ids, expr_values):
-        """
-        Compute binned expression per marker.
 
-        Given lists of marker IDs and their expression values (of equal
-        length), return an array of binned indices, where each bin
-        corresponds to the position of the expression value within
-        the pre-computed bin edges for that marker.
-
-        Parameters
-        ----------
-        marker_ids : array-like of int
-            List of marker IDs for a single cell.
-        expr_values : array-like of float
-            Expression values corresponding to the marker IDs.
-
-        Returns
-        -------
-        bins : np.ndarray
-            Array of integer bin indices with the same length as
-            marker_ids.
-        """
         bins = np.zeros(len(marker_ids), dtype=np.int64)
-        for idx, (mid, val) in enumerate(zip(marker_ids, expr_values)):
-            # Lookup the marker index in the scaler arrays
+
+        for i, (mid, val) in enumerate(zip(marker_ids, expr_values)):
+
             m_idx = self.id2idx.get(int(mid))
             if m_idx is None:
-                # Unknown marker: assign to zero bin as a fallback
-                bins[idx] = 0
                 continue
-            # Digitize the expression value using the marker-specific bin edges
-            edge = self.bin_edges[m_idx]
-            bin_id = np.digitize(val, edge) - 1
-            # Clip to valid range [0, n_bins-1]
-            if bin_id < 0:
-                bin_id = 0
-            elif bin_id >= self.n_bins:
-                bin_id = self.n_bins - 1
-            bins[idx] = bin_id
+
+            mn = self.min_vals[m_idx]
+            mx = self.max_vals[m_idx]
+
+            # -----------------------------
+            # Robust scaling + stability
+            # -----------------------------
+            scaled = (float(val) - mn) / (mx - mn + 1e-8)
+
+            # -----------------------------
+            # CRITICAL: clipping (handles outliers)
+            # -----------------------------
+            scaled = np.clip(scaled, 0.0, 1.0)
+
+            edges = self.bin_edges[m_idx]
+
+            # -----------------------------
+            # Stable binning
+            # -----------------------------
+            b = np.searchsorted(edges, scaled, side="right") - 1
+            b = np.clip(b, 0, self.n_bins - 1)
+
+            bins[i] = b
+
         return bins
 
     def __getitem__(self, idx):
         cell = self.cells[idx]
 
         # Extract marker IDs and expression values for this cell
-        marker_ids = np.array(cell["marker_ids"], dtype=np.int64)
-        expr = np.array(cell["expr_values"], dtype=np.float32)
+        marker_ids_arr = np.array(cell["marker_ids"], dtype=np.int64)
+        expr_arr = np.array(cell["expr_values"], dtype=np.float32)
+
+        # ------------------------------------------------------------
+        # Filter out unknown markers
+        # ------------------------------------------------------------
+        # Build a boolean mask indicating which marker IDs are present
+        # in ``id2idx``.  Unknown markers are completely removed from
+        # the sequence rather than being mapped to a default index.  This
+        # avoids corrupting tokenization when an unknown marker shares
+        # the same index as a valid marker (e.g. marker ID 0).
+        known_mask = np.array([int(mid) in self.id2idx for mid in marker_ids_arr], dtype=bool)
+
+        # If no known markers remain, return an empty tensor for this cell.
+        if not np.any(known_mask):
+            return {
+                "marker_ids": torch.tensor([], dtype=torch.long),
+                "input_bins": torch.tensor([], dtype=torch.long),
+                "target_bins": torch.tensor([], dtype=torch.long),
+                "attn_mask": torch.tensor([], dtype=torch.long),
+                "loss_mask": torch.tensor([], dtype=torch.bool),
+            }
+
+        marker_ids = marker_ids_arr[known_mask]
+        expr = expr_arr[known_mask]
 
         # Convert marker IDs to contiguous marker indices used by the
         # model and scaler arrays
-        marker_idx = np.array([self.id2idx.get(int(mid), 0) for mid in marker_ids], dtype=np.int64)
+        marker_idx = np.array([self.id2idx[int(mid)] for mid in marker_ids], dtype=np.int64)
 
         # -----------------------------
         # Bin expression per marker
@@ -143,9 +221,13 @@ class MaskedCellDataset(Dataset):
         input_bins = target_bins.copy()
 
         # ---------------------------------------------
-        # Mask non-zero expression positions (paper-faithful)
+        # Mask non‑zero expression positions.  Only markers with
+        # expression values strictly greater than zero are eligible to be
+        # masked.  This prevents zero entries (e.g. dropped markers or
+        # missing values) from being masked, which would provide no
+        # training signal.
         # ---------------------------------------------
-        non_zero = np.where(expr > 0)[0]
+        non_zero = np.where(expr > 0.0)[0]
 
         if len(non_zero) == 0:
             mask_idx = np.array([], dtype=np.int64)
@@ -157,14 +239,14 @@ class MaskedCellDataset(Dataset):
         input_bins[mask_idx] = self.mask_value
 
         # -----------------------------
-        # Build masks for variable-length panels
+        # Build masks for variable‑length panels
         # -----------------------------
         # Attention mask: 1 for valid positions, 0 for padding (no padding here)
         attn_mask = np.ones(len(marker_idx), dtype=np.int64)
         # Loss mask: True for masked positions to compute loss
         loss_mask = np.zeros(len(marker_idx), dtype=bool)
         loss_mask[mask_idx] = True
-
+        
         return {
             "marker_ids": torch.tensor(marker_idx),
             "input_bins": torch.tensor(input_bins),

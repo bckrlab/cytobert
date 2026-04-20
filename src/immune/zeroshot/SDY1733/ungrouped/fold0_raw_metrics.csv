@@ -1,6 +1,0 @@
-metric,value
-accuracy,0.8513513513513513
-roc_auc_BCLC-A,0.9375
-roc_auc_BCLC-C HCCtr,1.0
-roc_auc_BCLC-C HCCun,1.0
-roc_auc_HH,0.9404761904761905

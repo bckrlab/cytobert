@@ -356,7 +356,7 @@ class SampleDatasetH5AD(Dataset):
             scaler_path = os.path.join(pretrain_run_dir, "scaler", "bin_edges.npy")
             if not os.path.isfile(scaler_path):
                 raise FileNotFoundError(
-                    f"Could not find bin_edges.npy in {pretrain_run_dir}/scaler."
+                    f"Could not find bin_edges.npy in {pretrain_run_dir}/scaler"
                 )
             bin_edges_pretrain = np.load(scaler_path)
             # n_bins is number of columns minus one

@@ -1,6 +1,7 @@
 import torch
 import torch.nn as nn
-
+import torch.nn.functional as F
+import math
 
 class ImmuneFM(nn.Module):
     """
@@ -28,6 +29,9 @@ class ImmuneFM(nn.Module):
         # -----------------------------
         self.marker_emb = nn.Embedding(n_markers, d_model)
         self.expr_emb = nn.Embedding(n_bins + 1, d_model)  # +1 for MASK bin
+
+        self.cls_token = nn.Parameter(torch.zeros(1, 1, d_model))
+        nn.init.normal_(self.cls_token, std=0.02)
 
         # -----------------------------
         # Transformer encoder
@@ -79,11 +83,22 @@ class ImmuneFM(nn.Module):
 
         x = marker_embed + expr_embed                   # (B, M, D)
 
+        B = x.shape[0]
+
+        cls_tokens = self.cls_token.expand(B, -1, -1)
+
+        x = torch.cat([cls_tokens, x], dim=1)
+
+        cls_mask = torch.ones((B,1), dtype=attn_mask.dtype, device=attn_mask.device)
+        attn_mask = torch.cat([cls_mask, attn_mask], dim=1)
         # -----------------------------
         # Transformer
         # -----------------------------
         key_padding_mask = attn_mask == 0               # True = ignore
         x = self.encoder(x, src_key_padding_mask=key_padding_mask)
+
+        # print("final embedding shape:", x.shape)
+        # print("paddding mask shape:", key_padding_mask.shape)
 
         if return_hidden:
             return x
@@ -91,5 +106,6 @@ class ImmuneFM(nn.Module):
         # Prediction
         # -----------------------------
         logits = self.head(x)                           # (B, M, n_bins)
+        logits = logits[:, 1:, :]                     # remove CLS token
 
         return logits
