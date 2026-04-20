@@ -24,6 +24,9 @@ __pycache__/*
 *.onnx
 *.pkl
 *.png
+*.csv
+*.txt
+
 
 # --------------------
 # Model checkpoints
