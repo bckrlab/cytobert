@@ -1,0 +1,7 @@
+{
+  "sample_ratio": 1,
+  "arcsinh": true,
+  "cofactor": 5,
+  "min_overlap": 5,
+  "balancing": false
+}

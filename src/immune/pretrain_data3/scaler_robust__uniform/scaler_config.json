@@ -1,0 +1,7 @@
+{
+  "scaling_mode": "robust",
+  "binning_style": "uniform",
+  "n_bins": 10,
+  "low_percentile": 1.0,
+  "high_percentile": 99.0
+}

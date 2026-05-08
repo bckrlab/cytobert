@@ -1,5 +1,0 @@
-metric,value
-accuracy,0.9361702127659575
-roc_auc_Non-responder,0.9963636363636363
-roc_auc_Responder,0.9944444444444444
-roc_auc_control,1.0

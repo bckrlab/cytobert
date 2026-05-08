@@ -1,8 +1,0 @@
-Cell Type Lineage,Cell Types
-B_cells,"Mature_B_cells, Plasma_B_cells, Pre_B_cells, Pro_B_cells"
-Dendritic_cells,pDCs
-HSPC_Progenitors,"CD34+CD38+CD123+_HSPCs, CD34+CD38+CD123-_HSPCs, CD34+CD38lo_HSCs"
-Myeloid,Monocytes
-NK_cells,"CD16+_NK_cells, CD16-_NK_cells"
-T_cells,"CD4_T_cells, CD8_T_cells"
-Unassigned,

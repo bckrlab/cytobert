@@ -1,75 +1,114 @@
 import torch
 import torch.nn as nn
-from models.immunefm import ImmuneFM
+# Import ImmuneFM from local module instead of models.immunefm to avoid import errors
+try:
+    from immunefm import ImmuneFM
+except ImportError:
+    # Fallback to models.immunefm for backward compatibility
+    from models.immunefm import ImmuneFM
+
+
+import math
+import torch.nn.functional as F
 
 
 class ImmuneFMSampleClassifier(nn.Module):
-    def __init__(self, backbone: ImmuneFM, n_classes: int):
+    def __init__(
+        self,
+        backbone: ImmuneFM,
+        n_classes: int,
+        pooling: str = "mean",
+        dropout: float = 0.0,
+        lora_rank: int = 0,
+        lora_alpha: float = 1.0,
+    ):
         super().__init__()
         self.backbone = backbone
+        self.pooling = pooling.lower()
+        self.dropout = nn.Dropout(dropout)
+
+        hidden_dim = self.backbone.marker_emb.embedding_dim  # ✅ infer
+
+        if self.pooling == "attention":
+            self.attn_fc = nn.Linear(hidden_dim, 1)
+        else:
+            self.attn_fc = None
+
         self.head = nn.Sequential(
-            nn.Linear(128, 128),
-            nn.ReLU(),
-            nn.Linear(128, n_classes),
-        )
-
-    # def forward(self, marker_ids, bins):
-    #     B = bins.shape[0]
-    #     marker_ids = marker_ids.unsqueeze(0).repeat(B, 1)
-    #     attn_mask = torch.ones_like(marker_ids)
-
-    #     hidden = self.backbone(
-    #         marker_ids, bins, attn_mask, return_hidden=True
-    #     )                       # (B, 46, 128)
-
-    #     cell_emb = hidden.mean(dim=1)   # (B, 128)
-    #     sample_emb = cell_emb.mean(dim=0, keepdim=True)  # (1, 128)
-
-    #     logits = self.head(sample_emb)
-    #     return logits
+        nn.Linear(hidden_dim, 128),
+        nn.ReLU(),
+        nn.Linear(128, n_classes),
+)
     
-    def forward(self, marker_ids, bins, attn_mask):
-        """
-        Forward pass for sample‑wise classification with variable‑length panels.
-
-        Parameters
-        ----------
-        marker_ids : torch.Tensor
-            Tensor of shape (B, K, M) containing per‑cell marker indices.
-        bins : torch.Tensor
-            Tensor of shape (B, K, M) containing per‑cell binned expressions.
-        attn_mask : torch.Tensor
-            Tensor of shape (B, K, M) indicating valid marker positions (1) vs
-            padding (0).
-
-        Returns
-        -------
-        logits : torch.Tensor
-            Tensor of shape (B, n_classes) with unnormalized class scores.
-        """
+    def forward(self, marker_ids: torch.Tensor, bins: torch.Tensor, attn_mask: torch.Tensor) -> torch.Tensor:
         B, K, M = bins.shape
+        hidden_dim = self.backbone.marker_emb.embedding_dim
 
-        # Flatten cells across the batch for processing through the backbone
+        # -------------------------------------------------
+        # Flatten cells so backbone processes each cell
+        # -------------------------------------------------
         marker_ids_flat = marker_ids.reshape(B * K, M)
         bins_flat = bins.reshape(B * K, M)
         attn_mask_flat = attn_mask.reshape(B * K, M)
 
-        # Obtain hidden representations for each cell (variable‑length panels)
+        # -------------------------------------------------
+        # Backbone forward pass
+        # -------------------------------------------------
         hidden = self.backbone(
-            marker_ids_flat, bins_flat, attn_mask_flat, return_hidden=True
-        )  # (B*K, M, D)
+            marker_ids_flat,
+            bins_flat,
+            attn_mask_flat,
+            return_hidden=True
+        )  # shape = (B*K, M+1, D) because CLS token exists
 
-        # Compute mean embedding per cell, ignoring padding positions via the attention mask
-        mask = attn_mask_flat.unsqueeze(-1).float()    # (B*K, M, 1)
-        hidden_sum = (hidden * mask).sum(dim=1)        # (B*K, D)
-        lengths = mask.sum(dim=1).clamp(min=1e-8)       # (B*K, 1)
-        cell_emb = hidden_sum / lengths                # (B*K, D)
-        cell_emb = cell_emb.view(B, K, -1)             # (B, K, D)
+        # =================================================
+        # OPTION 1 — CLS token as cell embedding
+        # =================================================
+        # This uses the CLS token produced by the transformer.
+        # Recommended when the backbone includes CLS.
+        #
+        # To use CLS embedding:
+        #   KEEP this block
+        #   COMMENT OUT the mean pooling block below
+        #
+        cell_emb = hidden[:, 0, :]  # CLS token
+        cell_emb = cell_emb.view(B, K, hidden_dim)
 
-        # Aggregate cells to obtain sample embedding
-        sample_emb = cell_emb.mean(dim=1)              # (B, D)
+        # =================================================
+        # OPTION 2 — Mean pooling over marker embeddings
+        # =================================================
+        # This replicates the OLD behaviour before CLS existed.
+        # It averages marker embeddings within each cell.
+        #
+        # To use this:
+        #   COMMENT OUT the CLS block above
+        #   UNCOMMENT the block below
+        #
+        # hidden_markers = hidden[:, 1:, :]  # remove CLS
+        # mask = attn_mask_flat.unsqueeze(-1).float()
+        # hidden_sum = (hidden_markers * mask).sum(dim=1)
+        # lengths = mask.sum(dim=1).clamp(min=1e-8)
+        # cell_emb = (hidden_sum / lengths).view(B, K, hidden_dim)
 
-        logits = self.head(sample_emb)                 # (B, n_classes)
-        return logits
+        # -------------------------------------------------
+        # Pool cell embeddings → sample embedding
+        # -------------------------------------------------
+        if self.pooling == "mean":
+            sample_emb = cell_emb.mean(dim=1)
 
+        elif self.pooling == "max":
+            sample_emb, _ = cell_emb.max(dim=1)
 
+        elif self.pooling == "attention":
+            attn_scores = self.attn_fc(cell_emb).squeeze(-1)   # (B, K)
+            attn_weights = torch.softmax(attn_scores, dim=1).unsqueeze(-1)
+            sample_emb = (cell_emb * attn_weights).sum(dim=1)
+
+        else:
+            raise ValueError(f"Unknown pooling strategy: {self.pooling}")
+        
+        sample_emb = F.normalize(sample_emb, p=2, dim=-1)
+        sample_emb = self.dropout(sample_emb)
+
+        logits = self.head(sample_emb)
+        return logits, sample_emb

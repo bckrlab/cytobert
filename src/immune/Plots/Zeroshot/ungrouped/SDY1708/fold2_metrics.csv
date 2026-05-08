@@ -1,6 +1,0 @@
-metric,value
-accuracy,0.40816326530612246
-roc_auc_Healthy controls,0.9176829268292683
-roc_auc_Mild COVID-19,0.7186379928315412
-roc_auc_Moderate COVID-19,0.7549019607843137
-roc_auc_Severe COVID-19,0.6341463414634146
