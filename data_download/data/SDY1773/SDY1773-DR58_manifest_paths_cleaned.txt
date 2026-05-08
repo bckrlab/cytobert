@@ -1,0 +1,8 @@
+SDY1773/ResultFiles/CyTOF_result/BRE01_pDC-Influenza24hr-BFA3hr_debc.813671.fcs
+SDY1773/ResultFiles/CyTOF_result/BRE01_pDC-CPG24hr-BFA3hr_debc.813669.fcs
+SDY1773/ResultFiles/CyTOF_result/BRE01_pDC-CpG3hr-BFA6hr_debc.813668.fcs
+SDY1773/ResultFiles/CyTOF_result/BRE01_pDC-MRC58hr-BFA3hr_debc.813672.fcs
+SDY1773/ResultFiles/CyTOF_result/BRE01_pDC-CMV-MRC524hr-BFA3hr_debc.813667.fcs
+SDY1773/ResultFiles/CyTOF_result/BRE01_pDC-CMVMRC58hr-BFA3hr_debc.813666.fcs
+SDY1773/ResultFiles/CyTOF_result/BRE01_pDC_debc.813665.fcs
+SDY1773/ResultFiles/CyTOF_result/BRE01_pDC-Influenza3hr-BFA6hr_debc.813670.fcs

@@ -1,0 +1,72 @@
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P1_M3326C.1147899.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P2_M3160C.1147860.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P2_M3296C.1147862.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P2_M3326B.1147875.fcs
+SDY2739/ResultFiles/CyTOF_result/G1_2_concatenated.txt_m039A.1147901.fcs
+SDY2739/ResultFiles/CyTOF_result/G1_2_concatenated.txt_m084A.1147904.fcs
+SDY2739/ResultFiles/CyTOF_result/G1_2_concatenated.txt_m096A.1147905.fcs
+SDY2739/ResultFiles/CyTOF_result/G2_2_concatenated.txt_m059A.1147866.fcs
+SDY2739/ResultFiles/CyTOF_result/G2_2_concatenated.txt_m061B.1147855.fcs
+SDY2739/ResultFiles/CyTOF_result/G2_2_concatenated.txt_m096B.1147857.fcs
+SDY2739/ResultFiles/CyTOF_result/G2_2_concatenated.txt_m309B.1147858.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P2_M3326C.1147863.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P2_M3426B.1147876.fcs
+SDY2739/ResultFiles/CyTOF_result/G1_2_concatenated.txt_m039C.1147913.fcs
+SDY2739/ResultFiles/CyTOF_result/G1_2_concatenated.txt_m061A.1147903.fcs
+SDY2739/ResultFiles/CyTOF_result/G1_2_concatenated.txt_m309A.1147906.fcs
+SDY2739/ResultFiles/CyTOF_result/G2_2_concatenated.txt_m061C.1147879.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P1_M3113A.1147919.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P1_M3113C.1147895.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P1_M3426B.1147912.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P2_M3113C.1147859.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P2_M3160A.1147884.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P2_M3160B.1147872.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P2_M3326A.1147887.fcs
+SDY2739/ResultFiles/CyTOF_result/G1_2_concatenated.txt_m039B.1147889.fcs
+SDY2739/ResultFiles/CyTOF_result/G1_2_concatenated.txt_m059A.1147902.fcs
+SDY2739/ResultFiles/CyTOF_result/G1_2_concatenated.txt_m059C.1147914.fcs
+SDY2739/ResultFiles/CyTOF_result/G1_2_concatenated.txt_m309C.1147918.fcs
+SDY2739/ResultFiles/CyTOF_result/G2_2_concatenated.txt_m039A.1147865.fcs
+SDY2739/ResultFiles/CyTOF_result/G2_2_concatenated.txt_m059B.1147854.fcs
+SDY2739/ResultFiles/CyTOF_result/G2_2_concatenated.txt_m059C.1147878.fcs
+SDY2739/ResultFiles/CyTOF_result/G2_2_concatenated.txt_m061A.1147867.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P1_M3296A.1147922.fcs
+SDY2739/ResultFiles/CyTOF_result/G1_2_concatenated.txt_m059B.1147890.fcs
+SDY2739/ResultFiles/CyTOF_result/G1_2_concatenated.txt_m061B.1147891.fcs
+SDY2739/ResultFiles/CyTOF_result/G2_2_concatenated.txt_m096A.1147869.fcs
+SDY2739/ResultFiles/CyTOF_result/G2_2_concatenated.txt_m309A.1147870.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P1_M3326A.1147923.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P2_M3237C.1147861.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P2_M3426A.1147888.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P2_M3426C.1147864.fcs
+SDY2739/ResultFiles/CyTOF_result/G1_2_concatenated.txt_m309B.1147894.fcs
+SDY2739/ResultFiles/CyTOF_result/G2_2_concatenated.txt_m096C.1147881.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P1_M3160A.1147920.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P1_M3296B.1147910.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P2_M3113B.1147871.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P2_M3237B.1147873.fcs
+SDY2739/ResultFiles/CyTOF_result/G1_2_concatenated.txt_m061C.1147915.fcs
+SDY2739/ResultFiles/CyTOF_result/G1_2_concatenated.txt_m084C.1147916.fcs
+SDY2739/ResultFiles/CyTOF_result/G2_2_concatenated.txt_m084B.1147856.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P1_M3113B.1147907.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P1_M3326B.1147911.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P1_M3426A.1147924.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P1_M3426C.1147900.fcs
+SDY2739/ResultFiles/CyTOF_result/G1_2_concatenated.txt_m084B.1147892.fcs
+SDY2739/ResultFiles/CyTOF_result/G1_2_concatenated.txt_m096B.1147893.fcs
+SDY2739/ResultFiles/CyTOF_result/G2_2_concatenated.txt_m309C.1147882.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P1_M3160C.1147896.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P1_M3237B.1147909.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P1_M3237C.1147897.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P1_M3296C.1147898.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P2_M3113A.1147883.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P2_M3237A.1147885.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P2_M3296A.1147886.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P2_M3296B.1147874.fcs
+SDY2739/ResultFiles/CyTOF_result/G1_2_concatenated.txt_m096C.1147917.fcs
+SDY2739/ResultFiles/CyTOF_result/G2_2_concatenated.txt_m039B.1147853.fcs
+SDY2739/ResultFiles/CyTOF_result/G2_2_concatenated.txt_m039C.1147877.fcs
+SDY2739/ResultFiles/CyTOF_result/G2_2_concatenated.txt_m084A.1147868.fcs
+SDY2739/ResultFiles/CyTOF_result/G2_2_concatenated.txt_m084C.1147880.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P1_M3160B.1147908.fcs
+SDY2739/ResultFiles/CyTOF_result/export_Malaria General P1_M3237A.1147921.fcs
