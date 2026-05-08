@@ -1,0 +1,259 @@
+SDY997/ResultFiles/CyTOF_result/B cell_200-0610.627327.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_B cell_10054671.627367.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_B cell_10054967.627368.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-0872.627419.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-0874.627420.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-5629.627430.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_Myeloid_10053519.627441.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_Myeloid_10054967.627445.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_Myeloid_10055211.627446.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-0104.627451.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-0114.627457.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-0126.627459.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-0139.627460.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-0458.627463.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-0841.627464.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_T cell_10055211.627538.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_T cell_10058523.627542.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-0458.627555.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-0841.627556.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0127.661460.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0104_live_cells.661509.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0127_live_cells.661515.fcs
+SDY997/ResultFiles/CyTOF_result/TL_Ctrl_10053784.661869.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0127.661885.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0872.661892.fcs
+SDY997/ResultFiles/CyTOF_result/TL_Ctrl_10053868_live_cells.661920.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0062_live_cells.661928.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0127_live_cells.661935.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0872_live_cells.661942.fcs
+SDY997/ResultFiles/CyTOF_result/B cell_200-0608.627325.fcs
+SDY997/ResultFiles/CyTOF_result/B cell_200-0613.627330.fcs
+SDY997/ResultFiles/CyTOF_result/B cell_200-0614.627331.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_B cell_10053784.627365.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_B cell_10055211.627369.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-0364.627415.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-0875.627421.fcs
+SDY997/ResultFiles/CyTOF_result/Myeloid_200-0612.627437.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_Myeloid_10053014.627440.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_Myeloid_10056154.627448.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-0111.627455.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-0446.627462.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-0874.627466.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-0875.627467.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-1217.627470.fcs
+SDY997/ResultFiles/CyTOF_result/T cell_200-0610.627527.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-0104.627543.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-0446.627554.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-0874.627558.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-5634.627569.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_Ctrl_10053519.661443.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0105.661455.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0124.661459.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-1214.661472.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_Ctrl_10055211_live_cells.661503.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0114_live_cells.661512.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0362_live_cells.661517.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0874_live_cells.661524.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0961_live_cells.661526.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0062.661878.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0875.661895.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0104_live_cells.661929.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0873_live_cells.661943.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0874_live_cells.661944.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0875_live_cells.661945.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0961_live_cells.661946.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_B cell_10053868.627366.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-0107.627407.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-0111.627409.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-0124.627412.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-1216.627423.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-5626.627428.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_Myeloid_10057462.627449.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_T cell_10057462.627541.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-0124.627550.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-1217.627562.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-5568.627563.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-5626.627566.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_Ctrl_10054967.661447.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0104.661454.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0115.661458.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0874.661469.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0875.661470.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_Ctrl_10053519_live_cells.661498.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0061_live_cells.661507.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0105_live_cells.661510.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0841_live_cells.661520.fcs
+SDY997/ResultFiles/CyTOF_result/TL_Ctrl_10053014.661867.fcs
+SDY997/ResultFiles/CyTOF_result/TL_Ctrl_10054967.661872.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0114.661882.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0364.661888.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0873.661893.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0874.661894.fcs
+SDY997/ResultFiles/CyTOF_result/TL_Ctrl_10053014_live_cells.661917.fcs
+SDY997/ResultFiles/CyTOF_result/TL_Ctrl_10055211_live_cells.661923.fcs
+SDY997/ResultFiles/CyTOF_result/TL_Ctrl_10056154_live_cells.661924.fcs
+SDY997/ResultFiles/CyTOF_result/B cell_200-0609.627326.fcs
+SDY997/ResultFiles/CyTOF_result/B cell_200-0611.627328.fcs
+SDY997/ResultFiles/CyTOF_result/B cell_200-0612.627329.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_B cell_10055776.627370.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_B cell_10058523.627373.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-0126.627413.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-0458.627417.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-0841.627418.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-5568.627425.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-5601.627426.fcs
+SDY997/ResultFiles/CyTOF_result/Myeloid_200-0614.627439.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-0364.627461.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-1216.627469.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-5627.627475.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-5634.627477.fcs
+SDY997/ResultFiles/CyTOF_result/T cell_200-0611.627528.fcs
+SDY997/ResultFiles/CyTOF_result/T cell_200-0613.627530.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_T cell_10054671.627536.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_T cell_10056154.627540.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-0109.627546.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-0111.627547.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-0139.627552.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-0872.627557.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-5601.627564.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0114.661457.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0364.661463.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0871.661466.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0961.661471.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_Ctrl_10053868_live_cells.661500.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0111_live_cells.661511.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0361_live_cells.661516.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0364_live_cells.661518.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0104.661879.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0115.661883.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0124.661884.fcs
+SDY997/ResultFiles/CyTOF_result/TL_Ctrl_10054967_live_cells.661922.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0105_live_cells.661930.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0114_live_cells.661932.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0362_live_cells.661937.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-1214_live_cells.661947.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-0104.627405.fcs
+SDY997/ResultFiles/CyTOF_result/Myeloid_200-0611.627436.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_Myeloid_10053784.627442.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_Myeloid_10053868.627443.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-0107.627453.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-0124.627458.fcs
+SDY997/ResultFiles/CyTOF_result/T cell_200-0609.627526.fcs
+SDY997/ResultFiles/CyTOF_result/T cell_200-0614.627531.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_T cell_10053014.627532.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_T cell_10053519.627533.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-1216.627561.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-5623.627565.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_Ctrl_10053784.661444.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_Ctrl_10055211.661448.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_Ctrl_10056154.661449.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_Ctrl_10058523.661451.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0361.661461.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0458.661464.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0841.661465.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0873.661468.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_Ctrl_10054671_live_cells.661501.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_Ctrl_10057462_live_cells.661505.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0873_live_cells.661523.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0875_live_cells.661525.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-1214_live_cells.661527.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0105.661880.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0111.661881.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0361.661886.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0961.661896.fcs
+SDY997/ResultFiles/CyTOF_result/TL_Ctrl_10053519_live_cells.661918.fcs
+SDY997/ResultFiles/CyTOF_result/TL_Ctrl_10053784_live_cells.661919.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0115_live_cells.661933.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0361_live_cells.661936.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0458_live_cells.661939.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_B cell_10053519.627364.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-0114.627411.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-0446.627416.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-1214.627422.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-5623.627427.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-5627.627429.fcs
+SDY997/ResultFiles/CyTOF_result/Myeloid_200-0610.627435.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_Myeloid_10054671.627444.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_Myeloid_10055776.627447.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_Myeloid_10058523.627450.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-0113.627456.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-5601.627472.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-5623.627473.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-5629.627476.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_T cell_10054967.627537.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-0105.627544.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-0107.627545.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-0126.627551.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-0364.627553.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_Ctrl_10057462.661450.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_Ctrl_10056154_live_cells.661504.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0115_live_cells.661513.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0871_live_cells.661521.fcs
+SDY997/ResultFiles/CyTOF_result/TL_Ctrl_10054671.661871.fcs
+SDY997/ResultFiles/CyTOF_result/TL_Ctrl_10058523.661876.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0871.661891.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-1214.661897.fcs
+SDY997/ResultFiles/CyTOF_result/TL_Ctrl_10057462_live_cells.661925.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0061_live_cells.661927.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0841_live_cells.661940.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0871_live_cells.661941.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_B cell_10053014.627363.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_B cell_10057462.627372.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-0109.627408.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-1217.627424.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-0105.627452.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-1214.627468.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-5626.627474.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_T cell_10053784.627534.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-0113.627548.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-0114.627549.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-0875.627559.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0061.661452.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0362.661462.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_Ctrl_10053014_live_cells.661497.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_Ctrl_10058523_live_cells.661506.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0124_live_cells.661514.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0458_live_cells.661519.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0872_live_cells.661522.fcs
+SDY997/ResultFiles/CyTOF_result/TL_Ctrl_10053519.661868.fcs
+SDY997/ResultFiles/CyTOF_result/TL_Ctrl_10053868.661870.fcs
+SDY997/ResultFiles/CyTOF_result/TL_Ctrl_10055211.661873.fcs
+SDY997/ResultFiles/CyTOF_result/TL_Ctrl_10057462.661875.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0061.661877.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0458.661889.fcs
+SDY997/ResultFiles/CyTOF_result/TL_Ctrl_10058523_live_cells.661926.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0111_live_cells.661931.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0124_live_cells.661934.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_B cell_10056154.627371.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-0105.627406.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-0113.627410.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-0139.627414.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_B cell_200-5634.627431.fcs
+SDY997/ResultFiles/CyTOF_result/Myeloid_200-0608.627433.fcs
+SDY997/ResultFiles/CyTOF_result/Myeloid_200-0609.627434.fcs
+SDY997/ResultFiles/CyTOF_result/Myeloid_200-0613.627438.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-0109.627454.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-0872.627465.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_Myeloid_200-5568.627471.fcs
+SDY997/ResultFiles/CyTOF_result/T cell_200-0608.627525.fcs
+SDY997/ResultFiles/CyTOF_result/T cell_200-0612.627529.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_T cell_10053868.627535.fcs
+SDY997/ResultFiles/CyTOF_result/Ctrl_T cell_10055776.627539.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-1214.627560.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-5627.627567.fcs
+SDY997/ResultFiles/CyTOF_result/SLE_T cell_200-5629.627568.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_Ctrl_10053014.661442.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_Ctrl_10053868.661445.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_Ctrl_10054671.661446.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0062.661453.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0111.661456.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0872.661467.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_Ctrl_10053784_live_cells.661499.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_Ctrl_10054967_live_cells.661502.fcs
+SDY997/ResultFiles/CyTOF_result/PMN_SLE_200-0062_live_cells.661508.fcs
+SDY997/ResultFiles/CyTOF_result/TL_Ctrl_10056154.661874.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0362.661887.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0841.661890.fcs
+SDY997/ResultFiles/CyTOF_result/TL_Ctrl_10054671_live_cells.661921.fcs
+SDY997/ResultFiles/CyTOF_result/TL_SLE_200-0364_live_cells.661938.fcs
