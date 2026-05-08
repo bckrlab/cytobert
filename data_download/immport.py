@@ -74,8 +74,8 @@ if __name__ == "__main__":
     username = "haseeb"
     password = "Karachi@1999"
 
-    manifest_file = "/workspaces/2025_syed_qadri/data_download/data/SDY2497/SDY2497-DR58_manifest_paths_cleaned.txt"  # your .txt file path
-    out_dir = "/mnt/scratch/gn2301/Immport/SDY2497"  # your output directory
+    manifest_file = "/workspaces/2025_syed_qadri/data_download/data/SDY1733/SDY1733-DR58_manifest_paths_cleaned.txt"  # your .txt file path
+    out_dir = "/mnt/scratch/gn2301/FlowRepo/anndata4/SDY1733_testing"  # your output directory
     os.makedirs(out_dir, exist_ok=True)
 
     with open(manifest_file, "r") as f:

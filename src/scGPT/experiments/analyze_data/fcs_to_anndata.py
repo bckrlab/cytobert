@@ -40,8 +40,8 @@ class BatchFCSConverter:
                 logging.error(f"Failed to convert '{file_name}': {e}")
 
 if __name__ == "__main__":
-    input_directory = "/mnt/scratch/gn2301/cyto_fm/cytof/prince/fcs"
-    output_directory = "/mnt/scratch/gn2301/FlowRepo/anndata/PRINCE"
+    input_directory = "/mnt/scratch/gn2301/Immport/SDY1733"
+    output_directory = "/mnt/scratch/gn2301/FlowRepo/anndata/SDY1733_check"
     
     converter = BatchFCSConverter(input_directory, output_directory)
     converter.convert_all()

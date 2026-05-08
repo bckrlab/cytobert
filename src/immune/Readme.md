@@ -63,7 +63,7 @@ tabpfn
 tabpfn_immunefm
 ```
 
-Important configuration variables inside `main.sh`:
+Important configuration variables inside `run_finetune.sh`:
 
 ```bash
 datasets
