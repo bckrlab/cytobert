@@ -1,19 +1,18 @@
 # CyTOF Dataset Download and Preprocessing Guide
 
-This guide describes the complete pipeline for downloading and preprocessing CyTOF datasets used in this project.
+This guide describes the complete pipeline for downloading and standardizing CyTOF datasets used in this project.
 
 ---
 
 # Step 1: Install the modified `readfcs` package
 
-The pipeline uses a modified version of the `readfcs` package.
+Activate the environment `immfm` (already created during container building).
 
-Install it using:
+The pipeline uses a modified version of the `readfcs` package. The package should already be installed after building the container. To ensure you can install again using:
 
 ```bash
 pip install -e /workspaces/2025_syed_qadri/readfcs
 ```
-The package should already be installed after building the container.
 
 ---
 
@@ -25,9 +24,9 @@ https://www.immport.org
 
 ---
 
-# Step 3: Install ImmPort download tool
+# Step 3: Install immPort-data-download-tool
 
-Install the ImmPort data download tool from:
+The immport-data-download-tool is already downloaded in the `/data_download/immport-data-download-tool/`.  You can also download the tool from ImmPort:
 
 https://docs.immport.org/filedownload/tool/ 
 
@@ -35,9 +34,9 @@ The script expects the directory structure of the original tool to remain unchan
 
 ---
 
-# Step 4: Prepare manifest files
+# Step 4: Manifest files with data paths
 
-Create a directory containing dataset-specific manifest files with the following structure:
+Directory containing dataset-specific manifest files is already provided with the following structure:
 
 ```text
 data_paths/
@@ -54,27 +53,22 @@ Each `.txt` file should contain ImmPort file paths for one dataset.
 
 ---
 
-# Step 5: Run `cytof_download.py`
+# Step 5: Run `cytof_anndata.py`
 
 The script downloads:
-- preprocessed fine-tuning datasets from Google Drive
-- remaining datasets directly from ImmPort
+- datasets directly from ImmPort in `.h5ad` AnnData format.
 - username and password same for loggin in immport shared data portal
-
-All datasets are saved in `.h5ad` AnnData format.
 
 ---
 
 ## Example command
 
 ```bash
-python cytof_download.py \
+python cytof_anndata.py \
   --base_manifest_dir /workspaces/2025_syed_qadri/data_download/data_paths \
-  --output_base_dir /mnt/scratch/username/datasets/anndata \
-  --temp_fcs_dir /mnt/scratch/username/tmp_fcs \
-  --zip_path /mnt/scratch/username/finetune_datasets.zip \
-  --extract_dir /mnt/scratch/username/finetune_datasets \
-  --immport_download_tool_dir /path/to/immport-data-download-tool \
+  --output_base_dir /mnt/scratch/username/cytof_datasets/ \
+  --temp_fcs_dir /mnt/scratch/username/cytof_datasets/tmp_fcs \
+  --immport_download_tool_dir /workspaces/2025_syed_qadri/data_download/immport-data-download-tool \
   --immport_username YOUR_USERNAME \
   --immport_password 'YOUR_PASSWORD' \
   --delete_fcs_after
@@ -82,18 +76,26 @@ python cytof_download.py \
 
 ---
 
+# Step 6: Standardize marker names
+
+After downloading all datasets, run all cells in notebook:
+
+```text
+standardize_markers.ipynb
+```
+
 # Output structure
 
 All datasets are saved in:
 
 ```text
-/mnt/scratch/username/datasets/anndata/
+output_bas_dir: /mnt/scratch/username/cytof_datasets/
 ```
 
 Each dataset is stored in its own subdirectory:
 
 ```text
-anndata/
+cytof_datasets/
 ├── SDY1479/
 ├── SDY1535/
 ├── SDY1708/
@@ -107,29 +109,25 @@ anndata/
 
 # Fine-tuning datasets
 
-The following fine-tuning datasets are already available as a preprocessed Google Drive archive and are automatically downloaded by the script.
+The fine-tuning datasets SDY1733, SDY2015, SDY997, SDY998, SDY1535, SDY1708 and SDY788 are also available with standardized markers. However, due to large size of files, only 10% cells are sampled from each file. Google Drive: https://drive.google.com/file/d/15cY30-tb0Z6VmFGWC3ufpNJewyirAuqv/view?usp=sharing 
 
-These datasets are copied directly into the output directory and are not reprocessed.
+Recommended: download full datasets from the cytof_anndata.py script and standardize via standardize_markers.ipynb
 
 ---
 
 # Cell subsampling
 
-For datasets downloaded from ImmPort, the script randomly samples a fixed percentage of cells from each `.fcs` file without replacement.
+For datasets downloaded from ImmPort, the script randomly samples a fixed percentage of cells (default 10%) from each `.fcs` file without replacement.
 
 The sampling ratio can be controlled using:
-
-```bash
---subsample_ratio
-```
 
 Example:
 
 ```bash
---subsample_ratio 0.1
+--subsample_ratio 0.2
 ```
 
-This keeps 10% of cells from every ImmPort dataset file.
+This keeps 20% of cells from every ImmPort dataset file.
 
 ---
 
@@ -143,14 +141,3 @@ Raw `.fcs` files are downloaded into:
 
 If `--delete_fcs_after` is specified, temporary `.fcs` files are automatically removed after successful conversion to `.h5ad`.
 
----
-
-# Step 6: Standardize marker names
-
-After downloading all datasets, run:
-
-```text
-standardize_markers.ipynb
-```
-
-Run all notebook cells sequentially.

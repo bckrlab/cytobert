@@ -5,13 +5,13 @@
 # ==============================
 
 # RUN_DIR is the directory to save pretraining outputs (e.g., checkpoints, logs, parquet files, visualizations and scaler values for binning).
-# Change it as needed. Make sure it exists before running the script and have vocab.json already inside it.    
+# Change it as needed. Make sure it exists before running the script and have the same vocab.json already inside it.    
 # MinMax scaler values are saved in the same directory under different sub-directories: (e.g., scaler_robust__uniform, scaler_robust__quantile)
-# Provide the same directory path to main.sh for the --pretrain_run_dir argument, so that main.sh can load the pretrained checkpoint and scaler values from this directory.
+# Provide the same directory path to run_finetune.sh for the --pretrain_run_dir argument, so that run_finetune.sh can load the pretrained checkpoint and scaler values from this directory.
 
-RUN_DIR="/workspaces/2025_syed_qadri/src/immune/pretrain_data"
-VOCAB_FILE="/workspaces/2025_syed_qadri/src/immune/pretrain_data/vocab.json"
-DATA_DIR="/mnt/scratch/gn2301/username/datasets/anndata"
+RUN_DIR="/workspaces/2025_syed_qadri/src/immune/save/pretrain_cytof_1"                # change folders as needed for different configurations, datasets...etc. 
+VOCAB_FILE="/workspaces/2025_syed_qadri/src/immune/save/pretrain_cytof/vocab.json"    # Keep this same 
+DATA_DIR="/mnt/scratch/username/cytof_datasets/"    # The same directly in which CyTOF datasets in .h5ad format are saved. Make sure the datasets are standardized using standardize_markers.ipynb
 
 # ==============================
 # CONFIG

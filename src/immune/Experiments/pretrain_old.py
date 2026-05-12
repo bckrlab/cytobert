@@ -18,7 +18,7 @@ from torch.utils.data import DataLoader, Subset
 # code assumed a ``datasets`` and ``models`` package, which are not
 # present in this repository.  Instead, import from the local
 # ``masked_cell_dataset`` and ``immunefm`` modules.
-from datasets.masked_cell_dataset import MaskedCellDataset
+from dataset.masked_cell_dataset import MaskedCellDataset
 from models.immunefm import ImmuneFM
 from tqdm import tqdm
 

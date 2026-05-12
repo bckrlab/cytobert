@@ -180,11 +180,11 @@ def build_data(
 
             logger.info("Saved %s (cells=%d)", out_path, len(df))
 
-    # Save reduced vocab to run_dir
-    reduced_vocab = {id_to_marker[i]: int(i) for i in used_marker_ids}
-    with open(run_dir / "vocab.json", "w") as f:
-        json.dump(reduced_vocab, f, indent=2)
-    logger.info("Saved reduced vocab with %d markers", len(reduced_vocab))
+    # # Save reduced vocab to run_dir
+    # reduced_vocab = {id_to_marker[i]: int(i) for i in used_marker_ids}
+    # with open(run_dir / "vocab.json", "w") as f:
+    #     json.dump(reduced_vocab, f, indent=2)
+    # logger.info("Saved reduced vocab with %d markers", len(reduced_vocab))
 
     # Save args used for building
     with open(run_dir / "args.json", "w") as f:

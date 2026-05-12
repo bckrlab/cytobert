@@ -935,7 +935,7 @@ def main():
         seed=0,
     )
     # Load discretised dataset (for ImmuneFM) using SampleDatasetH5AD from sample_dataset4
-    from datasets.sample_dataset4 import SampleDatasetH5AD
+    from immune.dataset.sample_dataset import SampleDatasetH5AD
     discrete_ds = SampleDatasetH5AD(
         data_dir=args.data_dir,
         vocab_json=args.vocab_json,
