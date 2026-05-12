@@ -1,95 +1,119 @@
-<!-- These are examples of badges you might want to add to your README:
-     please update the URLs accordingly
+# ImmuneFM: Foundation Model for Variable-Panel Cytometry
 
-[![Built Status](https://api.cirrus-ci.com/github/<USER>/thesis.svg?branch=main)](https://cirrus-ci.com/github/<USER>/thesis)
-[![ReadTheDocs](https://readthedocs.org/projects/thesis/badge/?version=latest)](https://thesis.readthedocs.io/en/stable/)
-[![Coveralls](https://img.shields.io/coveralls/github/<USER>/thesis/main.svg)](https://coveralls.io/r/<USER>/thesis)
-[![PyPI-Server](https://img.shields.io/pypi/v/thesis.svg)](https://pypi.org/project/thesis/)
-[![Conda-Forge](https://img.shields.io/conda/vn/conda-forge/thesis.svg)](https://anaconda.org/conda-forge/thesis)
-[![Monthly Downloads](https://pepy.tech/badge/thesis/month)](https://pepy.tech/project/thesis)
-[![Twitter](https://img.shields.io/twitter/url/http/shields.io.svg?style=social&label=Twitter)](https://twitter.com/thesis)
--->
+This repository contains the implementation of **ImmuneFM**, a Transformer-based foundation model for single-cell cytometry data. The project supports:
 
-[![Project generated with PyScaffold](https://img.shields.io/badge/-PyScaffold-005CA0?logo=pyscaffold)](https://pyscaffold.org/)
+- Self-supervised pretraining on large-scale CyTOF datasets
+- Fine-tuning for sample-level classification
+- Cell-type classification
+- Reference mapping using learned cell embeddings
 
-# Master's Thesis - Foundation Model for Flow Cytometry
+The repository also provides utilities for downloading, preprocessing, and standardizing CyTOF datasets from ImmPort.
 
-This repository contains the source code, experiments, and reproducible development environment for my Master's thesis. The project is a fork and extension of the original scGPT model.
+---
 
-## Quick Start: Launching the Environment
+# Quickstart
 
-This project uses a VS Code Dev Container to ensure a completely reproducible environment with all system dependencies, Python packages, and GPU support included.
+Clone the repository and rebuild/reopen it inside the provided devcontainer environment. Select `immfm` as python environments for each notebook. 
 
-**Prerequisites:**
-1.  Visual Studio Code
-2.  The "Dev Containers" extension for VS Code
+After the container is built, open and follow the notebooks for different downstream tasks:
 
-**To Launch:**
-1.  Clone this repository:
-    ```bash
-    git clone https://git.informatik.uni-rostock.de/bckrlab/theses/master/2025_syed_qadri.git
-    ```
-2.  Open the cloned folder in VS Code.
-3.  A pop-up will appear. Click **"Reopen in Container"**. (If missed, use `Ctrl+Shift+P` > "Rebuild and Reopen in Container").
-4.  Run cd /workspaces/2025_syed_qadri/src/scGPT/examples
-5.  For Pretraining run: `python pretrain.py \`
-  `--data-source /mnt/scratch/gn2301/datasets/cellxgene/scbank/all_parquets \`
-  `--vocab-path /workspaces/2025_syed_qadri/src/scGPT/scgpt/tokenizer/default_census_vocab.json \`
-  `--save-dir ./save/whole_human \`
-  `--max-seq-len 1600 \`
-  `--batch-size 32 \`
-  `--eval-batch-size 64 \`
-  `--epochs 6 \`
-  `--nlayers 12 \`
-  `--nheads 8 \`
-  `--embsize 512 \`
-  `--d-hid 512 \`
-  `--lr 0.0001 \`
-  `--warmup-ratio-or-step 10000 \`
-  `--fast-transformer True \`
-  `--trunc-by-sample \`
-  `--no-cls \`
-  `--no-cce \`
-  `--fp16`
+- `Tutorial_Sample_Classification.ipynb`
+- `Tutorial_Cell_Classification.ipynb`
+- `Tutorial_Reference_Mapping.ipynb`
 
-The first launch will take several minutes to build the container. Subsequent launches will be very fast. You will then be inside a fully configured environment, ready for development.
+These tutorials demonstrate how to use pretrained ImmuneFM checkpoints for different downstream tasks.
 
-## Project Structure
+---
 
-The repository is structured to separate the core library code from thesis-specific work.
+# Repository Structure
 
 ```text
 .
-├── .devcontainer/              # Defines the reproducible Docker environment.
-├── data/                       # For FCM datasets.
-├── src/                        # The location of all modified source code.
-│   └── scGPT/                  # The scGPT repository that will be modified.
-│       ├── data                # For RNA-seq datasets.
-│       ├── cellxgene           # Scripts for building pretraining data
-│       ├── experiments     
-│       ├── scgpt               # The core scgpt library code
-│       ├── save                # saved model checkpoints
-│       ├── tutorials       
-└── scGPT_original_reference/   # (Git-ignored) A pristine copy of the original scGPT repo for reference.
-
+├── .devcontainer/                         # Reproducible Docker/devcontainer environment
+│
+├── data_download/
+│   ├── data/                              # Full Dataset manifests with meta infor and paths
+│   ├── data_paths/                        # Dataset path extracted from manifests for ImmPort downloads
+│   ├── Readme.md                          # Instructions for downloading CyTOF datasets
+│   ├── cytof_anndata.py                   # Script for downloading CyTOF datasets
+│   └── standardize_markers.ipynb          # Standardizes marker names across datasets
+│
+├── readfcs/                               # Modified readfcs package used for FCS parsing
+│
+├── src/
+│   ├── immune/                            # Main ImmuneFM implementation
+│       │
+│       ├── pretrain.py                        # Self-supervised pretraining pipeline
+│       ├── run_pretrain.sh                    # Example pretraining shell script
+│       ├── main.py                            # Fine-tuning and benchmarking script
+│       ├── run_main.sh                        # Shell script for main.py with different configurations
+│       ├── Tutorial_Sample_Classification     # Tutorial for sample classification
+│       ├── Tutorial_Reference_Mapping         # Notebook tutorial for reference mapping
+│       └── Tutorial_Cell_Classification       # Tutorial for cell classification
+└── README.md
 ```
 
-## Key Changes & Rationale
+---
 
-This project's structure and environment differ significantly from the original scGPT repository to facilitate direct modification and ensure reproducibility.
+# Pretraining from Scratch
 
-*   **Unified Source Code:** The core `scgpt` library has been moved into `src/thesis/scGPT/scgpt/` to be directly modified and version-controlled as part of this single thesis repository.
+The complete workflow for pretraining ImmuneFM is outlined below.
 
-*   **Containerized Environment:** The original dependency management (`Poetry`, `pyproject.toml`) has been entirely replaced by the `.devcontainer` configuration for a more robust setup.
-    *   The `Dockerfile` starts from an official Microsoft Container Registry (MCR) base image, and then create two environments from `environment.scgpt.yml (Python 3.9)` and `environment.thesis.yml (Python 3.12)`.
-    *   `cuda-toolkit 12.1`, `flash-attn 1.4.0` and `faiss-gpu` are installed inside `scgpt` environment, which is the main environment used for running all scripts and notebooks.
+Activate the environment `immfm` (already created during container building)
 
-*   **Original Code for Reference:** A complete, untouched copy of the original `scGPT` repository is included in `scGPT_original_reference/`. This folder is ignored by Git but is available to compare against any modifications made in `src/thesis/scGPT/scgpt/`.
+## 1. Download CyTOF datasets
+
+See the [data_download](data_download) folder for downloading and standardizing CyTOF datasets. Follow the instructions in [data_download/Readme.md](data_download/Readme.md).
 
 
-<!-- pyscaffold-notes -->
+---
 
-## Note
+## 3. Pretrain ImmuneFM
 
-This project has been set up using PyScaffold 4.6. For details and usage
-information on PyScaffold see https://pyscaffold.org/.
+Run:
+
+```bash
+./run_pretrain.sh
+```
+
+This performs self-supervised pretraining on the downloaded CyTOF datasets.
+
+Important:
+
+- Use the provided vocabulary file:
+
+```text
+pretrain_cytof/vocab.json
+```
+
+```text
+pretrain_flow/vocab.json
+```
+
+- The preprocessing statistics (bin edges) and checkpoints will be saved automatically.
+
+---
+
+## 4. Fine-tuning and benchmarking
+
+Run:
+
+```bash
+./run_main.sh
+```
+
+This script performs:
+
+- Fine-tuning on downstream datasets
+- Benchmarking against baseline models
+- Cross-validation experiments
+- Metric generation and result saving
+
+The script supports different:
+
+- pooling strategies (mean, max, attention)
+- dataset splits  (grouped, ungrouped)
+- binning schemes (unifrom, quantile)
+- model configurations (immunefm, immunefm_scratch, cytoset, logistic, logistic_immunefm, tabpfn_immunefm, tabpfn)
+
+---
