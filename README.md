@@ -37,17 +37,18 @@ These tutorials demonstrate how to use pretrained CytoFM checkpoints for differe
 ├── readfcs/                               # Modified readfcs package used for FCS parsing
 │
 ├── src/
-│   ├── cytofm/                       # Main CytoFM package
-│       │
-│       ├── models                     
-│       ├── dataset                    
-│       ├── preprocess                 
-│       └── utils      
+│   ├── cytofm/                       # Main CytoFM package    
 | 
 ├── notebooks/
 │       ├── Tutorial_Sample_Classification     # Tutorial for sample classification
 │       ├── Tutorial_Reference_Mapping         # Notebook tutorial for reference mapping
 │       └── Tutorial_Cell_Classification       # Tutorial for cell classification
+|
+├── scripts/
+│       ├── pretrain.py                        # Self-supervised pretraining pipeline
+│       ├── run_pretrain.sh                    # Example pretraining shell script
+│       ├── finetune.py                        # Fine-tuning and benchmarking script
+│       ├── run_finetune.sh                    # Shell script for main.py with different configurations
 |                 
 └── README.md
 ```
