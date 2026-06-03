@@ -1,7 +1,7 @@
 // For format details, see https://aka.ms/devcontainer.json. For config options, see the
 // README at: https://github.com/devcontainers/templates/tree/main/src/miniconda
 {
-	"name": "dev-cytofm",
+	"name": "dev-syed-qadri",
 
 	// We've replaced the "image" property with this "build" block.
 	// This tells VS Code to use our new Dockerfile as the blueprint.
@@ -23,7 +23,7 @@
 
 	// This command now runs AFTER the container is built.
 	// It automates the entire Python package installation process.
-	"postCreateCommand": "/opt/conda/bin/conda run -n cytofm pip install -e /workspaces/CytoFM/readfcs",
+	"postCreateCommand": "/opt/conda/bin/conda run -n cytofm pip install -e /workspaces/2025_syed_qadri/readfcs && /opt/conda/bin/conda run -n cytofm pip install -e .",
 
 	// Your original VS Code customizations are preserved.
 	"customizations": {

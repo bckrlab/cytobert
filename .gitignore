@@ -50,6 +50,7 @@ runs/
 save/
 experiments/
 data_download/experiments/
+**/experiments/
 
 # Project files
 .ropeproject
