@@ -4,8 +4,6 @@ This repository contains the implementation of **CytoFM**, a Transformer-based f
 
 - Self-supervised pretraining on large-scale CyTOF datasets
 - Fine-tuning for sample-level classification
-- Cell-type classification
-- Reference mapping using learned cell embeddings
 
 The repository also provides utilities for downloading, preprocessing, and standardizing CyTOF datasets from ImmPort.
 
@@ -18,8 +16,6 @@ Clone the repository and rebuild/reopen it inside the provided devcontainer envi
 After the container is built, open and follow the notebooks for different downstream tasks:
 
 - `Tutorial_Sample_Classification.ipynb`
-- `Tutorial_Cell_Classification.ipynb`
-- `Tutorial_Reference_Mapping.ipynb`
 
 These tutorials demonstrate how to use pretrained CytoFM checkpoints for different downstream tasks.
 
@@ -41,15 +37,18 @@ These tutorials demonstrate how to use pretrained CytoFM checkpoints for differe
 ├── readfcs/                               # Modified readfcs package used for FCS parsing
 │
 ├── src/
-│   ├── cytofm/                            # Main CytoFM implementation
+│   ├── cytofm/                       # Main CytoFM package
 │       │
-│       ├── pretrain.py                        # Self-supervised pretraining pipeline
-│       ├── run_pretrain.sh                    # Example pretraining shell script
-│       ├── main.py                            # Fine-tuning and benchmarking script
-│       ├── run_main.sh                        # Shell script for main.py with different configurations
+│       ├── models                     
+│       ├── dataset                    
+│       ├── preprocess                 
+│       └── utils      
+| 
+├── notebooks/
 │       ├── Tutorial_Sample_Classification     # Tutorial for sample classification
 │       ├── Tutorial_Reference_Mapping         # Notebook tutorial for reference mapping
 │       └── Tutorial_Cell_Classification       # Tutorial for cell classification
+|                 
 └── README.md
 ```
 
@@ -73,7 +72,7 @@ See the [data_download](data_download) folder for downloading and standardizing 
 Run:
 
 ```bash
-./run_pretrain.sh
+./scripts/run_pretrain.sh
 ```
 
 This performs self-supervised pretraining on the downloaded CyTOF datasets.
@@ -86,10 +85,6 @@ Important:
 pretrain_cytof/vocab.json
 ```
 
-```text
-pretrain_flow/vocab.json
-```
-
 - The preprocessing statistics (bin edges) and checkpoints will be saved automatically.
 
 ---
@@ -99,7 +94,7 @@ pretrain_flow/vocab.json
 Run:
 
 ```bash
-./run_main.sh
+./scripts/run_main.sh
 ```
 
 This script performs:
@@ -114,6 +109,6 @@ The script supports different:
 - pooling strategies (mean, max, attention)
 - dataset splits  (grouped, ungrouped)
 - binning schemes (unifrom, quantile)
-- model configurations (cytofm, cytofm_scratch, cytoset, logistic, logistic_cytofm, tabpfn_cytofm, tabpfn)
+- model configurations (cytofm, cytofm_scratch, cytoset, logistic)
 
 ---

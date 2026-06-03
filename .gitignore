@@ -49,7 +49,7 @@ wandb/
 runs/
 save/
 src/TabPFN/TabPFN/
-src/cytofm/experiments/
+experiments/
 
 # Project files
 .ropeproject

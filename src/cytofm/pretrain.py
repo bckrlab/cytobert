@@ -19,7 +19,7 @@ from torch.utils.data import DataLoader, Subset
 # present in this repository.  Instead, import from the local
 # ``masked_cell_dataset`` and ``cytofm`` modules.
 from dataset.masked_cell_dataset import MaskedCellDataset
-from cytofm.models.cytofm import CytoFM
+from models.cytofm import CytoFM
 from tqdm import tqdm
 
 # Global variable that holds the selected binning/scaling scheme. It will be

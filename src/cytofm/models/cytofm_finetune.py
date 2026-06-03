@@ -2,7 +2,7 @@ import torch
 import torch.nn as nn
 # Import CytoFM from local module instead of models.cytofm to avoid import errors
 try:
-    from cytofm.models.cytofm import CytoFM
+    from models.cytofm import CytoFM
 except ImportError:
     # Fallback to models.cytofm for backward compatibility
     from cytofm.models.cytofm import CytoFM
