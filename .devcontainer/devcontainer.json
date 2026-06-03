@@ -23,7 +23,7 @@
 
 	// This command now runs AFTER the container is built.
 	// It automates the entire Python package installation process.
-	"postCreateCommand": "/opt/conda/bin/conda run -n immfm pip install -e /workspaces/2025_syed_qadri/src/thesis && /opt/conda/bin/conda run -n immfm pip install -e /workspaces/2025_syed_qadri/readfcs",
+	"postCreateCommand": "/opt/conda/bin/conda run -n cytofm pip install -e /workspaces/2025_syed_qadri/src/thesis && /opt/conda/bin/conda run -n cytofm pip install -e /workspaces/2025_syed_qadri/readfcs",
 
 	// Your original VS Code customizations are preserved.
 	"customizations": {
