@@ -48,7 +48,7 @@ These tutorials demonstrate how to use pretrained CytoFM checkpoints for differe
 │       ├── pretrain.py                        # Self-supervised pretraining pipeline
 │       ├── run_pretrain.sh                    # Example pretraining shell script
 │       ├── finetune.py                        # Fine-tuning and benchmarking script
-│       ├── run_finetune.sh                    # Shell script for main.py with different configurations
+│       └── run_finetune.sh                    # Shell script for main.py with different configurations
 |                 
 └── README.md
 ```
