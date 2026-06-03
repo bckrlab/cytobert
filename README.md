@@ -1,6 +1,6 @@
-# ImmuneFM: Foundation Model for Variable-Panel Cytometry
+# CytoFM: Foundation Model for Variable-Panel Cytometry
 
-This repository contains the implementation of **ImmuneFM**, a Transformer-based foundation model for single-cell cytometry data. The project supports:
+This repository contains the implementation of **CytoFM**, a Transformer-based foundation model for single-cell cytometry data. The project supports:
 
 - Self-supervised pretraining on large-scale CyTOF datasets
 - Fine-tuning for sample-level classification
@@ -13,7 +13,7 @@ The repository also provides utilities for downloading, preprocessing, and stand
 
 # Quickstart
 
-Clone the repository and rebuild/reopen it inside the provided devcontainer environment. Select `immfm` as python environments for each notebook. 
+Clone the repository and rebuild/reopen it inside the provided devcontainer environment. Select `cytofm` as python environments for each notebook. 
 
 After the container is built, open and follow the notebooks for different downstream tasks:
 
@@ -21,7 +21,7 @@ After the container is built, open and follow the notebooks for different downst
 - `Tutorial_Cell_Classification.ipynb`
 - `Tutorial_Reference_Mapping.ipynb`
 
-These tutorials demonstrate how to use pretrained ImmuneFM checkpoints for different downstream tasks.
+These tutorials demonstrate how to use pretrained CytoFM checkpoints for different downstream tasks.
 
 ---
 
@@ -41,7 +41,7 @@ These tutorials demonstrate how to use pretrained ImmuneFM checkpoints for diffe
 ├── readfcs/                               # Modified readfcs package used for FCS parsing
 │
 ├── src/
-│   ├── immune/                            # Main ImmuneFM implementation
+│   ├── cytofm/                            # Main CytoFM implementation
 │       │
 │       ├── pretrain.py                        # Self-supervised pretraining pipeline
 │       ├── run_pretrain.sh                    # Example pretraining shell script
@@ -57,9 +57,9 @@ These tutorials demonstrate how to use pretrained ImmuneFM checkpoints for diffe
 
 # Pretraining from Scratch
 
-The complete workflow for pretraining ImmuneFM is outlined below.
+The complete workflow for pretraining CytoFM is outlined below.
 
-Activate the environment `immfm` (already created during container building)
+Activate the environment `cytofm` (already created during container building)
 
 ## 1. Download CyTOF datasets
 
@@ -68,7 +68,7 @@ See the [data_download](data_download) folder for downloading and standardizing 
 
 ---
 
-## 3. Pretrain ImmuneFM
+## 3. Pretrain CytoFM
 
 Run:
 
@@ -114,6 +114,6 @@ The script supports different:
 - pooling strategies (mean, max, attention)
 - dataset splits  (grouped, ungrouped)
 - binning schemes (unifrom, quantile)
-- model configurations (immunefm, immunefm_scratch, cytoset, logistic, logistic_immunefm, tabpfn_immunefm, tabpfn)
+- model configurations (cytofm, cytofm_scratch, cytoset, logistic, logistic_cytofm, tabpfn_cytofm, tabpfn)
 
 ---
