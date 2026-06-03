@@ -50,6 +50,7 @@ runs/
 save/
 src/TabPFN/TabPFN/
 experiments/
+data_download/experiments/
 
 # Project files
 .ropeproject

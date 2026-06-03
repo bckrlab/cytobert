@@ -65,10 +65,10 @@ The script downloads:
 
 ```bash
 python cytof_anndata.py \
-  --base_manifest_dir /workspaces/2025_syed_qadri/data_download/data_paths \
+  --base_manifest_dir /workspaces/CytoFM/data_download/data_paths \
   --output_base_dir /mnt/scratch/username/cytof_datasets/ \
   --temp_fcs_dir /mnt/scratch/username/cytof_datasets/tmp_fcs \
-  --immport_download_tool_dir /workspaces/2025_syed_qadri/data_download/immport-data-download-tool \
+  --immport_download_tool_dir /CytoFM/data_download/immport-data-download-tool \
   --immport_username YOUR_USERNAME \
   --immport_password 'YOUR_PASSWORD' \
   --delete_fcs_after

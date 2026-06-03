@@ -19,7 +19,7 @@ def parse_args():
     parser.add_argument(
         "--base_manifest_dir",
         type=Path,
-        default=Path("/workspaces/2025_syed_qadri/data_download/data_paths"),
+        default=Path("/workspaces/CytoFM/data_download/data_paths"),
         help="Directory containing dataset subfolders with ImmPort manifest .txt files.",
     )
 
