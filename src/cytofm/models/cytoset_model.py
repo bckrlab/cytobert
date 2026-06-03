@@ -123,42 +123,13 @@ class CytoSetModel(nn.Module):
         x = self.enc(x)
         embeddings = x.squeeze(0)
         fbi = torch.sum(torch.abs(embeddings), dim=1)
+
         # pooling
         x, crit_idxs= self.out_pool(x, keepdim=False)
+
         # feed forward
         logits = self.dec(x) #.view(-1)
-        # x = torch.sigmoid(x)
-        # print(logits.shape)
-        return logits  #, embeddings, fbi.squeeze(), crit_idxs.squeeze(1)
+
+        return logits  
     
     
-
-
-# device = 'cuda'
-# data_path = '/mnt/data/datasets_public/flow/HVTN'
-# cells = 1000
-# N = 11
-# pooling = 'max'
-# model = CytoSetModel(N =N).eval().to('cuda')
-
-
-"""
-for trainloader, validloader, testloader, train_indices, valid_indices, test_indices in KfoldCellLoader(data_path, 1000, 200, 'arcsinh', batch_size=20):
-    for data in trainloader:
-        data = data.to(device)
-        #y = data.y.view(-1).item()
-        pos = data.pos
-        batch = data.batch
-        batch = data.batch
-        xyz = pos.view(batch[-1]+1, -1, pos.size(1))
-        x = xyz.permute(0, 2, 1)
-        prob, embeddings, fbi, crit_idxs = model(x, batch)
-        break
-    break
-
-print(prob)
-
-print(embeddings.shape)
-print(fbi.shape)
-print(crit_idxs.shape)
-"""

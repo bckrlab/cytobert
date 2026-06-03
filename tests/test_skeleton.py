@@ -2,8 +2,8 @@ import pytest
 
 from thesis.skeleton import fib, main
 
-__author__ = "Bjarne Hiller"
-__copyright__ = "Bjarne Hiller"
+__author__ = "Anonymous"
+__copyright__ = "Anonymous"
 __license__ = "MIT"
 
 

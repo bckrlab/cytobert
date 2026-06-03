@@ -11,9 +11,9 @@ set -e
 # ==============================
 # REPO + IMAGE
 # ==============================
-USER="qadri"
-REPO_DIR="/home/${USER}/thesis/2025_syed_qadri"
-IMAGE="${REPO_DIR}/immfm.sif"
+USER=""
+REPO_DIR="/home/${USER}/"
+IMAGE="${REPO_DIR}/cytofm.sif"
 
 # ==============================
 # PATHS

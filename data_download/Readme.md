@@ -11,7 +11,7 @@ Activate the environment `immfm` (already created during container building).
 The pipeline uses a modified version of the `readfcs` package. The package should already be installed after building the container. To ensure you can install again using:
 
 ```bash
-pip install -e /workspaces/2025_syed_qadri/readfcs
+pip install -e readfcs
 ```
 
 ---
@@ -65,7 +65,7 @@ The script downloads:
 
 ```bash
 python cytof_anndata.py \
-  --base_manifest_dir /workspaces/CytoFM/data_download/data_paths \
+  --base_manifest_dir /data_download/data_paths \
   --output_base_dir /mnt/scratch/username/cytof_datasets/ \
   --temp_fcs_dir /mnt/scratch/username/cytof_datasets/tmp_fcs \
   --immport_download_tool_dir /CytoFM/data_download/immport-data-download-tool \

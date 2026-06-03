@@ -132,7 +132,7 @@ def compute_binning(
 def main():
     """Legacy entry point matching the original behaviour."""
     # Hard-coded configuration retained for backwards compatibility
-    RUN_DIR = "/workspaces/2025_syed_qadri/src/immune/pretrain_data2"
+    RUN_DIR = "/save/pretrain_data"
     SAMPLING_RATIO = 1.0
     N_BINS = 10
     LOW_PERCENTILE = 1.0

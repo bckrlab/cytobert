@@ -207,21 +207,9 @@ def main():
     with the hard-coded parameters that were previously defined in the original
     script. These constants remain here for backward compatibility.
     """
-    PARENT_DIR = Path("/mnt/scratch/gn2301/FlowRepo/anndata5")
-    data_dirs = [
-        PARENT_DIR / "SDY1479",
-        PARENT_DIR / "SDY1535",
-        PARENT_DIR / "SDY1708",
-        PARENT_DIR / "SDY1733",
-        PARENT_DIR / "SDY2011",
-        PARENT_DIR / "SDY2015",
-        PARENT_DIR / "SDY207",
-        PARENT_DIR / "SDY2189",
-        PARENT_DIR / "SDY788",
-        PARENT_DIR / "SDY997",
-    ]
-    vocab_file = Path("/workspaces/2025_syed_qadri/src/immune/pretrain_data/vocab.json")
-    output_dir = Path("/workspaces/2025_syed_qadri/src/immune/pretrain_data2")
+    PARENT_DIR = Path("/mnt/scratch/anndata")
+    vocab_file = Path("/save/pretrain_data/vocab.json")
+    output_dir = Path("/save/pretrain_data")
     sample_ratio = 1
     marker_col = "marker_name"
     arcsinh = True

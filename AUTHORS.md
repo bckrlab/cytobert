@@ -1,3 +1,3 @@
 # Contributors
 
-* Syed Qadri [syed.qadri@uni-rostock.de](mailto:syed.qadri@uni-rostock.de)
+* Anonymous [Anonymous@uni-rostock.de](anonymous@uni-rostock.de)
