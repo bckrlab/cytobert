@@ -107,14 +107,6 @@ cytof_datasets/
 
 ---
 
-# Fine-tuning datasets
-
-The fine-tuning datasets SDY1733, SDY2015, SDY997, SDY998, SDY1535, SDY1708 and SDY788 are also available with standardized markers. However, due to large size of files, only 10% cells are sampled from each file. Google Drive: https://drive.google.com/file/d/15cY30-tb0Z6VmFGWC3ufpNJewyirAuqv/view?usp=sharing 
-
-Recommended: download full datasets from the cytof_anndata.py script and standardize via standardize_markers.ipynb
-
----
-
 # Cell subsampling
 
 For datasets downloaded from ImmPort, the script randomly samples a fixed percentage of cells (default 10%) from each `.fcs` file without replacement.
@@ -124,10 +116,10 @@ The sampling ratio can be controlled using:
 Example:
 
 ```bash
---subsample_ratio 0.2
+--subsample_ratio 0.1
 ```
 
-This keeps 20% of cells from every ImmPort dataset file.
+This keeps 10% of cells from every ImmPort dataset file.
 
 ---
 
