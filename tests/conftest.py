@@ -1,5 +1,5 @@
 """
-    Dummy conftest.py for thesis.
+    Dummy conftest.py for cytofm.
 
     If you don't know what this is for, just leave it empty.
     Read more about conftest.py under:

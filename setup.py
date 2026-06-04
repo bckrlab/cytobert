@@ -1,5 +1,5 @@
 """
-    Setup file for thesis.
+    Setup file for cytofm.
     Use setup.cfg to configure your project.
 
     This file was generated with PyScaffold 4.6.
