@@ -1,7 +1,7 @@
 #!/bin/bash
 #SBATCH --job-name=immfm_pretrain
-#SBATCH --output=/home/qadri/thesis/2025_syed_qadri/logs/pretrain_%j.out
-#SBATCH --error=/home/qadri/thesis/2025_syed_qadri/logs/pretrain_%j.err
+#SBATCH --output=/home/logs/pretrain_%j.out
+#SBATCH --error=/home/logs/pretrain_%j.err
 #SBATCH --time=48:00:00
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=128G
@@ -13,10 +13,10 @@ set -e
 # ==============================
 # REPO + IMAGE
 # ==============================
-REPO_DIR="/home/qadri/thesis/2025_syed_qadri"
-IMAGE="${REPO_DIR}/immfm.sif"
+REPO_DIR=""
+IMAGE="${REPO_DIR}/cytofm.sif"
 
-cd "${REPO_DIR}/src/immune"
+cd "${REPO_DIR}/src/cytofm"
 
 mkdir -p "${REPO_DIR}/logs"
 
@@ -24,11 +24,11 @@ mkdir -p "${REPO_DIR}/logs"
 # Directory for running pretraining
 # ==============================
 
-RUN_DIR="${REPO_DIR}/src/immune/save/pretrain_cytof_1"
-VOCAB_FILE="${REPO_DIR}/src/immune/save/pretrain_cytof/vocab.json"
+RUN_DIR="$/save/pretrain_run_dir"
+VOCAB_FILE="/save/pretrain_run_dir/vocab.json"
 
 # This should point to the folder containing SDY1479, SDY1535, SDY1708, ...
-DATA_DIR="/scratch_shared/qadri/cytof_datasets/anndata"
+DATA_DIR="/scratch_shared/username/cytofm_artifacts/datasets/"
 
 mkdir -p "${RUN_DIR}"
 
@@ -84,7 +84,7 @@ echo "RUN_DIR: ${RUN_DIR}"
 echo "VOCAB_FILE: ${VOCAB_FILE}"
 
 apptainer exec --nv \
-    --bind /scratch_shared/qadri:/scratch_shared/qadri \
+    --bind /scratch_shared/username:/scratch_shared/username \
     --bind "${REPO_DIR}:${REPO_DIR}" \
     "${IMAGE}" \
     python pretrain.py \

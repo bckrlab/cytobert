@@ -1,7 +1,7 @@
 # ==============================
 # CONFIG
 # ==============================
-datasets=(SDY1708 SDY1733 SDY2015)            # Loop over datasets (SDY2015 SDY1733 SDY997 SDY1708 SDY788 SDY1535 SDY2011). OR (AML, HEUvsUE, HVTN)
+datasets=(SDY2015)            # Loop over datasets (SDY2015 SDY1733 SDY997 SDY1708 SDY788 SDY1535 SDY2011). OR (AML, HEUvsUE, HVTN)
 poolings=(mean)                              # Loop over pooling methods (e.g., mean, max, attention). 
 sample_sizes=(512)                           # Number of cells per subsample 
 split=(grouped)                              # (grouped ungrouped) Loop over data splits (gropued: patient-wise split, ungrouped: random file-wise split)
@@ -11,10 +11,10 @@ epochs=30
 bins=10                                      # Same as used during pretraining, otherwise model weight mismatch error will occur
 models=(cytofm,cytofm_scratch,logistic,cytoset)  # Benchark agains model of your choice.
 k_folds=3
-data_base_dir="/datasets/"              # Base directory for input data (anndata files) for all datasets.
-outuput_base_dir="/output/"         # Base directory for all outputs (e.g., trained model checkpoints, logs, metrics) for all datasets. 
-label_base_csv="/labels/"            # The same label csv file in which sample IDs and their corresponding labels are saved. Make sure to have the same directory path in main.py for the --label_csv argument.
-pretrain_run_dir="/pretrain_run_dir"  # OR (cytofm/pretrain_cytof) The same directory path used in run_pretrain.sh for the --pretrain_run_dir argument, so that main.py can load the pretrained checkpoint and scaler values from this directory.
+data_base_dir="/cytofm_artifacts/datasets/"              # Base directory for input data (anndata files) for all datasets.
+outuput_base_dir="/save/output/"         # Base directory for all outputs (e.g., trained model checkpoints, logs, metrics) for all datasets. 
+label_base_csv="/cytofm_artifacts/labels/"            # The same label csv file in which sample IDs and their corresponding labels are saved. Make sure to have the same directory path in main.py for the --label_csv argument.
+pretrain_run_dir="/save/pretrain_run_dir"  # OR (cytofm/pretrain_cytof) The same directory path used in run_pretrain.sh for the --pretrain_run_dir argument, so that main.py can load the pretrained checkpoint and scaler values from this directory.
 vocab_json="${pretrain_run_dir}/vocab.json"                               # The same vocab.json file used during pretraining.
 
 # ==============================
