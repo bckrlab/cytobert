@@ -1,9 +1,9 @@
 """
 Example command to run the full preprocessing + training pipeline:
 python pretrain.py \
-  --run_dir /path/pretrain_run_dir \
-  --data_dir /path/datasets/ \
-  --vocab_file /path/pretrain_run_dir/vocab.json \
+  --run_dir /save/pretrain_run_dir \
+  --data_dir /datasets/ \
+  --vocab_file /save/pretrain_run_dir/vocab.json \
   --cofactor 5 \
   --n_bins 10 \
   --binning_style uniform \

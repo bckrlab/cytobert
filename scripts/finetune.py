@@ -3,15 +3,15 @@ Example usage:
 
 python finetune.py \
   --label_csv /path/labels/ungrouped/SDY997.csv \
-  --checkpoint /path/checkpoint/cytofm_epoch_50.pt \
-  --data_dir /path/datasets/SDY997 \
-  --vocab_json /path/pretrain_run_dir/vocab.json \
-  --pretrain_run_dir /path/pretrain_run_dir/ \
-  --scaler_name scaler_robust__uniform \
-  --output_dir /path/output \
+  --checkpoint /save/checkpoints__uniform/cytofm_epoch_50.pt \
+  --data_dir /datasets/SDY997 \
+  --vocab_json /save/pretrain_run_dir/vocab.json \
+  --pretrain_run_dir /save/pretrain_run_dir/ \
+  --scaler_name scaler__uniform \
+  --output_dir /save/output \
   --epochs 30 \
   --cells_per_sample 512 \
-  --n_subsamples 2 \
+  --n_subsamples 2 \save/save/pretrain_run_dir/scaler__uniform
   --pooling mean \
   --dropout 0.1 \
   --k_folds 3 \
