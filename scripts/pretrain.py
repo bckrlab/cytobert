@@ -1,3 +1,20 @@
+"""
+Example command to run the full preprocessing + training pipeline:
+python pretrain.py \
+  --run_dir /path/pretrain_run_dir \
+  --data_dir /path/datasets/ \
+  --vocab_file /path/pretrain_run_dir/vocab.json \
+  --cofactor 5 \
+  --n_bins 10 \
+  --binning_style uniform \
+  --batch_size 1024 \
+  --epochs 100 \
+  --mask_ratio 0.25 \
+  --cell_sampling_ratio 1.0 \
+  
+"""
+
+
 import os
 import argparse
 import glob

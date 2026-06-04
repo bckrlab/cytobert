@@ -1,3 +1,28 @@
+"""
+Example usage:
+
+python finetune.py \
+  --label_csv /path/labels/ungrouped/SDY997.csv \
+  --checkpoint /path/checkpoint/cytofm_epoch_50.pt \
+  --data_dir /path/datasets/SDY997 \
+  --vocab_json /path/pretrain_run_dir/vocab.json \
+  --pretrain_run_dir /path/pretrain_run_dir/ \
+  --scaler_name scaler_robust__uniform \
+  --output_dir /path/output \
+  --epochs 30 \
+  --cells_per_sample 512 \
+  --n_subsamples 2 \
+  --pooling mean \
+  --dropout 0.1 \
+  --k_folds 3 \
+  --device cuda \
+  --models cytofm \
+  --oversample_minority \
+  --n_bins 10
+
+"""
+
+
 import os
 import sys
 import csv

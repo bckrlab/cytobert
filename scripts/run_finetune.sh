@@ -11,10 +11,10 @@ epochs=30
 bins=10                                      # Same as used during pretraining, otherwise model weight mismatch error will occur
 models=(cytofm,cytofm_scratch,logistic,cytoset)  # Benchark agains model of your choice.
 k_folds=3
-data_base_dir="/mnt/scratch/gn2301/Immport/anndata_std"              # Base directory for input data (anndata files) for all datasets.
-outuput_base_dir="/workspaces/2025_syed_qadri/save/Results"         # Base directory for all outputs (e.g., trained model checkpoints, logs, metrics) for all datasets. 
-label_base_csv="/workspaces/2025_syed_qadri/save/labels"            # The same label csv file in which sample IDs and their corresponding labels are saved. Make sure to have the same directory path in main.py for the --label_csv argument.
-pretrain_run_dir="/workspaces/2025_syed_qadri/save/save/pretrain_cytof"  # OR (cytofm/pretrain_cytof) The same directory path used in run_pretrain.sh for the --pretrain_run_dir argument, so that main.py can load the pretrained checkpoint and scaler values from this directory.
+data_base_dir="/datasets/"              # Base directory for input data (anndata files) for all datasets.
+outuput_base_dir="/output/"         # Base directory for all outputs (e.g., trained model checkpoints, logs, metrics) for all datasets. 
+label_base_csv="/labels/"            # The same label csv file in which sample IDs and their corresponding labels are saved. Make sure to have the same directory path in main.py for the --label_csv argument.
+pretrain_run_dir="/pretrain_run_dir"  # OR (cytofm/pretrain_cytof) The same directory path used in run_pretrain.sh for the --pretrain_run_dir argument, so that main.py can load the pretrained checkpoint and scaler values from this directory.
 vocab_json="${pretrain_run_dir}/vocab.json"                               # The same vocab.json file used during pretraining.
 
 # ==============================
@@ -30,7 +30,7 @@ for dataset in "${datasets[@]}"; do
           data_dir="${data_base_dir}/${dataset}"
           label_csv="${label_base_csv}/${split}/${dataset}.csv"
           output_dir="${outuput_base_dir}/${pooling}/${sample_size}/${binning}/${split}/${dataset}"
-          checkpoint="${pretrain_run_dir}/checkpoints_robust__${binning}/cytofm_epoch_50.pt" 
+          checkpoint="${pretrain_run_dir}/checkpoints__${binning}/cytofm_epoch_50.pt" 
 
           source ~/.bashrc
           conda activate cytofm
@@ -41,7 +41,7 @@ for dataset in "${datasets[@]}"; do
             --data_dir $data_dir \
             --vocab_json $vocab_json \
             --pretrain_run_dir $pretrain_run_dir \
-            --scaler_name scaler_robust__${binning} \
+            --scaler_name scaler__${binning} \
             --output_dir $output_dir \
             --epochs $epochs \
             --cells_per_sample $sample_size \
