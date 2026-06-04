@@ -86,7 +86,7 @@ Important:
 pretrain_cytof/vocab.json
 ```
 
-- The preprocessing statistics (bin edges) and checkpoints will be saved automatically.
+- The preprocessing statistics (bin boundaries) and checkpoints will be saved automatically.
 
 ---
 
@@ -95,10 +95,24 @@ pretrain_cytof/vocab.json
 Run:
 
 ```bash
-./scripts/run_main.sh
+./scripts/run_finetune.sh
 ```
+Important:
+-  Before running the script, update the required paths inside `scripts/run_finetune.sh`, especially::
 
-This script performs:
+```text
+pretrain_run_dir/
+├── checkpoints__uniform                    # checkpoint directory
+└──   └── cytofm_epoch_50.pt      # pretrained CytoFM checkpoint
+├── scaler__uniform /                     # Uniform scaling (min and max value per marker)
+└──   └── .npy files              # bin boundary files used during pretraining                  
+
+label_csv/
+├── SDY1535.csv
+├── SDY1708.csv
+├── SDY1733.csv
+└── ...
+```
 
 - Fine-tuning on downstream datasets
 - Benchmarking against baseline models
