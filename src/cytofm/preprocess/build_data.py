@@ -207,7 +207,7 @@ def main():
     with the hard-coded parameters that were previously defined in the original
     script. These constants remain here for backward compatibility.
     """
-    PARENT_DIR = Path("/mnt/scratch/anndata")
+    PARENT_DIR = Path("/cytofm_artifacts/datasets")
     vocab_file = Path("/save/pretrain_data/vocab.json")
     output_dir = Path("/save/pretrain_data")
     sample_ratio = 1

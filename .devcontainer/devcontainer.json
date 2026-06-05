@@ -5,7 +5,7 @@
 
 	"dockerComposeFile": "docker-compose.yml",
 	"service": "dev-cytofm",
-	"workspaceFolder": "/workspace",
+	"workspaceFolder": "/workspaces/cytofm",
 	"shutdownAction": "stopCompose",
 
 	"postCreateCommand": "/opt/conda/bin/conda run -n cytofm pip install -e readfcs && /opt/conda/bin/conda run -n cytofm pip install -e .",

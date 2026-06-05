@@ -20,6 +20,9 @@ For configuring the container's environment, please customize `.devcontainer/.en
 Most importantly adjust the path to the extracted `cytofm_artifacts`, and the host's CUDA version:
 
 ```sh
+$ cp .devcontainer/.env.sample .devcontainer/.env
+$ vim .devcontainer/.env
+
 CYTOFM_DATA=${YOUR_DATA_PATH}
 CYTOFM_CUDA=${YOUR_CUDA_VERSION}
 ```

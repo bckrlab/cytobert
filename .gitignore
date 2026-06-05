@@ -1,4 +1,5 @@
 *.log
+*.env
 
 # Temporary and binary files
 *~
