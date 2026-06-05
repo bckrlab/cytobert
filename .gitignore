@@ -1,5 +1,6 @@
 *.log
 *.env
+notebook_results/
 
 # Temporary and binary files
 *~
