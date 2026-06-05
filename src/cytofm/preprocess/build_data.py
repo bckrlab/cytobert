@@ -208,8 +208,8 @@ def main():
     script. These constants remain here for backward compatibility.
     """
     PARENT_DIR = Path("/cytofm_artifacts/datasets")
-    vocab_file = Path("/save/pretrain_data/vocab.json")
-    output_dir = Path("/save/pretrain_data")
+    vocab_file = Path("/cytofm_artifacts/save/pretrain_run_dir/vocab.json")
+    output_dir = Path("/cytofm_artifacts/save/pretrain_run_dir")
     sample_ratio = 1
     marker_col = "marker_name"
     arcsinh = True

@@ -9,8 +9,8 @@
 # MinMax scaler values are saved in the same directory under different sub-directories: (e.g., scaler_robust__uniform, scaler_robust__quantile)
 # Provide the same directory path to run_finetune.sh for the --pretrain_run_dir argument, so that run_finetune.sh can load the pretrained checkpoint and scaler values from this directory.
 
-RUN_DIR="/save/pretrain_cytof_1"                # change folders as needed for different configurations, datasets...etc. 
-VOCAB_FILE="/save/pretrain_run_dir/vocab.json"    # Keep this same 
+RUN_DIR="/cytofm_artifacts/save/pretrain_run_dir"                # change folders as needed for different configurations, datasets...etc. 
+VOCAB_FILE="/cytofm_artifacts/save/pretrain_run_dir/vocab.json"    # Keep this same 
 DATA_DIR="/cytofm_artifacts/datasets/"    # The same directly in which CyTOF datasets in .h5ad format are saved. Make sure the datasets are standardized using standardize_markers.ipynb
 
 # ==============================

@@ -24,11 +24,11 @@ mkdir -p "${REPO_DIR}/logs"
 # Directory for running pretraining
 # ==============================
 
-RUN_DIR="$/save/pretrain_run_dir"
-VOCAB_FILE="/save/pretrain_run_dir/vocab.json"
+RUN_DIR="$/cytofm_artifacts/save/pretrain_run_dir"
+VOCAB_FILE="/cytofm_artifacts/save/pretrain_run_dir/vocab.json"
 
 # This should point to the folder containing SDY1479, SDY1535, SDY1708, ...
-DATA_DIR="/scratch_shared/username/cytofm_artifacts/datasets/"
+DATA_DIR="/cytofm_artifacts/datasets/"
 
 mkdir -p "${RUN_DIR}"
 

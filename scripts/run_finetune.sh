@@ -12,9 +12,9 @@ bins=10                                      # Same as used during pretraining, 
 models=(cytofm,cytofm_scratch,logistic,cytoset)  # Benchark agains model of your choice.
 k_folds=3
 data_base_dir="/cytofm_artifacts/datasets/"              # Base directory for input data (anndata files) for all datasets.
-outuput_base_dir="/save/output/"         # Base directory for all outputs (e.g., trained model checkpoints, logs, metrics) for all datasets. 
+outuput_base_dir="/cytofm_artifacts/save/output/"         # Base directory for all outputs (e.g., trained model checkpoints, logs, metrics) for all datasets. 
 label_base_csv="/cytofm_artifacts/labels/"            # The same label csv file in which sample IDs and their corresponding labels are saved. Make sure to have the same directory path in main.py for the --label_csv argument.
-pretrain_run_dir="/save/pretrain_run_dir"  # OR (cytofm/pretrain_cytof) The same directory path used in run_pretrain.sh for the --pretrain_run_dir argument, so that main.py can load the pretrained checkpoint and scaler values from this directory.
+pretrain_run_dir="/cytofm_artifacts/save/pretrain_run_dir"  # OR (cytofm/pretrain_cytof) The same directory path used in run_pretrain.sh for the --pretrain_run_dir argument, so that main.py can load the pretrained checkpoint and scaler values from this directory.
 vocab_json="${pretrain_run_dir}/vocab.json"                               # The same vocab.json file used during pretraining.
 
 # ==============================

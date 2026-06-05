@@ -7,6 +7,7 @@ from tqdm import tqdm
 
 EPS = 1e-6
 
+
 def make_strictly_increasing(arr):
     """Ensure strictly increasing edges."""
     for i in range(1, len(arr)):
@@ -132,7 +133,7 @@ def compute_binning(
 def main():
     """Legacy entry point matching the original behaviour."""
     # Hard-coded configuration retained for backwards compatibility
-    RUN_DIR = "/save/pretrain_data"
+    RUN_DIR = "/cytofm_artifacts/save/pretrain_run_dir"
     SAMPLING_RATIO = 1.0
     N_BINS = 10
     LOW_PERCENTILE = 1.0
