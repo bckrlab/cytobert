@@ -1,0 +1,28 @@
+services:
+  dev-cytofm:
+    build:
+      context: ..
+      dockerfile: .devcontainer/Dockerfile
+      shm_size: ${CYTOFM_SHM_SIZE-4gb}
+      args:
+        CONDA_OVERRIDE_CUDA: ${CYTOFM_CUDA} 
+
+    volumes:
+      - ..:/workspace
+      - ${CYTOFM_DATA}:/cytofm_artifacts/
+    
+    deploy:
+      resources:
+        limits:
+          cpus: ${CYTOFM_CPU_COUNT-16}
+          memory: ${CYTOFM_MEMORY}
+        
+        reservations:
+          devices:
+            - driver: ${CYTOFM_GPU_DRIVER-nvidia}
+              count: ${CYTOFM_GPU_COUNT-all}
+              capabilities:
+                - gpu
+    
+    command: sleep infinity
+

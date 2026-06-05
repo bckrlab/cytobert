@@ -9,7 +9,9 @@ dependencies:
   - pip>=22.3,<=23.2
   - pip:
       - wandb
+      - transformers==4.36.2
       - datasets>=2.3.2
+      - accelerate
       - leidenalg==0.8.10
       - numba>=0.55.2
       - numpy>=1.22.3,<2

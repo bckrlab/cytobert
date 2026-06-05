@@ -3,29 +3,13 @@
 {
 	"name": "dev-cytofm",
 
-	// We've replaced the "image" property with this "build" block.
-	// This tells VS Code to use our new Dockerfile as the blueprint.
-	"build": {
-		"context": "..",
-		"dockerfile": "Dockerfile"
-	},
+	"dockerComposeFile": "docker-compose.yml",
+	"service": "dev-cytofm",
+	"workspaceFolder": "/workspace",
+	"shutdownAction": "stopCompose",
 
-	// All your original run arguments are preserved.
-	"runArgs": [
-		"--gpus", "all",
-		"--cpus", "16",
-		"--memory", "200g",
-		"--mount", "type=bind,src=/mnt/data/datasets_public/,dst=/mnt/data/datasets_public/,ro",
-		"--mount", "type=bind,src=/mnt/scratch/,dst=/mnt/scratch/",
-		// shared memory size for torch workers
-		"--shm-size", "128gb"
-	],
-
-	// This command now runs AFTER the container is built.
-	// It automates the entire Python package installation process.
 	"postCreateCommand": "/opt/conda/bin/conda run -n cytofm pip install -e readfcs && /opt/conda/bin/conda run -n cytofm pip install -e .",
 
-	// Your original VS Code customizations are preserved.
 	"customizations": {
 		"vscode": {
 			"extensions": [
@@ -38,6 +22,6 @@
 		}
 	},
 
-	// Your original user setting is preserved.
+	// expect docker rootless
 	"remoteUser": "root"
 }

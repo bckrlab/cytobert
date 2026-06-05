@@ -11,12 +11,35 @@ The repository also provides utilities for downloading, preprocessing, and stand
 
 # Quickstart
 
-Clone the repository and rebuild/reopen it inside the provided devcontainer environment. Select `cytofm` as python environments for each notebook. 
+Clone the repository.
+Download the `artifacts.zip` file from Zenodo and unpack it.
 
-After the container is built, open and follow the notebooks for different downstream tasks:
+The code is meant to be executed in a [vscode devcontainer](https://code.visualstudio.com/docs/devcontainers/containers), using the `.devcontainer/devcontainer.json` configuration file.
+
+For configuring the container's environment, please customize `.devcontainer/.env`.
+Most importantly adjust the path to the extracted `cytofm_artifacts`, and the host's CUDA version:
+
+```sh
+CYTOFM_DATA=${YOUR_DATA_PATH}
+CYTOFM_CUDA=${YOUR_CUDA_VERSION}
+```
+
+Build the devcontainer and reopen the repository in the container.
+The devcontainer uses `conda` to install dependencies in the environment `cytofm`.
+The `postCreateCommand` will attempt to install the `cytofm` package into the conda environment.
+
+Check if the setup was successful:
+
+```sh
+$ conda activate cytofm
+$ python -c "import cytofm"
+```
+
+Please follow the notebooks for different downstream tasks:
 
 - `Tutorial_Sample_Classification.ipynb`
 
+Select `cytofm` as Python environment for each notebook. 
 These tutorials demonstrate how to use pretrained CytoFM checkpoints for different downstream tasks.
 
 ---
