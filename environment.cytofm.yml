@@ -2,21 +2,9 @@ name: cytofm
 channels:
   - conda-forge
   - defaults
-
 dependencies:
   - python=3.9
   - pip>=22.3,<=23.2
-
-  # R / rpy2 dependencies
-  - r-base>=4.2
-  - r-devtools
-  - rpy2
-  - zlib
-  - xz
-  - bzip2
-  - zstd
-  - libiconv
-
   - pip:
       - wandb
       - transformers==4.36.2
@@ -29,7 +17,6 @@ dependencies:
       - matplotlib==3.8.0
       - scanpy==1.9.5
       - scvi-tools==0.16.4
-      - scib>=1.0.3,<1.1
       - torch>=2.2.0
       - torchtext==0.17.0
       - torch_geometric
