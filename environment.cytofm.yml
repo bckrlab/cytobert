@@ -2,11 +2,21 @@ name: cytofm
 channels:
   - conda-forge
   - defaults
+
 dependencies:
-  - r-base[version='>=4.2']
-  - r-devtools
   - python=3.9
   - pip>=22.3,<=23.2
+
+  # R / rpy2 dependencies
+  - r-base>=4.2
+  - r-devtools
+  - rpy2
+  - zlib
+  - xz
+  - bzip2
+  - zstd
+  - libiconv
+
   - pip:
       - wandb
       - transformers==4.36.2
@@ -39,4 +49,3 @@ dependencies:
       - pyhere
       - gdown
       - tabpfn
-
