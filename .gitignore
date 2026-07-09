@@ -2,8 +2,8 @@
 *.log
 *.env
 notebook_results/
-data/
-apptainer/
+data
+apptainer
 
 # Temporary and binary files
 *~
