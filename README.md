@@ -17,13 +17,14 @@ Download the `artifacts.zip` file from Zenodo and unpack it.
 The code is meant to be executed in a [vscode devcontainer](https://code.visualstudio.com/docs/devcontainers/containers), using the `.devcontainer/devcontainer.json` configuration file.
 
 For configuring the container's environment, please customize `.devcontainer/.env`.
-Most importantly adjust the path to the extracted `cytobert_artifacts`, and the host's CUDA version:
+Most importantly adjust the path to the extracted cytobert artifacts, and the host's CUDA version:
 
 ```sh
 $ cp .devcontainer/.env.sample .devcontainer/.env
 $ vim .devcontainer/.env
 
 CYTOBERT_CUDA=${YOUR_CUDA_VERSION}
+CYTOBERT_DATA=${YOUR_DATA_PATH}
 ```
 
 Build the devcontainer and reopen the repository in the container.
