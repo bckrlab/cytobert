@@ -23,7 +23,6 @@ Most importantly adjust the path to the extracted `cytobert_artifacts`, and the 
 $ cp .devcontainer/.env.sample .devcontainer/.env
 $ vim .devcontainer/.env
 
-CYTOBERT_DATA=${YOUR_DATA_PATH}
 CYTOBERT_CUDA=${YOUR_CUDA_VERSION}
 ```
 

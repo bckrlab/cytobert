@@ -3,6 +3,7 @@
 *.env
 notebook_results/
 data
+artifacts
 apptainer
 
 # Temporary and binary files
