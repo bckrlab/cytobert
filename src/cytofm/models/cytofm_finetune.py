@@ -1,21 +1,21 @@
 import torch
 import torch.nn as nn
-# Import CytoFM from local module instead of models.cytofm to avoid import errors
+# Import CytoBERT from local module instead of models.cytobert to avoid import errors
 try:
-    from models.cytofm import CytoFM
+    from models.cytobert import CytoBERT
 except ImportError:
-    # Fallback to models.cytofm for backward compatibility
-    from cytofm.models.cytofm import CytoFM
+    # Fallback to models.cytobert for backward compatibility
+    from cytobert.models.cytobert import CytoBERT
 
 
 import math
 import torch.nn.functional as F
 
 
-class CytoFMSampleClassifier(nn.Module):
+class CytoBERTSampleClassifier(nn.Module):
     def __init__(
         self,
-        backbone: CytoFM,
+        backbone: CytoBERT,
         n_classes: int,
         pooling: str = "mean",
         dropout: float = 0.0,
@@ -35,11 +35,11 @@ class CytoFMSampleClassifier(nn.Module):
             self.attn_fc = None
 
         self.head = nn.Sequential(
-        nn.Linear(hidden_dim, 128),
-        nn.ReLU(),
-        nn.Linear(128, n_classes),
-)
-    
+            nn.Linear(hidden_dim, 128),
+            nn.ReLU(),
+            nn.Linear(128, n_classes),
+        )
+
     def forward(self, marker_ids: torch.Tensor, bins: torch.Tensor, attn_mask: torch.Tensor) -> torch.Tensor:
         B, K, M = bins.shape
         hidden_dim = self.backbone.marker_emb.embedding_dim
@@ -106,7 +106,7 @@ class CytoFMSampleClassifier(nn.Module):
 
         else:
             raise ValueError(f"Unknown pooling strategy: {self.pooling}")
-        
+
         sample_emb = F.normalize(sample_emb, p=2, dim=-1)
         sample_emb = self.dropout(sample_emb)
 

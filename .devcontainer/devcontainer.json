@@ -1,14 +1,14 @@
 // For format details, see https://aka.ms/devcontainer.json. For config options, see the
 // README at: https://github.com/devcontainers/templates/tree/main/src/miniconda
 {
-	"name": "dev-cytofm",
+	"name": "dev-cytobert",
 
 	"dockerComposeFile": "docker-compose.yml",
-	"service": "dev-cytofm",
-	"workspaceFolder": "/workspaces/cytofm",
+	"service": "dev-cytobert",
+	"workspaceFolder": "/workspaces/cytobert",
 	"shutdownAction": "stopCompose",
 
-	"postCreateCommand": "/opt/conda/bin/conda run -n cytofm pip install -e readfcs && /opt/conda/bin/conda run -n cytofm pip install -e .",
+	"postCreateCommand": "/opt/conda/bin/conda run -n cytobert pip install -e readfcs && /opt/conda/bin/conda run -n cytobert pip install -e .",
 
 	"customizations": {
 		"vscode": {

@@ -13,7 +13,7 @@ set -e
 # ==============================
 USER=""
 REPO_DIR="/home/${USER}/"
-IMAGE="${REPO_DIR}/cytofm.sif"
+IMAGE="${REPO_DIR}/cytobert.sif"
 
 # ==============================
 # PATHS

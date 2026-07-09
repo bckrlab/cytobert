@@ -1,4 +1,4 @@
-name: cytofm
+name: cytobert
 channels:
   - conda-forge
   - defaults

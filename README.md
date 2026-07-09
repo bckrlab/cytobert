@@ -1,6 +1,6 @@
-# CytoFM: Foundation Model for Variable-Panel Cytometry
+# CytoBERT: Foundation Model for Variable-Panel Cytometry
 
-This repository contains the implementation of **CytoFM**, a Transformer-based foundation model for single-cell cytometry data. The project supports:
+This repository contains the implementation of **CytoBERT**, a Transformer-based foundation model for single-cell cytometry data. The project supports:
 
 - Self-supervised pretraining on large-scale CyTOF datasets
 - Fine-tuning for sample-level classification
@@ -17,33 +17,33 @@ Download the `artifacts.zip` file from Zenodo and unpack it.
 The code is meant to be executed in a [vscode devcontainer](https://code.visualstudio.com/docs/devcontainers/containers), using the `.devcontainer/devcontainer.json` configuration file.
 
 For configuring the container's environment, please customize `.devcontainer/.env`.
-Most importantly adjust the path to the extracted `cytofm_artifacts`, and the host's CUDA version:
+Most importantly adjust the path to the extracted `cytobert_artifacts`, and the host's CUDA version:
 
 ```sh
 $ cp .devcontainer/.env.sample .devcontainer/.env
 $ vim .devcontainer/.env
 
-CYTOFM_DATA=${YOUR_DATA_PATH}
-CYTOFM_CUDA=${YOUR_CUDA_VERSION}
+CYTOBERT_DATA=${YOUR_DATA_PATH}
+CYTOBERT_CUDA=${YOUR_CUDA_VERSION}
 ```
 
 Build the devcontainer and reopen the repository in the container.
-The devcontainer uses `conda` to install dependencies in the environment `cytofm`.
-The `postCreateCommand` will attempt to install the `cytofm` package into the conda environment.
+The devcontainer uses `conda` to install dependencies in the environment `cytobert`.
+The `postCreateCommand` will attempt to install the `cytobert` package into the conda environment.
 
 Check if the setup was successful:
 
 ```sh
-$ conda activate cytofm
-$ python -c "import cytofm"
+$ conda activate cytobert
+$ python -c "import cytobert"
 ```
 
 Please follow the notebooks for different downstream tasks:
 
 - `Tutorial_Sample_Classification.ipynb`
 
-Select `cytofm` as Python environment for each notebook. 
-These tutorials demonstrate how to use pretrained CytoFM checkpoints for different downstream tasks.
+Select `cytobert` as Python environment for each notebook. 
+These tutorials demonstrate how to use pretrained CytoBERT checkpoints for different downstream tasks.
 
 ---
 
@@ -63,7 +63,7 @@ These tutorials demonstrate how to use pretrained CytoFM checkpoints for differe
 ├── readfcs/                               # Modified readfcs package used for FCS parsing
 │
 ├── src/
-│   ├── cytofm/                       # Main CytoFM package    
+│   ├── cytobert/                       # Main CytoBERT package    
 | 
 ├── notebooks/
 │       ├── Tutorial_Sample_Classification     # Tutorial for sample classification
@@ -83,9 +83,9 @@ These tutorials demonstrate how to use pretrained CytoFM checkpoints for differe
 
 # Pretraining from Scratch
 
-The complete workflow for pretraining CytoFM is outlined below.
+The complete workflow for pretraining CytoBERT is outlined below.
 
-Activate the environment `cytofm` (already created during container building)
+Activate the environment `cytobert` (already created during container building)
 
 ## 1. Download CyTOF datasets
 
@@ -94,7 +94,7 @@ See the [data_download](data_download) folder for downloading and standardizing 
 
 ---
 
-## 3. Pretrain CytoFM
+## 3. Pretrain CytoBERT
 
 Run:
 
@@ -129,7 +129,7 @@ Important:
 ```text
 pretrain_run_dir/
 ├── checkpoints__uniform                    # checkpoint directory
-└──   └── cytofm_epoch_50.pt      # pretrained CytoFM checkpoint
+└──   └── cytobert_epoch_50.pt      # pretrained CytoBERT checkpoint
 ├── scaler__uniform /                     # Uniform scaling (min and max value per marker)
 └──   └── .npy files              # bin boundary files used during pretraining                  
 
@@ -150,6 +150,6 @@ The script supports different:
 - pooling strategies (mean, max, attention)
 - dataset splits  (grouped, ungrouped)
 - binning schemes (unifrom, quantile)
-- model configurations (cytofm, cytofm_scratch, cytoset, logistic)
+- model configurations (cytobert, cytobert_scratch, cytoset, logistic)
 
 ---

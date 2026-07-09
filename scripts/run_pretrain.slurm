@@ -14,9 +14,9 @@ set -e
 # REPO + IMAGE
 # ==============================
 REPO_DIR=""
-IMAGE="${REPO_DIR}/cytofm.sif"
+IMAGE="${REPO_DIR}/cytobert.sif"
 
-cd "${REPO_DIR}/src/cytofm"
+cd "${REPO_DIR}/src/cytobert"
 
 mkdir -p "${REPO_DIR}/logs"
 
@@ -24,11 +24,11 @@ mkdir -p "${REPO_DIR}/logs"
 # Directory for running pretraining
 # ==============================
 
-RUN_DIR="$/cytofm_artifacts/save/pretrain_run_dir"
-VOCAB_FILE="/cytofm_artifacts/save/pretrain_run_dir/vocab.json"
+RUN_DIR="$/cytobert_artifacts/save/pretrain_run_dir"
+VOCAB_FILE="/cytobert_artifacts/save/pretrain_run_dir/vocab.json"
 
 # This should point to the folder containing SDY1479, SDY1535, SDY1708, ...
-DATA_DIR="/cytofm_artifacts/datasets/"
+DATA_DIR="/cytobert_artifacts/datasets/"
 
 mkdir -p "${RUN_DIR}"
 

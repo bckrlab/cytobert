@@ -68,7 +68,7 @@ python cytof_anndata.py \
   --base_manifest_dir /data_download/data_paths \
   --output_base_dir /mnt/scratch/username/cytof_datasets/ \
   --temp_fcs_dir /mnt/scratch/username/cytof_datasets/tmp_fcs \
-  --immport_download_tool_dir /CytoFM/data_download/immport-data-download-tool \
+  --immport_download_tool_dir /CytoBERT/data_download/immport-data-download-tool \
   --immport_username YOUR_USERNAME \
   --immport_password 'YOUR_PASSWORD' \
   --delete_fcs_after

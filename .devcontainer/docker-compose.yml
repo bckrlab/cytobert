@@ -1,26 +1,26 @@
 services:
-  dev-cytofm:
+  dev-cytobert:
     build:
       context: ..
       dockerfile: .devcontainer/Dockerfile
-      shm_size: ${CYTOFM_SHM_SIZE-4gb}
+      shm_size: ${CYTOBERT_SHM_SIZE-4gb}
       args:
-        CONDA_OVERRIDE_CUDA: ${CYTOFM_CUDA} 
+        CONDA_OVERRIDE_CUDA: ${CYTOBERT_CUDA} 
 
     volumes:
-      - ..:/workspaces/cytofm
-      - ${CYTOFM_DATA}:/cytofm_artifacts/
+      - ..:/workspaces/cytobert
+      - ${CYTOBERT_DATA}:/cytobert_artifacts/
     
     deploy:
       resources:
         limits:
-          cpus: ${CYTOFM_CPU_COUNT-16}
-          memory: ${CYTOFM_MEMORY}
+          cpus: ${CYTOBERT_CPU_COUNT-16}
+          memory: ${CYTOBERT_MEMORY}
         
         reservations:
           devices:
-            - driver: ${CYTOFM_GPU_DRIVER-nvidia}
-              count: ${CYTOFM_GPU_COUNT-all}
+            - driver: ${CYTOBERT_GPU_DRIVER-nvidia}
+              count: ${CYTOBERT_GPU_COUNT-all}
               capabilities:
                 - gpu
     

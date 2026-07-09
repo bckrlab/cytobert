@@ -3,9 +3,10 @@ import torch.nn as nn
 import torch.nn.functional as F
 import math
 
-class CytoFM(nn.Module):
+
+class CytoBERT(nn.Module):
     """
-    CytoFM Transformer backbone for masked bin prediction
+    CytoBERT Transformer backbone for masked bin prediction
     """
 
     def __init__(
@@ -89,7 +90,7 @@ class CytoFM(nn.Module):
 
         x = torch.cat([cls_tokens, x], dim=1)
 
-        cls_mask = torch.ones((B,1), dtype=attn_mask.dtype, device=attn_mask.device)
+        cls_mask = torch.ones((B, 1), dtype=attn_mask.dtype, device=attn_mask.device)
         attn_mask = torch.cat([cls_mask, attn_mask], dim=1)
         # -----------------------------
         # Transformer

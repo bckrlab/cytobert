@@ -9,12 +9,12 @@ binning_method=(uniform)                     # (uniform quantile) Binning method
 subsamples=2                                 # Number of subsamples from each sample file (2 distinct subsamples of 512 cells each)
 epochs=30
 bins=10                                      # Same as used during pretraining, otherwise model weight mismatch error will occur
-models=(cytofm,cytofm_scratch,logistic,cytoset)  # Benchark agains model of your choice.
+models=(cytobert,cytobert_scratch,logistic,cytoset)  # Benchark agains model of your choice.
 k_folds=3
-data_base_dir="/cytofm_artifacts/datasets/"              # Base directory for input data (anndata files) for all datasets.
-outuput_base_dir="/cytofm_artifacts/save/output/"         # Base directory for all outputs (e.g., trained model checkpoints, logs, metrics) for all datasets. 
-label_base_csv="/cytofm_artifacts/labels/"            # The same label csv file in which sample IDs and their corresponding labels are saved. Make sure to have the same directory path in main.py for the --label_csv argument.
-pretrain_run_dir="/cytofm_artifacts/save/pretrain_run_dir"  # OR (cytofm/pretrain_cytof) The same directory path used in run_pretrain.sh for the --pretrain_run_dir argument, so that main.py can load the pretrained checkpoint and scaler values from this directory.
+data_base_dir="/cytobert_artifacts/datasets/"              # Base directory for input data (anndata files) for all datasets.
+outuput_base_dir="/cytobert_artifacts/save/output/"         # Base directory for all outputs (e.g., trained model checkpoints, logs, metrics) for all datasets. 
+label_base_csv="/cytobert_artifacts/labels/"            # The same label csv file in which sample IDs and their corresponding labels are saved. Make sure to have the same directory path in main.py for the --label_csv argument.
+pretrain_run_dir="/cytobert_artifacts/save/pretrain_run_dir"  # OR (cytobert/pretrain_cytof) The same directory path used in run_pretrain.sh for the --pretrain_run_dir argument, so that main.py can load the pretrained checkpoint and scaler values from this directory.
 vocab_json="${pretrain_run_dir}/vocab.json"                               # The same vocab.json file used during pretraining.
 
 # ==============================
@@ -30,10 +30,10 @@ for dataset in "${datasets[@]}"; do
           data_dir="${data_base_dir}/${dataset}"
           label_csv="${label_base_csv}/${split}/${dataset}.csv"
           output_dir="${outuput_base_dir}/${pooling}/${sample_size}/${binning}/${split}/${dataset}"
-          checkpoint="${pretrain_run_dir}/checkpoints__${binning}/cytofm_epoch_50.pt" 
+          checkpoint="${pretrain_run_dir}/checkpoints__${binning}/cytobert_epoch_50.pt" 
 
           source ~/.bashrc
-          conda activate cytofm
+          conda activate cytobert
 
           python finetune.py \
             --label_csv $label_csv \

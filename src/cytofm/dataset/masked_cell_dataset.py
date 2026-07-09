@@ -8,7 +8,7 @@ from tqdm import tqdm
 
 class MaskedCellDataset(Dataset):
     """
-    CytoFM-style masked cell dataset
+    CytoBERT-style masked cell dataset
     """
 
     def __init__(
@@ -191,7 +191,7 @@ class MaskedCellDataset(Dataset):
         # Loss mask: True for masked positions to compute loss
         loss_mask = np.zeros(len(marker_idx), dtype=bool)
         loss_mask[mask_idx] = True
-        
+
         return {
             "marker_ids": torch.tensor(marker_idx),
             "input_bins": torch.tensor(input_bins),

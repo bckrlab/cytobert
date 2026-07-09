@@ -1,3 +1,16 @@
+from utils.pretrain_utils import plot_bin_confusion, plot_marker_accuracy, plot_marker_frequency_error, plot_marker_bin_distribution, plot_reconstruction, make_subject_split, make_stratified_subject_split, make_file_group_split, _read_subject_label
+from preprocess.binning import compute_binning
+from preprocess.build_data import build_data
+from tqdm import tqdm
+from models.cytobert import CytoBERT
+from dataset.masked_cell_dataset import MaskedCellDataset
+from torch.utils.data import DataLoader, Subset
+import torch.nn as nn
+import torch
+import pandas as pd
+import numpy as np
+import seaborn as sns
+import matplotlib.pyplot as plt
 import os
 import argparse
 import glob
@@ -5,22 +18,12 @@ import csv
 from collections import defaultdict
 import matplotlib
 matplotlib.use("Agg")
-import matplotlib.pyplot as plt
-import seaborn as sns
 
-import numpy as np
-import pandas as pd
-import torch
-import torch.nn as nn
-from torch.utils.data import DataLoader, Subset
 
 # Import local modules rather than package-based modules.  The original
 # code assumed a ``datasets`` and ``models`` package, which are not
 # present in this repository.  Instead, import from the local
-# ``masked_cell_dataset`` and ``cytofm`` modules.
-from dataset.masked_cell_dataset import MaskedCellDataset
-from models.cytofm import CytoFM
-from tqdm import tqdm
+# ``masked_cell_dataset`` and ``cytobert`` modules.
 
 # Global variable that holds the selected binning/scaling scheme. It will be
 # assigned within ``main()`` based on command-line arguments. Other parts
@@ -30,13 +33,12 @@ scheme = None
 # Import build and binning utilities from local modules. These functions
 # enable ``pretrain.py`` to perform the full preprocessing pipeline
 # (parquet building and binning) when provided with an anndata directory.
-from preprocess.build_data import build_data
-from preprocess.binning import compute_binning
-from utils.pretrain_utils import plot_bin_confusion, plot_marker_accuracy, plot_marker_frequency_error, plot_marker_bin_distribution, plot_reconstruction, make_subject_split, make_stratified_subject_split, make_file_group_split, _read_subject_label
 
 # ------------------------------------------------------------
 # CLI
 # ------------------------------------------------------------
+
+
 def parse_args():
     """
     Parse command line arguments for the pretraining script.
@@ -48,7 +50,7 @@ def parse_args():
     vocabulary file directly to ``pretrain.py``, eliminating the need to
     invoke separate scripts beforehand.
     """
-    parser = argparse.ArgumentParser("CytoFM pretraining")
+    parser = argparse.ArgumentParser("CytoBERT pretraining")
 
     # Core training arguments
     parser.add_argument("--run_dir", type=str, required=True)
@@ -175,7 +177,7 @@ def masked_ce_loss(logits, targets, loss_mask):
 
     if loss_mask.sum() == 0:
         return torch.tensor(0.0, device=logits.device)
-    
+
     # print("\nLogits shape:", logits.shape)
     # print("Targets shape:", targets.shape)
     # print("Loss mask shape:", loss_mask.shape)
@@ -401,11 +403,11 @@ def main():
 
     ckpt_dir = os.path.join(args.run_dir, f"checkpoints_{scheme}")
     vocab_path = os.path.join(args.run_dir, "vocab.json")
-    
+
     with open(vocab_path) as f:
         vocab = json.load(f)
 
-    id_to_marker = {v:k for k,v in vocab.items()}
+    id_to_marker = {v: k for k, v in vocab.items()}
 
     os.makedirs(ckpt_dir, exist_ok=True)
 
@@ -576,7 +578,7 @@ def main():
     n_markers = train_dataset.dataset.n_markers if isinstance(train_dataset, Subset) else train_dataset.n_markers
     n_bins = train_dataset.dataset.n_bins if isinstance(train_dataset, Subset) else train_dataset.n_bins
 
-    model = CytoFM(
+    model = CytoBERT(
         n_markers=n_markers,
         n_bins=n_bins,
         mask_bin_id=n_bins,
@@ -655,7 +657,7 @@ def main():
 
             path = os.path.join(
                 ckpt_dir,
-                f"cytofm_epoch_{epoch}.pt",
+                f"cytobert_epoch_{epoch}.pt",
             )
 
             torch.save(model.state_dict(), path)
@@ -678,7 +680,7 @@ def main():
     )
 
     plt.figure()
-    plt.plot(range(1, len(epoch_errors)+1), epoch_errors)
+    plt.plot(range(1, len(epoch_errors) + 1), epoch_errors)
     plt.xlabel("Epoch")
     plt.ylabel("Mean Bin Error")
     plt.title("Prediction Error vs Epoch")

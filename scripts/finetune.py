@@ -3,7 +3,7 @@ Example usage:
 
 python finetune.py \
   --label_csv /path/labels/ungrouped/SDY997.csv \
-  --checkpoint /save/checkpoints__uniform/cytofm_epoch_50.pt \
+  --checkpoint /save/checkpoints__uniform/cytobert_epoch_50.pt \
   --data_dir /datasets/SDY997 \
   --vocab_json /save/pretrain_run_dir/vocab.json \
   --pretrain_run_dir /save/pretrain_run_dir/ \
@@ -16,7 +16,7 @@ python finetune.py \
   --dropout 0.1 \
   --k_folds 3 \
   --device cuda \
-  --models cytofm \
+  --models cytobert \
   --oversample_minority \
   --n_bins 10
 
@@ -58,13 +58,14 @@ except ImportError:
 from tabpfn import TabPFNClassifier
 
 
-from cytofm.models.cytofm import CytoFM
-from cytofm.models.cytofm_finetune import CytoFMSampleClassifier
-from cytofm.models.cytoset_model import CytoSetModel
-from cytofm.dataset.sample_dataset import SampleDatasetH5AD, ContinuousSampleDatasetH5AD
-from cytofm.utils.main_utils import compute_metrics, build_file_and_subject_tables, split_subjects_stratified, make_subject_file_split_datasets, summarize_dataset_table, show_all_split_summaries
+from cytobert.models.cytobert import CytoBERT
+from cytobert.models.cytobert_finetune import CytoBERTSampleClassifier
+from cytobert.models.cytoset_model import CytoSetModel
+from cytobert.dataset.sample_dataset import SampleDatasetH5AD, ContinuousSampleDatasetH5AD
+from cytobert.utils.main_utils import compute_metrics, build_file_and_subject_tables, split_subjects_stratified, make_subject_file_split_datasets, summarize_dataset_table, show_all_split_summaries
 
-def extract_pretrained_cytofm_embeddings(
+
+def extract_pretrained_cytobert_embeddings(
     loader,
     n_markers,
     n_bins,
@@ -73,10 +74,10 @@ def extract_pretrained_cytofm_embeddings(
     pooling="mean",
 ):
     """
-    Extract sample embeddings from pretrained CytoFM without fine-tuning.
+    Extract sample embeddings from pretrained CytoBERT without fine-tuning.
     """
 
-    backbone = CytoFM(n_markers=n_markers, n_bins=n_bins)
+    backbone = CytoBERT(n_markers=n_markers, n_bins=n_bins)
 
     state_dict = torch.load(checkpoint, map_location=device)
     backbone.load_state_dict(state_dict)
@@ -162,6 +163,7 @@ def extract_pretrained_cytofm_embeddings(
 
     return np.vstack(embeddings), np.array(labels)
 
+
 def train_logistic(
     X_train: np.ndarray,
     y_train: np.ndarray,
@@ -219,6 +221,7 @@ def pool_continuous_features(features: np.ndarray, pooling: str) -> np.ndarray:
         return features.max(axis=0)
 
     return features.mean(axis=0)
+
 
 def train_cytoset(
     train_loader: DataLoader,
@@ -345,7 +348,8 @@ def train_cytoset(
             prob_test[i] = probs
     return prob_val, prob_test
 
-def train_cytofm(
+
+def train_cytobert(
     train_loader: DataLoader,
     val_loader: DataLoader,
     test_loader: DataLoader,
@@ -364,20 +368,20 @@ def train_cytofm(
     scheduler_type: str,
 ):
 
-    backbone = CytoFM(n_markers=n_markers, n_bins=n_bins)
+    backbone = CytoBERT(n_markers=n_markers, n_bins=n_bins)
 
     if checkpoint is not None:
         state_dict = torch.load(checkpoint, map_location=device)
         backbone.load_state_dict(state_dict)
-        print("Loaded pretrained CytoFM checkpoint.")
+        print("Loaded pretrained CytoBERT checkpoint.")
     else:
-        print("Training CytoFM from scratch.")
+        print("Training CytoBERT from scratch.")
 
     if freeze_backbone:
         for p in backbone.parameters():
             p.requires_grad = False
 
-    model = CytoFMSampleClassifier(
+    model = CytoBERTSampleClassifier(
         backbone,
         n_classes=n_classes,
         pooling=pooling,
@@ -560,6 +564,7 @@ def train_cytofm(
 
     return prob_val, prob_test, X_train_emb, y_train_emb, X_test_emb, y_test_emb
 
+
 def parse_args():
     parser = argparse.ArgumentParser(
         description="Sample-wise cytometry classification benchmark"
@@ -578,8 +583,8 @@ def parse_args():
     parser.add_argument(
         "--models",
         type=str,
-        default="cytofm",
-        help="Comma-separated models: cytofm,cytofm_scratch,cytoset,logistic,tabpfn,logistic_cytofm,tabpfn_cytofm",
+        default="cytobert",
+        help="Comma-separated models: cytobert,cytobert_scratch,cytoset,logistic,tabpfn,logistic_cytobert,tabpfn_cytobert",
     )
 
     parser.add_argument("--epochs", type=int, default=30)
@@ -620,6 +625,7 @@ def parse_args():
 
     return parser.parse_args()
 
+
 def main():
     args = parse_args()
 
@@ -639,14 +645,14 @@ def main():
     device = torch.device(CONFIG["device"])
     print("Using device:", device)
     continuous_ds = ContinuousSampleDatasetH5AD(
-    data_dir=CONFIG["data_dir"],
-    vocab_json=CONFIG["vocab_json"],
-    label_csv=CONFIG["label_csv"],
-    cells_per_sample=CONFIG["cells_per_sample"],
-    n_subsamples=CONFIG["n_subsamples"],
-    arcsinh_cofactor=CONFIG["arcsinh_cofactor"],
-    sample_ratio=CONFIG["sample_ratio"],
-    seed=0,
+        data_dir=CONFIG["data_dir"],
+        vocab_json=CONFIG["vocab_json"],
+        label_csv=CONFIG["label_csv"],
+        cells_per_sample=CONFIG["cells_per_sample"],
+        n_subsamples=CONFIG["n_subsamples"],
+        arcsinh_cofactor=CONFIG["arcsinh_cofactor"],
+        sample_ratio=CONFIG["sample_ratio"],
+        seed=0,
     )
 
     discrete_ds = SampleDatasetH5AD(
@@ -669,7 +675,7 @@ def main():
     with open(CONFIG["vocab_json"], "r") as f:
         vocab = json.load(f)
 
-    n_cytofm_markers = max(vocab.values()) + 1
+    n_cytobert_markers = max(vocab.values()) + 1
     n_continuous_markers = continuous_ds.n_markers
 
     file_df, subject_df = build_file_and_subject_tables(discrete_ds)
@@ -678,13 +684,13 @@ def main():
     print("Unique files:", len(file_df))
 
     valid_models = {
-        "cytofm",
-        "cytofm_scratch",
+        "cytobert",
+        "cytobert_scratch",
         "cytoset",
         "logistic",
         "tabpfn",
-        "logistic_cytofm",
-        "tabpfn_cytofm",
+        "logistic_cytobert",
+        "tabpfn_cytobert",
     }
 
     model_names = [m.lower() for m in CONFIG["models"]]
@@ -709,8 +715,8 @@ def main():
         metrics_files[model_name] = (f, writer)
 
     print("Metric files prepared.")
-    collate_discrete = lambda batch: batch[0]
-    collate_cont = lambda batch: batch[0]
+    def collate_discrete(batch): return batch[0]
+    def collate_cont(batch): return batch[0]
 
     for fold in range(CONFIG["k_folds"]):
 
@@ -829,44 +835,44 @@ def main():
             print("-" * 80)
             print(f"Running model: {model_name}")
 
-            if model_name in ["logistic_cytofm", "tabpfn_cytofm"] and X_train_emb is None:
-                print("Extracting pretrained CytoFM embeddings without fine-tuning...")
+            if model_name in ["logistic_cytobert", "tabpfn_cytobert"] and X_train_emb is None:
+                print("Extracting pretrained CytoBERT embeddings without fine-tuning...")
 
-                X_train_emb, y_train_emb = extract_pretrained_cytofm_embeddings(
+                X_train_emb, y_train_emb = extract_pretrained_cytobert_embeddings(
                     loader=train_loader_discrete,
-                    n_markers=n_cytofm_markers,
+                    n_markers=n_cytobert_markers,
                     n_bins=n_bins,
                     checkpoint=CONFIG["checkpoint"],
                     device=device,
                     pooling=CONFIG["pooling"],
                 )
 
-                X_test_emb, y_test_emb = extract_pretrained_cytofm_embeddings(
+                X_test_emb, y_test_emb = extract_pretrained_cytobert_embeddings(
                     loader=test_loader_discrete,
-                    n_markers=n_cytofm_markers,
+                    n_markers=n_cytobert_markers,
                     n_bins=n_bins,
                     checkpoint=CONFIG["checkpoint"],
                     device=device,
                     pooling=CONFIG["pooling"],
                 )
 
-            if model_name in ["cytofm", "cytofm_scratch"]:
-                if model_name == "cytofm_scratch":
+            if model_name in ["cytobert", "cytobert_scratch"]:
+                if model_name == "cytobert_scratch":
                     checkpoint_to_use = None
-                    variant_name = "cytofm_scratch"
+                    variant_name = "cytobert_scratch"
                 else:
                     checkpoint_to_use = CONFIG["checkpoint"]
 
                     if CONFIG["freeze_backbone"]:
-                        variant_name = "cytofm_linear_probe"
+                        variant_name = "cytobert_linear_probe"
                     else:
-                        variant_name = "cytofm_finetune"
+                        variant_name = "cytobert_finetune"
 
-                prob_val, prob_test, X_train_emb, y_train_emb, X_test_emb, y_test_emb = train_cytofm(
+                prob_val, prob_test, X_train_emb, y_train_emb, X_test_emb, y_test_emb = train_cytobert(
                     train_loader=train_loader_discrete,
                     val_loader=val_loader_discrete,
                     test_loader=test_loader_discrete,
-                    n_markers=n_cytofm_markers,
+                    n_markers=n_cytobert_markers,
                     n_bins=n_bins,
                     n_classes=n_classes,
                     checkpoint=checkpoint_to_use,
@@ -1076,7 +1082,7 @@ def main():
 
                 metrics_files["tabpfn"][1].writerow(row)
 
-            elif model_name == "logistic_cytofm":
+            elif model_name == "logistic_cytobert":
                 _, prob_test = train_logistic(
                     X_train=X_train_emb,
                     y_train=y_train_emb,
@@ -1093,16 +1099,16 @@ def main():
                     fold=fold + 1,
                     log_dir=CONFIG["output_dir"],
                     label_names=label_names,
-                    model_name="logistic_cytofm",
+                    model_name="logistic_cytobert",
                 )
 
                 row = [fold + 1, bal_acc] + [
                     roc_auc.get(i, float("nan")) for i in range(n_classes)
                 ]
 
-                metrics_files["logistic_cytofm"][1].writerow(row)
+                metrics_files["logistic_cytobert"][1].writerow(row)
 
-            elif model_name == "tabpfn_cytofm":
+            elif model_name == "tabpfn_cytobert":
                 clf = TabPFNClassifier(
                     device="cuda" if torch.cuda.is_available() else "cpu"
                 )
@@ -1117,17 +1123,16 @@ def main():
                     fold=fold + 1,
                     log_dir=CONFIG["output_dir"],
                     label_names=label_names,
-                    model_name="tabpfn_cytofm",
+                    model_name="tabpfn_cytobert",
                 )
 
                 row = [fold + 1, bal_acc] + [
                     roc_auc.get(i, float("nan")) for i in range(n_classes)
                 ]
 
-                metrics_files["tabpfn_cytofm"][1].writerow(row)
+                metrics_files["tabpfn_cytobert"][1].writerow(row)
 
     print("Cross-validation finished.")
-
 
     for f, _ in metrics_files.values():
         f.close()
@@ -1144,6 +1149,7 @@ def main():
     # metric_tables.keys()
     # # Change the key if you want to inspect another model
     # metric_tables[list(metric_tables.keys())[0]]
+
 
 if __name__ == "__main__":
     main()

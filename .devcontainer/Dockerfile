@@ -7,9 +7,9 @@ RUN apt-get update && \
     apt-get clean && \
     rm -rf /var/lib/apt/lists/*
 
-COPY environment.cytofm.yml /tmp/conda-tmp/
+COPY environment.cytobert.yml /tmp/conda-tmp/
 
-RUN /opt/conda/bin/conda env create -f /tmp/conda-tmp/environment.cytofm.yml
+RUN /opt/conda/bin/conda env create -f /tmp/conda-tmp/environment.cytobert.yml
 
 RUN rm -rf /tmp/conda-tmp
 
