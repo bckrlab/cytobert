@@ -1,10 +1,64 @@
+[project]
+name = "cytobert"
+description = "A foundation model for cytometry data"
+readme = "README.md"
+dynamic = ["version"]
+authors = [
+    { name = "Syed Abdul Haseeb Qadri", email = "syed.qadri@uni-rostock.de" }
+]
+requires-python = ">=3.12"
+license = "MIT"
+license_files = "LICENSE.txt"
+dependencies = [
+    "wandb",
+    "transformers==4.36.2",
+    "datasets>=2.3.2",
+    "accelerate",
+    "leidenalg==0.8.10",
+    "numba>=0.55.2",
+    "numpy>=1.22.3,<2",
+    "pandas>=1.3.5,<2",
+    "matplotlib==3.8.0",
+    "scanpy==1.9.5",
+    "scvi-tools==0.16.4",
+    "torch>=2.2.0",
+    "torchtext==0.17.0",
+    "torch_geometric",
+    "einops<1",
+    "gseapy<1",
+    "tqdm>=4.64.0",
+    "typing-extensions>=4.2.0",
+    "umap-learn>=0.5.3",
+    "fcsparser",
+    "gdown",
+    "tabpfn"
+]
+
+[project.optional-dependencies]
+docs = [
+    "docutils<0.21",
+    "sphinx>=5.3,<7.3",
+    "sphinx_rtd_theme==2.0.0",
+    "nbsphinx==0.8.1",
+    "sphinx-autodoc-typehints==1.20.2",
+    "sphinx_copybutton==0.5.2",
+    "ipykernel>=5.3, <7.0",
+    "Jinja2<3.2.0",
+    "myst-parser>=1.0,<2.1"
+]
+
+notebooks = [
+    "ipykernel",
+]
+
 [build-system]
-# AVOID CHANGING REQUIRES: IT WILL BE UPDATED BY PYSCAFFOLD!
 requires = ["setuptools>=46.1.0", "setuptools_scm[toml]>=5"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools_scm]
-# For smarter version schemes and other configuration options,
-# check out https://github.com/pypa/setuptools_scm
 version_scheme = "no-guess-dev"
+version_file = "src/cytobert/_version.py"
 
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
