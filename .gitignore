@@ -5,6 +5,7 @@ notebook_results/
 data
 artifacts
 apptainer
+_version.py
 
 # Temporary and binary files
 *~

@@ -9,7 +9,7 @@ services:
 
     volumes:
       - ..:/workspaces/cytobert
-      #- ${CYTOBERT_DATA}:/cytobert_artifacts/
+      - ${CYTOBERT_DATA-../data}:/workspaces/cytobert/data
     
     deploy:
       resources:

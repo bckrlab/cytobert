@@ -24,11 +24,11 @@ mkdir -p "${REPO_DIR}/logs"
 # Directory for running pretraining
 # ==============================
 
-RUN_DIR="artifacts/save/pretrain_run_dir"
-VOCAB_FILE="artifacts/save/pretrain_run_dir/vocab.json"
+RUN_DIR="data/save/pretrain_run_dir"
+VOCAB_FILE="data/save/pretrain_run_dir/vocab.json"
 
 # This should point to the folder containing SDY1479, SDY1535, SDY1708, ...
-DATA_DIR="artifacts/datasets/"
+DATA_DIR="data/datasets/"
 
 mkdir -p "${RUN_DIR}"
 

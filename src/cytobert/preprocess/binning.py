@@ -133,7 +133,7 @@ def compute_binning(
 def main():
     """Legacy entry point matching the original behaviour."""
     # Hard-coded configuration retained for backwards compatibility
-    RUN_DIR = "artifacts/save/pretrain_run_dir"
+    RUN_DIR = "data/save/pretrain_run_dir"
     SAMPLING_RATIO = 1.0
     N_BINS = 10
     LOW_PERCENTILE = 1.0

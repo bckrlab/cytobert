@@ -17,7 +17,8 @@
 				"ms-python.vscode-pylance",
 				"ms-python.autopep8",
 				"ms-toolsai.jupyter",
-				"mechatroner.rainbow-csv"
+				"mechatroner.rainbow-csv",
+				"tamasfe.even-better-toml"
 			]
 		}
 	},
