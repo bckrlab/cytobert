@@ -1,4 +1,4 @@
-# CytoBERT: Foundation Model for Variable-Panel Cytometry
+# CytoBERT: A Foundation Model for Variable-Panel Cytometry
 
 This repository contains the implementation of **CytoBERT**, a Transformer-based foundation model for single-cell cytometry data. The project supports:
 
@@ -9,10 +9,12 @@ The repository also provides utilities for downloading, preprocessing, and stand
 
 ---
 
-# Quickstart
+## Quickstart
 
 Clone the repository.
-Download the `artifacts.zip` file from Zenodo and unpack it.
+Download [`cytobert-data.zip`](https://doi.org/10.5281/zenodo.21291131) file from Zenodo and unpack it.
+
+### Run as Dev Container
 
 The code is meant to be executed in a [vscode devcontainer](https://code.visualstudio.com/docs/devcontainers/containers), using the `.devcontainer/devcontainer.json` configuration file.
 
@@ -45,9 +47,24 @@ Please follow the notebooks for different downstream tasks:
 Select `cytobert` as Python environment for each notebook. 
 These tutorials demonstrate how to use pretrained CytoBERT checkpoints for different downstream tasks.
 
+### Run Docker Image
+
+You can also run the code from a [Docker Image](https://doi.org/10.5281/zenodo.21298697):
+
+```sh
+wget https://zenodo.org/records/21298697/files/image.tar
+docker load -i image.tar
+
+# forward jupyter lab port, provide gpu and mount data artifacts
+# make sure that the data artifacts are readable and writable to all users (chmod a+rw cytobert-data)
+docker run --rm -p 8888:8888 --gpus="all" --mount ${CYTOBERT_DATA_PATH}:/workspaces/cytobert/data cytobert
+```
+
+You can now access `localhost:8888` and run the notebooks in the `notebooks` folder.
+
 ---
 
-# Repository Structure
+## Repository Structure
 
 ```text
 .
@@ -81,20 +98,20 @@ These tutorials demonstrate how to use pretrained CytoBERT checkpoints for diffe
 
 ---
 
-# Pretraining from Scratch
+## Pretraining from Scratch
 
 The complete workflow for pretraining CytoBERT is outlined below.
 
 Activate the environment `cytobert` (already created during container building)
 
-## 1. Download CyTOF datasets
+### 1. Download CyTOF datasets
 
 See the [data_download](data_download) folder for downloading and standardizing CyTOF datasets. Follow the instructions in [data_download/Readme.md](data_download/Readme.md).
 
 
 ---
 
-## 3. Pretrain CytoBERT
+### 2. Pretrain CytoBERT
 
 Run:
 
@@ -116,7 +133,7 @@ pretrain_cytof/vocab.json
 
 ---
 
-## 4. Fine-tuning and benchmarking
+### 3. Fine-tuning and benchmarking
 
 Run:
 
@@ -151,5 +168,3 @@ The script supports different:
 - dataset splits  (grouped, ungrouped)
 - binning schemes (unifrom, quantile)
 - model configurations (cytobert, cytobert_scratch, cytoset, logistic)
-
----
