@@ -12,7 +12,8 @@ The repository also provides utilities for downloading, preprocessing, and stand
 ## Quickstart
 
 Clone the repository.
-Download [`cytobert-data.zip`](https://doi.org/10.5281/zenodo.21291131) file from Zenodo and unpack it.
+Download the [`cytobert-data.zip`](https://doi.org/10.5281/zenodo.21291131) file from Zenodo and unpack it.
+It contains preprocessed datasets and model weights.
 
 ### Run as Dev Container
 
@@ -168,3 +169,13 @@ The script supports different:
 - dataset splits  (grouped, ungrouped)
 - binning schemes (unifrom, quantile)
 - model configurations (cytobert, cytobert_scratch, cytoset, logistic)
+
+---
+
+## Other Resources
+
+- GitHub: https://github.com/bckrlab/cytobert
+- Zenodo:
+    - Data: https://doi.org/10.5281/zenodo.21291131
+    - Docker Image: https://doi.org/10.5281/zenodo.21298697
+- Docker Hub: https://hub.docker.com/repository/docker/bckrlab/cytobert

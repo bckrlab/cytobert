@@ -30,3 +30,6 @@ docs/_build/
 .idea/
 *.swp
 .DS_Store
+
+# other
+apptainer
